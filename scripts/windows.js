@@ -51,6 +51,7 @@
     Array.from(el.children).forEach(function(child) { if (!child.classList.contains('win-titlebar') && child.tagName !== 'IFRAME' && child.querySelector('iframe')) child.classList.add('window-frame-body'); });
     el.addEventListener('pointerdown', function (e) {
       front(el);
+      if(innerWidth<=600&&!(window.SiteLab&&SiteLab.contains(el)))return;
       if (e.button !== 0 || !e.target.closest('.win-titlebar') || e.target.closest('button,a,input')) return;
       if(el._settleMotion)el._settleMotion.cancel();
       var rect = el.getBoundingClientRect(), x = e.clientX, y = e.clientY, moved = false;
@@ -94,8 +95,30 @@
     if(el._settleMotion)el._settleMotion.cancel();
     el._settleMotion=el.animate([{opacity:.15,translate:'0 9px',scale:'.985'},{opacity:1,translate:'0 0',scale:'1'}],{duration:460,easing:'cubic-bezier(.22,1,.36,1)'});
   }
+  function mobileFocus(el) {
+    if(innerWidth>600||(window.SiteLab&&SiteLab.contains(el)))return;
+    var documents=[document];
+    try {
+      if(window.parent!==window&&window.parent.SiteShell)documents.push(window.parent.document);
+      else {var page=document.getElementById('siteContent');if(page&&page.contentDocument)documents.push(page.contentDocument);}
+    }catch(_){}
+    documents.forEach(function(doc){
+      doc.querySelectorAll('.site-window.floating-window.window-opened:not(.window-closed):not(.window-tucked):not(.mobile-window-suspended)').forEach(function(other){
+        if(other===el||!other.getClientRects().length||other.closest('#labWorkspace'))return;
+        var api=doc.defaultView.SiteWindows;if(!api)return;
+        if(other.classList.contains('audio-window')){api.tuck(other);return;}
+        if(el.classList.contains('lightbox')&&other.matches('.gallery-widget,.art-library-window')){el._mobileParent=other;other.classList.add('mobile-window-suspended');return;}
+        if(other._mobileParent){var previous=other._mobileParent;other._mobileParent=null;previous.classList.remove('mobile-window-suspended');api.close(previous);}
+        api.close(other);
+      });
+    });
+  }
+  function restoreMobileParent(el){
+    var previous=el._mobileParent;el._mobileParent=null;
+    if(previous&&previous.isConnected){previous.classList.remove('mobile-window-suspended');front(previous);}
+  }
   function open(el) {
-    register(el); el.classList.remove('window-closed', 'window-tucked', 'minimized');
+    register(el);mobileFocus(el);el.classList.remove('mobile-window-suspended'); el.classList.remove('window-closed', 'window-tucked', 'minimized');
     el.style.removeProperty('display'); el.style.opacity = '1'; el.style.pointerEvents = 'auto';
     if (el.classList.contains('lightbox')) el.classList.add('active');
     el.querySelectorAll('iframe[data-window-src]').forEach(function (f) { f.src = f.dataset.windowSrc; delete f.dataset.windowSrc; });
@@ -110,13 +133,13 @@
       b.title = 'Restore ' + title(el); b.addEventListener('click', function () { open(el); });
       var item = document.createElement('div'); item.className = 'window-dock-item'; item.appendChild(b); dockTarget.appendChild(item);ownedDockItems.add(item); el._dockItem = item; el._dockButton = b;
     }
-    el.dispatchEvent(new Event('windowtucked'));
+    el.dispatchEvent(new Event('windowtucked'));restoreMobileParent(el);
   }
   function close(el) {
     if (el.classList.contains('lightbox')) { el.classList.remove('active'); el.style.removeProperty('display'); }
-    else el.classList.add('window-closed');
+    el.classList.add('window-closed');
     el.classList.remove('window-tucked');
-    el.dispatchEvent(new Event('windowclosed'));
+    el.dispatchEvent(new Event('windowclosed'));restoreMobileParent(el);
     if (el._dockItem) { el._dockItem.remove(); el._dockItem = null; el._dockButton = null; } else if (el._dockButton) { el._dockButton.remove(); el._dockButton = null; }
     el.querySelectorAll('iframe').forEach(function (f) { if (!f.dataset.windowSrc && f.getAttribute('src')) { f.dataset.windowSrc = f.getAttribute('src'); f.src = 'about:blank'; } });
     el.querySelectorAll('audio,video').forEach(function (m) { m.pause(); });

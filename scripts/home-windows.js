@@ -44,7 +44,7 @@
   }
   objects.forEach(function(el){
     el.classList.add('home-hero-window');if(el.classList.contains('gallery-widget'))el.classList.add('open');
-    SiteWindows.open(el);
+    if(innerWidth<=600)SiteWindows.close(el);else SiteWindows.open(el);
     function keep(){el.classList.add('hero-detached');el.removeAttribute('inert');el.style.pointerEvents='auto';}
     el.addEventListener('windowopened',keep);
     el.querySelector('.win-titlebar').addEventListener('pointerdown',function(e){if(!e.target.closest('.win-dot'))keep();});

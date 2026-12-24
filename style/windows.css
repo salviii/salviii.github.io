@@ -146,3 +146,23 @@ body.lab-page #labWorkspace > .site-window[data-lab-canvas]:not(.window-maximize
  body #widgetSummoner { left:50%!important;right:auto!important;bottom:calc(16px + env(safe-area-inset-bottom,0px))!important;transform:translateX(-50%)!important; }
  body #summonerMenu { left:50%!important;right:auto!important;transform:translateX(-50%)!important;max-width:calc(100vw - 24px);box-sizing:border-box; }
 }
+body .site-window.mobile-window-suspended { display:none!important; }
+@media(max-width:600px){
+ body .site-window.floating-window.window-opened:not(.window-closed):not(.window-tucked):not(.window-maximized):not([data-lab-canvas]),
+ body.home-page .home-hero-window.site-window.window-opened:not(.window-closed):not(.window-tucked):not(.window-maximized) {
+  position:fixed!important;inset:var(--window-safe-top) 12px auto!important;width:calc(100vw - 24px)!important;max-width:calc(100vw - 24px)!important;
+  height:auto!important;max-height:var(--window-available-height)!important;min-height:0!important;margin:0!important;overflow:auto!important;opacity:1!important;filter:none!important;
+ }
+ body .site-window:not([data-lab-canvas]) > .win-titlebar { cursor:default; }
+ body .site-window .win-title { overflow:hidden;text-overflow:ellipsis;white-space:nowrap; }
+ body .site-window.gallery-widget .gallery-grid { max-height:calc(var(--window-available-height) - 115px)!important;overflow:auto; }
+}
+
+/* Override legacy mobile display:flex rules for inactive and suspended windows. */
+body .site-window.floating-window.mobile-window-suspended.window-opened,
+body .site-window.lightbox.window-opened:not(.active),
+body.home-page .home-hero-window.site-window.window-opened:is(.window-closed,.window-tucked,.mobile-window-suspended) { display:none!important; }
+@media(max-width:600px){body.home-page .home-color-shortcut{display:none;}}
+@media(max-width:600px){
+ body .site-window.floating-window.window-opened:not([data-lab-canvas]) { transform:none!important; }
+}

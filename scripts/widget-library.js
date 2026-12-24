@@ -4,7 +4,7 @@
   var menu = document.getElementById('summonerMenu'), templates, pending = {};
   if (!menu || !window.SiteWidgets) return;
   if(!document.body.classList.contains('home-page'))document.querySelectorAll('.clock-widget,.color-widget').forEach(function(el){SiteWindows.close(el);});
-  if(document.body.classList.contains('journal-page'))document.querySelectorAll('.archive-widget').forEach(function(el){el.dataset.utility='archive';if(window.SiteWritingArchive)SiteWritingArchive.mount(el);SiteWindows.open(el);if(innerWidth<=680)SiteWindows.tuck(el);});
+  if(document.body.classList.contains('journal-page'))document.querySelectorAll('.archive-widget').forEach(function(el){el.dataset.utility='archive';if(window.SiteWritingArchive)SiteWritingArchive.mount(el);if(innerWidth<=680)SiteWindows.close(el);else SiteWindows.open(el);});
   var paint=document.getElementById('paintWidget'),paintToggle=document.getElementById('paintToggle');if(paint&&paintToggle&&!paintToggle.classList.contains('active'))paint.style.display='none';
   function titlebar(title) {
     var bar = document.createElement('div'); bar.className = 'win-titlebar';
