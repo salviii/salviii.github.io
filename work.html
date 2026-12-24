@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/scripts/site-bootstrap.js?v=20261224-11"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Work — salvi.world</title>
@@ -13,436 +14,200 @@
     <meta property="og:description" content="Portfolio of Salva (liquiidmetal) — music videos, lyric videos, digital art, CGI, branding, fashion, and motion.">
     <meta property="og:image" content="https://salvi.world/assets/banner.png">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="stylesheet" href="/style/main.css">
-    <style>
-      .clock-widget,
-      .color-widget {
-        display: flex !important;
-      }
-    </style>
-</head>
-<body>
-
-    <div class="search-widget">
-      <span class="search-icon">&#x1F50D;</span>
-      <input type="text" placeholder="search site..." id="siteSearch" autocomplete="off">
-      <div class="search-results" id="searchResults">
-        <a href="index.html">home</a>
-        <a href="work.html">work</a>
-        <a href="art.html">art</a>
-        <a href="info.html">info</a>
-        <a href="contact.html">contact</a>
-        <a href="journal.html">journal</a>
-        <a href="slash.html">slash</a>
-      </div>
-    </div>
-    <div class="mobile-sun-logo"></div>
-    <div class="accent-strip">
-      <div class="accent-marquee"><span>episode — my blonde hair — la boca del lobo — cut away — perceived identity — genome shotgun sequencing — the smarter the mind the better the traps — a door ajar — twisted and slipped into a 5th dimension — scattered — fell asleep there — in between words — reductio ad absurdum — episode — my blonde hair — la boca del lobo — cut away — perceived identity — genome shotgun sequencing — the smarter the mind the better the traps — a door ajar — twisted and slipped into a 5th dimension — scattered — fell asleep there — in between words — reductio ad absurdum — </span></div>
-    </div>
-
-    <div class="nav-fade"></div>
-    <div class="navBar-new">
-      <ul class="nav-main">
-        <li><a href="index.html"><img class="nav-logo" src="/assets/salva logo.png" alt="salva"></a></li>
-        <li class="nav-menu-trigger"><span class="highlight" onclick="this.closest('.navBar-new').classList.toggle('open')">menu <small>(5)</small> ☰</span>
-          <div class="nav-dropdown">
-            <a href="index.html" class="nav-drop-page">🏠 home</a>
-            <a href="work.html" class="nav-drop-page">💼 work</a>
-            <a href="info.html" class="nav-drop-page">ℹ️ info</a>
-            <a href="art.html">🎨 art</a>
-            <a href="slash.html">✍️ slash</a>
-            <a href="journal.html">📝 journal</a>
-            <a href="https://instagram.com/liquiidmetal" target="_blank">@liquiidmetal</a>
-          </div>
-        </li>
-        <li><a href="index.html">home</a></li>
-        <li class="active">work</li>
-        <li><a href="info.html">info</a></li>
-        <li><a href="contact.html" class="nav-contact">contact</a></li>
-      </ul>
-    </div>
-
-    <div class="color-widget" style="left:3%;top:5%;right:auto;">
-      <div class="color-swatch" id="colorSwatch">
-        <input type="color" id="accentPicker" class="color-input" value="#97c3a0">
-      </div>
-      <label class="color-label" for="accentPicker">color</label>
-    </div>
-
-    <div class="clock-widget" style="right:3%;bottom:8%;left:auto;top:auto;">
-      <span class="clock-display" id="clockDisplay"></span>
-    </div>
-
-    <div class="mosaic-wrapper">
-      <div class="work-filters" id="workFilters">
-        <span class="filter-bubble active" data-filter="all">all</span>
-        <span class="filter-bubble" data-filter="digital-art">digital art</span>
-        <span class="filter-bubble" data-filter="design">design</span>
-        <span class="filter-bubble" data-filter="animation">animation</span>
-        <span class="filter-bubble" data-filter="directing">directing</span>
-        <span class="filter-bubble" data-filter="clothing">clothing</span>
-      </div>
-      <div class="mosaic">
-
-        <div class="mosaic-item" data-category="digital-art">
-          <a href="art.html">
-            <div class="mosaic-img"><img id="artCycleImg" src="/assets/art/art-grid.PNG" alt="Art"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Personal Work</span>
-              <span class="mosaic-title">Digital Art</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="design">
-          <a href="cgi.html">
-            <div class="mosaic-img"><img id="cgiCycleImg" src="/assets/cgi-cover1.png" alt="CGI Packaging"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">CGI / Product Design</span>
-              <span class="mosaic-title">Packaging Design</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="animation">
-          <a href="video.html#imagine-dragons-jbalvin">
-            <div class="mosaic-img"><img src="https://img.youtube.com/vi/2DGrMQzWTes/maxresdefault.jpg" alt="Imagine Dragons / J Balvin — Eyes Closed"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Lyric Video / Animation</span>
-              <span class="mosaic-title">Imagine Dragons / J Balvin — Eyes Closed</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="directing">
-          <a href="video.html#jbalvin-recap">
-            <div class="mosaic-img"><img src="https://img.youtube.com/vi/EWud5YxjV1c/maxresdefault.jpg" alt="J Balvin — Europe Tour Recap"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Direction / Editing</span>
-              <span class="mosaic-title">J Balvin — Europe Tour Recap</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="directing">
-          <a href="video.html#dacey-my-baby">
-            <div class="mosaic-img"><img src="https://img.youtube.com/vi/v5eA4LOa0Z4/maxresdefault.jpg" alt="DACEY — My Baby"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Music Video / Direction</span>
-              <span class="mosaic-title">DACEY — My Baby</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="design">
-          <a href="bookgarden.html">
-            <div class="mosaic-img"><img src="/assets/bookgarden-grid.png" alt="Book Garden"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Editorial</span>
-              <span class="mosaic-title">Book Garden</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="design">
-          <a href="flighthouse.html">
-            <div class="mosaic-img"><img src="/assets/flighthouse/fh-branding1.png" alt="Flighthouse"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Branding / Marketing</span>
-              <span class="mosaic-title">Flighthouse</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="design">
-          <a href="syd.html">
-            <div class="mosaic-img"><img src="/assets/syd-cover.png" alt="Syd"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Album Artwork / Packaging</span>
-              <span class="mosaic-title">Syd</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="clothing">
-          <a href="garment.html">
-            <div class="mosaic-img"><img src="/assets/garment-grid.png" alt="Garment Design"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Fashion / Wearables</span>
-              <span class="mosaic-title">Garment Design</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="design clothing">
-          <a href="slashoverpower.html">
-            <div class="mosaic-img"><img src="/assets/overpower-grid.png" alt="Slash Overpower"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Branding / Apparel</span>
-              <span class="mosaic-title">Slash Overpower</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="design">
-          <a href="sodacan.html">
-            <div class="mosaic-img"><img src="/assets/sodacan-grid.png" alt="SODACAN Typeface"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Typeface Design</span>
-              <span class="mosaic-title">SODACAN</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="animation">
-          <a href="video.html#em-beihold">
-            <div class="mosaic-img"><img src="https://img.youtube.com/vi/JFIC0s3lcUg/maxresdefault.jpg" alt="Em Beihold"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Lyric Video / Animation</span>
-              <span class="mosaic-title">Em Beihold</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="animation">
-          <a href="video.html#kings-of-leon">
-            <div class="mosaic-img"><img src="https://img.youtube.com/vi/dub4vob1qrE/maxresdefault.jpg" alt="Kings of Leon — Split Screen"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Lyric Video / Animation</span>
-              <span class="mosaic-title">Kings of Leon — Split Screen</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="animation">
-          <a href="video.html#breen-rearview">
-            <div class="mosaic-img"><img src="https://img.youtube.com/vi/DXIydv0Wt5o/maxresdefault.jpg" alt="Brenn! — Rearview"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Lyric Video / Animation</span>
-              <span class="mosaic-title">Brenn! — Rearview</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="animation">
-          <a href="video.html#prentiss-sky-is-falling">
-            <div class="mosaic-img"><img src="https://img.youtube.com/vi/Ld4U9gnUugc/maxresdefault.jpg" alt="Prentiss — Sky Is Falling"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Visualizer / Animation</span>
-              <span class="mosaic-title">Prentiss — Sky Is Falling</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="animation">
-          <a href="video.html#allen-haley-rearview">
-            <div class="mosaic-img"><img src="https://img.youtube.com/vi/IBvaVFWyI_g/maxresdefault.jpg" alt="Allen Haley — Rearview"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Lyric Video / Animation</span>
-              <span class="mosaic-title">Allen Haley — Rearview</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="directing">
-          <a href="video.html#hoko-hazy">
-            <div class="mosaic-img"><img src="https://img.youtube.com/vi/c4X7AgUZap8/maxresdefault.jpg" alt="HOKO — Hazy"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Visualizer / Direction</span>
-              <span class="mosaic-title">HOKO — Hazy</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="animation">
-          <a href="video.html#norah-jones">
-            <div class="mosaic-img"><img src="https://img.youtube.com/vi/LTptGqn53VE/maxresdefault.jpg" alt="Norah Jones — Staring at the Wall"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Lyric Video / Animation</span>
-              <span class="mosaic-title">Norah Jones — Staring at the Wall</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="animation">
-          <a href="video.html#shotgun-willy">
-            <div class="mosaic-img"><img src="https://img.youtube.com/vi/UDHNJnAJXw8/maxresdefault.jpg" alt="Shotgun Willy — Winnebago"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Lyric Video / Animation</span>
-              <span class="mosaic-title">Shotgun Willy — Winnebago</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="animation">
-          <a href="video.html#frex-hoodie-back">
-            <div class="mosaic-img"><img src="https://img.youtube.com/vi/iSCrHkdkJxg/maxresdefault.jpg" alt="Frex — Hoodie Back"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Lyric Video / Animation</span>
-              <span class="mosaic-title">Frex — Hoodie Back</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="animation">
-          <a href="video.html#41-fetty">
-            <div class="mosaic-img"><img src="https://img.youtube.com/vi/tDEtbBaBxnE/maxresdefault.jpg" alt="41 — Fetty"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Visualizer / Animation</span>
-              <span class="mosaic-title">41 — Fetty</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="animation">
-          <a href="video.html#41-split">
-            <div class="mosaic-img"><img src="https://img.youtube.com/vi/7RcWoKe6lNY/maxresdefault.jpg" alt="41 — Split"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Visualizer / Animation</span>
-              <span class="mosaic-title">41 — Split</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="animation">
-          <a href="video.html#renee-rapp-tattoos">
-            <div class="mosaic-img"><img src="https://img.youtube.com/vi/QVPZ_WwD3Pg/maxresdefault.jpg" alt="Renee Rapp — Tattoos"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Lyric Video / Animation</span>
-              <span class="mosaic-title">Renee Rapp — Tattoos</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="design">
-          <a href="slash.html">
-            <div class="mosaic-img"><img src="/assets/slash-art.jpg" alt="Slash Writing System"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Language / Writing</span>
-              <span class="mosaic-title">Slash</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="mosaic-item" data-category="design">
-          <a href="fultonarts.html">
-            <div class="mosaic-img"><img src="/assets/fulton-grid.png" alt="Fulton"></div>
-            <div class="mosaic-meta">
-              <span class="mosaic-type">Branding</span>
-              <span class="mosaic-title">Fulton County Arts</span>
-            </div>
-          </a>
-        </div>
-
-      </div>
-    </div>
-
-    <a href="#" class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">&#x2191;</a>
-    <footer class="site-footer">
-      <div class="footer-inner">
-        <div class="footer-brand">salva / liquiidmetal</div>
-        <nav class="footer-links">
-          <a href="index.html">home</a>
-          <a href="work.html">work</a>
-          <a href="art.html">art</a>
-          <a href="contact.html">contact</a>
-          <a href="info.html">info</a>
-          <a href="https://instagram.com/liquiidmetal" target="_blank">@liquiidmetal</a>
+    <link rel="stylesheet" href="/style/main.css?v=20261220-4">
+<link rel="stylesheet" href="/style/site-nav.css?v=20261224-10">
+<link rel="stylesheet" href="/style/slash-reader.css?v=20261220-4">
+<link rel="alternate" type="application/rss+xml" title="salvi.world journal" href="/journal.xml">
+<link rel="alternate" type="application/rss+xml" title="salvi.world all updates" href="/feed.xml">
+<link rel="stylesheet" href="/style/windows.css?v=20261224-28">
+<link rel="stylesheet" href="/style/video-library.css?v=20261224-2">
+<script src="/scripts/site-theme.js?v=20261223-1"></script>
+<link rel="stylesheet" href="/style/work.css?v=20261223-6">
+<link rel="stylesheet" href="/style/footer.css?v=20261224-1">
+<link rel="stylesheet" href="/style/frames.css?v=20261224-25"><link rel="stylesheet" href="/style/motion.css?v=20261224-23"></head>
+<body class="work-page">
+  <main class="work-index">
+    <header class="work-heading"><p class="work-eyebrow">salvi.world / work</p><div class="work-heading-row"><h1>Selected work<span class="work-period">.</span></h1><p>Art, language & creative direction.</p></div><nav class="work-practice-links" aria-label="Core practice"><a href="/art.html">art *</a><a href="/slash.html">slash *</a><a href="/journal.html">writing *</a></nav></header>
+    <section class="work-controls" aria-label="Find a project">
+      <div class="work-controls-row">
+        <nav class="work-categories" aria-label="Project categories">
+          <button type="button" data-work-category="all" aria-pressed="true">All work <span class="category-count"></span></button>
+          <button type="button" data-work-category="art" aria-pressed="false">Art <span class="category-count"></span></button>
+          <button type="button" data-work-category="language" aria-pressed="false">Language & writing <span class="category-count"></span></button>
+<button type="button" data-work-category="design" aria-pressed="false">Design <span class="category-count"></span></button>
+          <button type="button" data-work-category="film" aria-pressed="false">Film & motion <span class="category-count"></span></button>
+          <button type="button" data-work-category="wearables" aria-pressed="false">Wearables <span class="category-count"></span></button>
         </nav>
-        <div class="footer-copy">&copy; 2026 salva. all rights reserved.</div>
+        <label class="work-search"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 4 4"/></svg><span class="work-sr-only">Search projects</span><input id="workSearch" type="search" placeholder="Search projects…" autocomplete="off"></label>
       </div>
-    </footer>
-
-    <script src="/scripts/shared.js"></script>
-<script>
-  makeDraggable(document.querySelector('.clock-widget'));
-  makeDraggable(document.querySelector('.color-widget'));
-
-  // Work filters
-  document.getElementById('workFilters').addEventListener('click', function(e) {
-    var bubble = e.target.closest('.filter-bubble');
-    if (!bubble) return;
-    var filter = bubble.dataset.filter;
-
-    if (filter === 'all') {
-      document.querySelectorAll('.filter-bubble').forEach(function(b) { b.classList.remove('active'); });
-      bubble.classList.add('active');
-    } else {
-      document.querySelector('.filter-bubble[data-filter="all"]').classList.remove('active');
-      bubble.classList.toggle('active');
-      if (!document.querySelector('.filter-bubble.active')) {
-        document.querySelector('.filter-bubble[data-filter="all"]').classList.add('active');
-      }
-    }
-
-    var actives = document.querySelectorAll('.filter-bubble.active');
-    var showAll = document.querySelector('.filter-bubble[data-filter="all"]').classList.contains('active');
-    var activeFilters = [];
-    actives.forEach(function(b) { if (b.dataset.filter !== 'all') activeFilters.push(b.dataset.filter); });
-
-    document.querySelectorAll('.mosaic-item').forEach(function(item) {
-      var itemCats = (item.dataset.category || '').split(' ');
-      var matches = showAll || activeFilters.some(function(f) { return itemCats.indexOf(f) !== -1; });
-      if (matches) {
-        item.style.display = '';
-      } else {
-        item.style.display = 'none';
-      }
-    });
-  });
-  // Hover-to-cycle grid covers at 2fps
-  (function() {
-    var cycles = {
-      artCycleImg: [
-        '/assets/art/00POSTluci.jpg','/assets/art/free the ruler.png','/assets/art/eternal whispers.png',
-        '/assets/art/king of hearts.png','/assets/art/we who wrestle (FINAL).PNG','/assets/art/art-grid.PNG',
-        '/assets/art/imgi_25_IMG_0315-1.png','/assets/art/imgi_11_ver2.png','/assets/art/imgi_8_paradise-lost-large.png',
-        '/assets/art/imgi_13_POSTER8k.jpg','/assets/art/imgi_18_RIBCAGE-final.png','/assets/art/imgi_16_apoetnamedrevolver.png',
-        '/assets/art/imgi_7_judas-sky-final-Edit.png','/assets/art/imgi_15_mirrorv4-Edit.png',
-        '/assets/art/imgi_24_earthling-forpaint-Edit.png','/assets/art/imgi_12_handofgod-FINAL.png',
-        '/assets/art/imgi_10_flesh2-Edit.png'
-      ],
-      cgiCycleImg: [
-        '/assets/cgi/cgi-cover.png','/assets/cgi/cg-landscape-cover.png','/assets/cgi/cgi-disc.png',
-        '/assets/cgi/CGI-3D-Scanning-Deck.png','/assets/cgi/2.png','/assets/cgi/3.png',
-        '/assets/cgi/4.png','/assets/cgi/5.png','/assets/cgi/6.png','/assets/cgi/7.png',
-        '/assets/cgi/8.png','/assets/cgi/9.png'
-      ]
-    };
-    for (var id in cycles) {
-      (function(imgId, imgs) {
-        var el = document.getElementById(imgId);
-        if (!el) return;
-        var orig = el.src;
-        var idx = 0, timer = null;
-        var item = el.closest('.mosaic-item');
-        if (!item) return;
-        item.addEventListener('mouseenter', function() {
-          idx = 0;
-          timer = setInterval(function() {
-            idx = (idx + 1) % imgs.length;
-            el.src = imgs[idx];
-          }, 500);
-        });
-        item.addEventListener('mouseleave', function() {
-          clearInterval(timer);
-          el.src = orig;
-        });
-      })(id, cycles[id]);
-    }
-  })();
-</script>
-<script>
-  document.querySelectorAll('.mosaic-img img').forEach(function(img) {
-    img.addEventListener('error', function() {
-      if (img.src.indexOf('maxresdefault') !== -1) {
-        img.src = img.src.replace('maxresdefault', 'mqdefault');
-      }
-    });
-  });
-</script>
-<script data-goatcounter="https://salvasalva.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
-</body>
+      <div class="work-refine-row"><details class="work-roles"><summary>Filter by role <span id="workRoleCount"></span></summary><div class="work-role-options" role="group" aria-label="Project roles"><button type="button" data-work-role="3d" aria-pressed="false">3D <span></span></button><button type="button" data-work-role="animation" aria-pressed="false">Animation <span></span></button><button type="button" data-work-role="direction" aria-pressed="false">Direction <span></span></button><button type="button" data-work-role="editing" aria-pressed="false">Editing <span></span></button><button type="button" data-work-role="branding" aria-pressed="false">Branding <span></span></button><button type="button" data-work-role="packaging" aria-pressed="false">Packaging <span></span></button><button type="button" data-work-role="ux-ui" aria-pressed="false">UX / UI <span></span></button><button type="button" data-work-role="typography" aria-pressed="false">Typography <span></span></button><button type="button" data-work-role="apparel" aria-pressed="false">Apparel <span></span></button><button type="button" data-work-role="writing" aria-pressed="false">Writing <span></span></button><button type="button" data-work-role="marketing" aria-pressed="false">Marketing <span></span></button></div><p>Match any selected role.</p></details><div class="work-result-controls"><p id="workResultCount" role="status" aria-live="polite">27 projects</p><button id="workReset" type="button" hidden>Clear filters ×</button></div></div>
+    </section>
+    <section class="project-grid" aria-label="Projects">
+<article class="project-card" data-categories="art" data-roles="">
+        <a class="project-link" href="art.html">
+          <div class="project-cover"><img src="/assets/work/art.jpg" alt="Art" loading="eager" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">01</span><div><h2>Digital Art</h2><p>Personal Work</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="design language" data-roles="writing">
+        <a class="project-link" href="slash.html">
+          <div class="project-cover"><img src="/assets/work/slash.jpg" alt="Slash Writing System" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">02</span><div><h2>Slash</h2><p>Language / Writing</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="language" data-roles="writing"><a class="project-link" href="/journal.html"><div class="project-cover"><img src="/assets/work/writing-cover.png" alt="From the writing archive" loading="eager" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div><div class="project-caption"><span class="project-number">03</span><div><h2>Writing</h2><p>Journal / Personal writing</p></div></div></a></article>
+<article class="project-card" data-categories="design language" data-roles="typography">
+        <a class="project-link" href="sodacan.html">
+          <div class="project-cover"><img src="/assets/work/sodacan.jpg" alt="SODACAN Typeface" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">04</span><div><h2>SODACAN</h2><p>Typeface Design</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="design" data-roles="ux-ui">
+        <a class="project-link" href="bookgarden.html">
+          <div class="project-cover"><img src="/assets/work/bookgarden.jpg" alt="Book Garden" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">05</span><div><h2>Book Garden</h2><p>UX / UI Design</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="design wearables" data-roles="branding apparel">
+        <a class="project-link" href="slashoverpower.html">
+          <div class="project-cover"><img src="/assets/work/slashoverpower.jpg" alt="Slash Overpower" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">06</span><div><h2>Slash Overpower</h2><p>Branding / Apparel</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="design" data-roles="3d">
+        <a class="project-link" href="cgi.html">
+          <div class="project-cover"><img src="/assets/work/cgi.jpg" alt="CGI Packaging" loading="eager" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">07</span><div><h2>Packaging Design</h2><p>CGI / Product Design</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="design" data-roles="packaging">
+        <a class="project-link" href="syd.html">
+          <div class="project-cover"><img src="/assets/work/syd.jpg" alt="Syd" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">08</span><div><h2>Syd</h2><p>Album Artwork / Packaging</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="wearables" data-roles="apparel">
+        <a class="project-link" href="garment.html">
+          <div class="project-cover"><img src="/assets/work/garment.jpg" alt="Garment Design" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">09</span><div><h2>Garment Design</h2><p>Fashion / Wearables</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="film" data-roles="animation">
+        <a class="project-link" href="/projects/imagine-dragons-jbalvin.html">
+          <div class="project-cover"><img src="https://img.youtube.com/vi/2DGrMQzWTes/maxresdefault.jpg" alt="Imagine Dragons / J Balvin — Eyes Closed" loading="eager" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">10</span><div><h2>Imagine Dragons / J Balvin — Eyes Closed</h2><p>Lyric Video / Animation</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="film" data-roles="direction editing">
+        <a class="project-link" href="/projects/jbalvin-recap.html">
+          <div class="project-cover"><img src="https://img.youtube.com/vi/EWud5YxjV1c/maxresdefault.jpg" alt="J Balvin — Europe Tour Recap" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">11</span><div><h2>J Balvin — Europe Tour Recap</h2><p>Direction / Editing</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="film" data-roles="direction">
+        <a class="project-link" href="/projects/dacey-my-baby.html">
+          <div class="project-cover"><img src="https://img.youtube.com/vi/v5eA4LOa0Z4/maxresdefault.jpg" alt="DACEY — My Baby" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">12</span><div><h2>DACEY — My Baby</h2><p>Music Video / Direction</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="film" data-roles="animation">
+        <a class="project-link" href="/projects/em-beihold.html">
+          <div class="project-cover"><img src="https://img.youtube.com/vi/JFIC0s3lcUg/maxresdefault.jpg" alt="Em Beihold" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">13</span><div><h2>Em Beihold</h2><p>Lyric Video / Animation</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="film" data-roles="animation">
+        <a class="project-link" href="/projects/kings-of-leon.html">
+          <div class="project-cover"><img src="https://img.youtube.com/vi/dub4vob1qrE/maxresdefault.jpg" alt="Kings of Leon — Split Screen" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">14</span><div><h2>Kings of Leon — Split Screen</h2><p>Lyric Video / Animation</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="film" data-roles="animation">
+        <a class="project-link" href="/projects/breen-rearview.html">
+          <div class="project-cover"><img src="https://img.youtube.com/vi/DXIydv0Wt5o/maxresdefault.jpg" alt="Brenn! — Rearview" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">15</span><div><h2>Brenn! — Rearview</h2><p>Lyric Video / Animation</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="film" data-roles="animation">
+        <a class="project-link" href="/projects/prentiss-sky-is-falling.html">
+          <div class="project-cover"><img src="https://img.youtube.com/vi/Ld4U9gnUugc/maxresdefault.jpg" alt="Prentiss — Sky Is Falling" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">16</span><div><h2>Prentiss — Sky Is Falling</h2><p>Visualizer / Animation</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="film" data-roles="animation">
+        <a class="project-link" href="/projects/allen-haley-rearview.html">
+          <div class="project-cover"><img src="https://img.youtube.com/vi/IBvaVFWyI_g/maxresdefault.jpg" alt="Allen Haley — Rearview" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">17</span><div><h2>Allen Haley — Rearview</h2><p>Lyric Video / Animation</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="film" data-roles="direction">
+        <a class="project-link" href="/projects/hoko-hazy.html">
+          <div class="project-cover"><img src="https://img.youtube.com/vi/c4X7AgUZap8/maxresdefault.jpg" alt="HOKO — Hazy" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">18</span><div><h2>HOKO — Hazy</h2><p>Visualizer / Direction</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="film" data-roles="animation">
+        <a class="project-link" href="/projects/norah-jones.html">
+          <div class="project-cover"><img src="https://img.youtube.com/vi/LTptGqn53VE/maxresdefault.jpg" alt="Norah Jones — Staring at the Wall" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">19</span><div><h2>Norah Jones — Staring at the Wall</h2><p>Lyric Video / Animation</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="film" data-roles="animation">
+        <a class="project-link" href="/projects/shotgun-willy.html">
+          <div class="project-cover"><img src="https://img.youtube.com/vi/UDHNJnAJXw8/maxresdefault.jpg" alt="Shotgun Willy — Winnebago" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">20</span><div><h2>Shotgun Willy — Winnebago</h2><p>Lyric Video / Animation</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="film" data-roles="animation">
+        <a class="project-link" href="/projects/frex-hoodie-back.html">
+          <div class="project-cover"><img src="https://img.youtube.com/vi/iSCrHkdkJxg/maxresdefault.jpg" alt="Frex — Hoodie Back" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">21</span><div><h2>Frex — Hoodie Back</h2><p>Lyric Video / Animation</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="film" data-roles="animation">
+        <a class="project-link" href="/projects/41-fetty.html">
+          <div class="project-cover"><img src="https://img.youtube.com/vi/tDEtbBaBxnE/maxresdefault.jpg" alt="41 — Fetty" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">22</span><div><h2>41 — Fetty</h2><p>Visualizer / Animation</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="film" data-roles="animation">
+        <a class="project-link" href="/projects/41-split.html">
+          <div class="project-cover"><img src="https://img.youtube.com/vi/7RcWoKe6lNY/maxresdefault.jpg" alt="41 — Split" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">23</span><div><h2>41 — Split</h2><p>Visualizer / Animation</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="film" data-roles="animation">
+        <a class="project-link" href="/projects/renee-rapp-tattoos.html">
+          <div class="project-cover"><img src="https://img.youtube.com/vi/QVPZ_WwD3Pg/maxresdefault.jpg" alt="Renee Rapp — Tattoos" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">24</span><div><h2>Renee Rapp — Tattoos</h2><p>Lyric Video / Animation</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="design" data-roles="branding marketing">
+        <a class="project-link" href="flighthouse.html">
+          <div class="project-cover"><img src="/assets/work/flighthouse.jpg" alt="Flighthouse" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">25</span><div><h2>Flighthouse</h2><p>Branding / Marketing</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="design" data-roles="branding">
+        <a class="project-link" href="fultonarts.html">
+          <div class="project-cover"><img src="/assets/work/fultonarts.jpg" alt="Fulton" loading="lazy" decoding="async" width="1100" height="733"><span class="project-open" aria-hidden="true">*</span></div>
+          <div class="project-caption"><span class="project-number">26</span><div><h2>Fulton County Arts</h2><p>Branding</p></div></div>
+        </a>
+      </article>
+<article class="project-card" data-categories="film" data-roles="editing marketing writing"><a class="project-link" href="/projects/black-and-tan.html"><div class="project-cover"><img src="/assets/black-and-tan/recap-2026.jpg" alt="Black &amp; Tan Collective" loading="lazy" decoding="async"><span class="project-open" aria-hidden="true">*</span></div><div class="project-caption"><span class="project-number">27</span><div><h2>Black &amp; Tan Collective</h2><p>Video Editing / Social Media</p></div></div></a></article>
+</section>
+    <div class="work-empty" hidden><p>No projects match these filters.</p><button type="button" id="workEmptyReset">Show all work *</button></div>
+    <p class="work-end">End of index <span aria-hidden="true">*</span> <a href="/contact.html">Start a conversation</a></p>
+  </main>
+  <footer class="work-footer site-updates-footer" aria-label="Updates and subscriptions"><a href="/">salvi.world</a><nav data-shared-footer><a href="/changelog/">changelog</a><a href="/journal.xml">journal RSS</a><a href="/feed.xml">all updates RSS</a><a href="/work.html">work</a><a href="/art.html">art</a><a href="/slash.html">slash</a><a href="/journal.html">writing</a><a href="/contact.html">contact</a><a href="/links/">links</a><a href="/sitemap/">sitemap</a></nav></footer>
+  <script src="/scripts/windows.js?v=20261224-23"></script>
+  <script src="/scripts/shared.js?v=20261224-19"></script>
+  <script src="/scripts/site-nav.js?v=20261224-19"></script>
+  <script src="/scripts/site-bridge.js?v=20261224-3"></script>
+  <script src="/scripts/slash-reader.js?v=20261220-4"></script>
+  <script src="/scripts/writing-archive.js?v=20261220-8"></script>
+  <script src="/scripts/widget-library.js?v=20261224-19"></script>
+  <script src="/scripts/art-library.js?v=20261224-25"></script><script src="/scripts/video-library.js?v=20261224-25"></script>
+  <script src="/scripts/work-filters.js?v=20261223-2"></script>
+<script src="/scripts/gallery-focus.js?v=20261224-26"></script></body>
 </html>

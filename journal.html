@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/scripts/site-bootstrap.js?v=20261224-11"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Journal — salvi.world</title>
@@ -13,7 +14,7 @@
     <meta property="og:description" content="Salva's journal — thoughts, notes, and writing from the studio.">
     <meta property="og:image" content="https://salvi.world/assets/banner.png">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="stylesheet" href="/style/main.css">
+    <link rel="stylesheet" href="/style/main.css?v=20261220-4">
     <style>
       .clock-widget,
       .color-widget,
@@ -80,8 +81,16 @@
         .clock-widget { display: none !important; }
       }
     </style>
-</head>
-<body>
+<link rel="stylesheet" href="/style/site-nav.css?v=20261224-10">
+<link rel="stylesheet" href="/style/slash-reader.css?v=20261220-4">
+<link rel="alternate" type="application/rss+xml" title="salvi.world journal" href="/journal.xml">
+<link rel="alternate" type="application/rss+xml" title="salvi.world all updates" href="/feed.xml">
+<link rel="stylesheet" href="/style/windows.css?v=20261224-28">
+<link rel="stylesheet" href="/style/video-library.css?v=20261224-2">
+<script src="/scripts/site-theme.js?v=20261223-1"></script>
+<link rel="stylesheet" href="/style/footer.css?v=20261224-1">
+<link rel="stylesheet" href="/style/journal.css?v=20261224-19"><link rel="stylesheet" href="/style/frames.css?v=20261224-25"><link rel="stylesheet" href="/style/motion.css?v=20261224-23"></head>
+<body class="journal-page">
 
     <div class="search-widget">
       <span class="search-icon">&#x1F50D;</span>
@@ -107,6 +116,7 @@
         <li><a href="index.html"><img class="nav-logo" src="/assets/salva logo.png" alt="salva"></a></li>
         <li class="nav-menu-trigger"><span class="highlight" onclick="this.closest('.navBar-new').classList.toggle('open')">menu <small>(5)</small> ☰</span>
           <div class="nav-dropdown">
+            <a href="/lab/">* lab</a>
             <a href="index.html" class="nav-drop-page">🏠 home</a>
             <a href="work.html" class="nav-drop-page">💼 work</a>
             <a href="info.html" class="nav-drop-page">ℹ️ info</a>
@@ -125,7 +135,7 @@
 
     <div class="color-widget" style="left:3%;top:90%;right:auto;">
       <div class="color-swatch" id="colorSwatch">
-        <input type="color" id="accentPicker" class="color-input" value="#97c3a0">
+        <input type="color" id="accentPicker" class="color-input" value="#262626">
       </div>
       <label class="color-label" for="accentPicker">color</label>
     </div>
@@ -177,7 +187,11 @@
     </div>
 
     <!-- Feed -->
-    <div class="journal-feed" id="journalFeed"></div>
+    <header class="journal-banner" aria-label="Journal"><img src="/assets/journal/header-mountains.png" alt="Snowy mountain ridges beneath a blue evening sky"></header>
+    <div class="journal-layout">
+      <aside class="journal-profile" aria-label="About this journal"><div class="journal-profile-avatar"><img src="/assets/sun.png" alt="Salva sun logo"></div><div class="journal-profile-identity"><h1>salva</h1><a href="https://www.instagram.com/salvabikes/" target="_blank" rel="noopener">@salvabikes</a></div><p>we gon see the future first<br>i dont think no more</p><dl><div><dt>posts</dt><dd id="journalPostTotal">…</dd></div><div><dt>photos</dt><dd id="journalPhotoTotal">…</dd></div></dl><div class="journal-profile-links"><a class="journal-profile-home" href="/">salvi.world *</a><a href="/journal.xml" target="_blank" rel="noopener">RSS *</a></div></aside>
+      <main class="journal-timeline"><nav class="journal-tabs" aria-label="Journal view"><button type="button" data-journal-filter="all" aria-pressed="true">posts</button><button type="button" data-journal-filter="photos" aria-pressed="false">photos</button><span id="journalViewCount" role="status"></span></nav><div class="journal-feed" id="journalFeed"></div><div id="journalPhotoGrid" class="journal-photo-grid" aria-label="Journal photos" hidden></div></main>
+    </div>
 
     <!-- Lightbox for journal images -->
     <div class="lightbox" id="journalLightbox">
@@ -210,19 +224,23 @@
     <footer class="site-footer">
       <div class="footer-inner">
         <div class="footer-brand">salva / liquiidmetal</div>
-        <nav class="footer-links">
+        <nav data-shared-footer class="footer-links">
+<a href="/changelog/">changelog</a>
+<a href="/journal.xml" target="_blank" rel="noopener">journal RSS</a>
+<a href="/feed.xml" target="_blank" rel="noopener">all updates RSS</a>
           <a href="index.html">home</a>
           <a href="work.html">work</a>
           <a href="art.html">art</a>
           <a href="contact.html">contact</a>
           <a href="info.html">info</a>
           <a href="https://instagram.com/liquiidmetal" target="_blank">@liquiidmetal</a>
-        </nav>
+        <a href="/slash.html">slash</a><a href="/journal.html">writing</a><a href="/links/">links</a><a href="/sitemap/">sitemap</a></nav>
         <div class="footer-copy">&copy; 2026 salva. all rights reserved.</div>
       </div>
     </footer>
 
-    <script src="/scripts/shared.js"></script>
+    <script src="/scripts/windows.js?v=20261224-23"></script>
+<script src="/scripts/shared.js?v=20261224-19"></script>
 <script>
   // Scroll to entry from archive link or URL hash
   (function() {
@@ -355,7 +373,7 @@
         var html = '';
         // Left column: avatar + meta stacked
         html += '<div class="feed-left">';
-        html += '<div class="feed-avatar">👽</div>';
+        html += '<div class="feed-avatar"><img src="/assets/sun.png" alt=""></div>';
         html += '<span class="feed-name">salva</span>';
         html += '<span class="feed-handle">@salvabikes</span>';
         html += '<span class="feed-date">' + escapeHTML(entry.date) + '</span>';
@@ -363,7 +381,7 @@
         html += '</div>';
 
         // Right column: content
-        html += '<div class="feed-right">';
+        html += '<div class="feed-right"><div class="feed-post-header"><strong>salva</strong><span>@salvabikes</span><a href="#'+id+'"><time>'+escapeHTML(entry.date)+'</time></a></div>';
 
         // Body text with word limit
         html += '<div class="feed-body">';
@@ -396,11 +414,11 @@
           entry.media.forEach(function(media, slideIndex) {
             html += '<div class="feed-slide" role="group" aria-label="Slide ' + (slideIndex + 1) + ' of ' + entry.media.length + '">';
             if (media.type === 'image') {
-              html += '<img src="' + escapeHTML(media.src) + '" alt="Journal photo ' + (slideIndex + 1) + ' of ' + entry.media.length + ' — ' + escapeHTML(entry.date) + '" loading="lazy" decoding="async">';
+              html += '<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-full-src="' + escapeHTML(media.src) + '" alt="Journal photo ' + (slideIndex + 1) + ' of ' + entry.media.length + ' — ' + escapeHTML(entry.date) + '" loading="lazy" decoding="async">';
             } else if (media.src) {
               html += '<video src="' + escapeHTML(media.src) + '" controls playsinline preload="none"></video>';
             } else {
-              html += '<a class="feed-video-link" href="' + escapeHTML(media.source_url) + '?img_index=' + (slideIndex + 1) + '" target="_blank" rel="noopener noreferrer">▶ Video slide<br>Watch on Instagram ↗</a>';
+              html += '<a class="feed-video-link" href="' + escapeHTML(media.source_url) + '?img_index=' + (slideIndex + 1) + '" target="_blank" rel="noopener noreferrer">▶ Video slide<br>Watch on Instagram *</a>';
             }
             html += '</div>';
           });
@@ -412,7 +430,7 @@
         } else if (showImages) {
           html += '<div class="feed-images' + (entry.images.length > 1 ? ' feed-images-grid' : '') + '">';
           entry.images.forEach(function(src) {
-            html += '<img src="' + escapeHTML(src) + '" alt="" loading="lazy">';
+            html += '<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-full-src="' + escapeHTML(src) + '" alt="" loading="lazy">';
           });
           html += '</div>';
         }
@@ -422,13 +440,76 @@
           html += '<div class="feed-actions"><div class="feed-song"><span class="feed-song-icon">♫</span><span class="feed-song-text"> ' + escapeHTML(song.title) + ' — ' + escapeHTML(song.artist) + '</span></div></div>';
         }
         if (entry.source_url) {
-          html += '<a class="feed-source" href="' + escapeHTML(entry.source_url) + '" target="_blank" rel="noopener noreferrer">Instagram ↗</a>';
+          html += '<a class="feed-source" href="' + escapeHTML(entry.source_url) + '" target="_blank" rel="noopener noreferrer">Instagram *</a>';
         }
 
+        html += '<div class="feed-post-footer"><button type="button" class="feed-share-btn" data-post-id="'+id+'" title="copy link to this post">* share</button></div>';
         html += '</div>'; // close feed-right
 
         article.innerHTML = html;
         feed.appendChild(article);
+      });
+
+      document.getElementById('journalPostTotal').textContent=entries.length;
+      var photoGrid=document.getElementById('journalPhotoGrid'),photoPaths=new Set();
+      entries.forEach(function(entry){
+        var album=entry.media&&entry.media.length?entry.media.filter(function(m){return m.type==='image';}).map(function(m){return m.src;}):(entry.images||[]);
+        album.forEach(function(src,index){
+          if(photoPaths.has(src))return;photoPaths.add(src);
+          var button=document.createElement('button');button.type='button';button.setAttribute('aria-label','Photo '+(index+1)+' of '+album.length+' from '+entry.date);var image=document.createElement('img');image.dataset.fullSrc=src;image.src='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';image.alt='';image.loading='lazy';image.decoding='async';button.appendChild(image);
+          button.onclick=function(){journalLbImgs=album.map(function(path){return {src:new URL(path,location.href).href};});journalLbIndex=index;openJournalImage();};photoGrid.appendChild(button);
+        });
+      });
+      document.getElementById('journalPhotoTotal').textContent=photoPaths.size;
+      var photoMode=false,galleryRevealed=false,photoScrollStart=0,desktopGallery=matchMedia('(min-width:681px) and (hover:hover) and (pointer:fine)');
+      var timeline=document.querySelector('.journal-timeline'),journalArchive=document.getElementById('archiveWidget'),galleryAnimations=[];
+      var reduceGallery=matchMedia('(prefers-reduced-motion:reduce)');
+      function cancelGalleryMotion(){galleryAnimations.forEach(function(animation){animation.cancel();});galleryAnimations=[];}
+      reduceGallery.addEventListener('change',function(){if(reduceGallery.matches)cancelGalleryMotion();});
+      function galleryLayout(){
+        if(!desktopGallery.matches)galleryRevealed=false;
+        var reveal=photoMode&&desktopGallery.matches&&galleryRevealed;
+        if(!reveal)cancelGalleryMotion();
+        document.body.classList.toggle('journal-photos-mode',photoMode);document.body.classList.toggle('journal-gallery-revealed',reveal);
+        var rect=timeline.getBoundingClientRect();timeline.style.setProperty('--gallery-shift',(innerWidth/2-rect.left-rect.width/2)+'px');
+      }
+      function revealGallery(){
+        cancelGalleryMotion();
+        var before=Array.from(photoGrid.children).map(function(tile,index){return {tile:tile,index:index,rect:tile.getBoundingClientRect()};});
+        timeline.style.setProperty('--journal-tab-height',document.querySelector('.journal-tabs').getBoundingClientRect().height+'px');
+        galleryRevealed=true;galleryLayout();if(reduceGallery.matches)return;
+        before.forEach(function(item){
+          var end=item.tile.getBoundingClientRect(),start=item.rect;
+          if((start.bottom< -innerHeight*.3||start.top>innerHeight*1.3)&&(end.bottom< -innerHeight*.3||end.top>innerHeight*1.3))return;
+          if(!end.width||!start.width)return;
+          var dx=start.left-end.left,dy=start.top-end.top,scale=start.width/end.width;
+          var column=item.index%3,row=Math.floor(item.index/3),delay=Math.abs(column-1)*45+Math.min(row,5)*18+Math.random()*25;
+          galleryAnimations.push(item.tile.animate([
+            {transform:'translate('+dx+'px,'+dy+'px) scale('+scale+')'},
+            {transform:'translate('+(-dx*.012)+'px,'+(-dy*.012)+'px) scale(1.008)',offset:.86},
+            {transform:'translate(0,0) scale(1)'}
+          ],{duration:950+Math.random()*180,delay:delay,easing:'cubic-bezier(.16,.8,.2,1)',fill:'both'}));
+        });
+      }
+      window.addEventListener('scroll',function(){if(photoMode&&desktopGallery.matches&&!galleryRevealed&&scrollY>photoScrollStart+72)revealGallery();},{passive:true});
+      window.addEventListener('resize',function(){photoScrollStart=scrollY;galleryLayout();});
+      journalArchive.addEventListener('windowopened',function(){if(galleryRevealed)journalArchive.classList.add('gallery-pin');});
+      function journalFilter(kind){
+        var photos=kind==='photos';if(photos&&photoMode)return;feed.hidden=photos;photoGrid.hidden=!photos;photoMode=photos;galleryRevealed=false;photoScrollStart=scrollY;journalArchive.classList.remove('gallery-pin');galleryLayout();
+        document.querySelectorAll('[data-journal-filter]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.journalFilter===kind));});
+        document.getElementById('journalViewCount').textContent=photos?photoPaths.size+' photos':entries.length+' posts';
+      }
+      document.querySelectorAll('[data-journal-filter]').forEach(function(b){b.onclick=function(){journalFilter(b.dataset.journalFilter);};});journalFilter('all');
+      feed.querySelectorAll('.feed-carousel').forEach(function(carousel){
+        var slides=carousel.querySelectorAll('.feed-slide'),total=slides.length;carousel.dataset.mediaCount=total;
+        if(total>4)slides[3].dataset.moreLabel='+'+(total-4);
+        if(total>1){var button=document.createElement('button');button.type='button';button.className='feed-view-media';button.setAttribute('aria-expanded','false');button.textContent='view all '+total;button.onclick=function(){var expanded=carousel.classList.toggle('media-expanded');button.setAttribute('aria-expanded',String(expanded));button.textContent=expanded?'back to preview':'view all '+total;carousel.querySelector('.feed-carousel-track').scrollLeft=0;};carousel.appendChild(button);}
+      });
+
+      feed.querySelectorAll('.feed-images-grid').forEach(function(box){
+        var images=Array.from(box.querySelectorAll('img'));box.dataset.mediaCount=images.length;
+        images.forEach(function(image,index){var tile=document.createElement('span');tile.className='feed-photo-tile';image.replaceWith(tile);tile.appendChild(image);if(index===3&&images.length>4)tile.dataset.moreLabel='+'+(images.length-4);});
+        if(images.length>4){var button=document.createElement('button');button.type='button';button.className='feed-view-media';button.textContent='view all '+images.length;button.onclick=function(){journalLbImgs=images;journalLbIndex=0;openJournalImage();};box.after(button);}
       });
 
       feed.querySelectorAll('.feed-carousel').forEach(function(carousel) {
@@ -438,7 +519,8 @@
         if (!next) return;
         var total = track.children.length;
         function update() {
-          var index = Math.round(track.scrollLeft / track.clientWidth);
+          if(!track.clientWidth)return;
+          var index = Math.max(0,Math.min(total-1,Math.round(track.scrollLeft / track.clientWidth)));
           carousel.querySelector('.feed-carousel-count').textContent = (index + 1) + ' / ' + total;
           previous.disabled = index === 0;
           next.disabled = index === total - 1;
@@ -468,90 +550,30 @@
         });
       });
 
-      // Build archive widget
-      var monthGroups = {};
-      entries.forEach(function(entry, i) {
-        var d = new Date(entry.date);
-        var monthKey = d.getFullYear() + '-' + String(d.getMonth()).padStart(2, '0');
-        var monthNum = String(d.getMonth() + 1).padStart(2, '0');
-        var year = d.getFullYear();
-        var day = d.getDate();
+      // The shared floating writing archive renders its own month/day list.
 
-        if (!monthGroups[monthKey]) {
-          monthGroups[monthKey] = { monthNum: monthNum, year: year, days: {} };
-        }
-        if (!monthGroups[monthKey].days[day]) {
-          monthGroups[monthKey].days[day] = [];
-        }
-        monthGroups[monthKey].days[day].push(i);
-      });
-
-      var sortedMonths = Object.keys(monthGroups).sort().reverse();
-
-      sortedMonths.forEach(function(monthKey) {
-        var group = monthGroups[monthKey];
-        var totalPosts = Object.values(group.days).reduce(function(sum, arr) { return sum + arr.length; }, 0);
-
-        var monthDiv = document.createElement('div');
-        monthDiv.className = 'archive-month';
-
-        var header = document.createElement('div');
-        header.className = 'archive-month-header';
-
-        header.innerHTML =
-          '<span class="archive-month-toggle">+</span>' +
-          '<span>' + group.monthNum + '/' + group.year + '</span>' +
-          '<span class="archive-month-count">' + totalPosts + '</span>';
-
-        header.onclick = function() {
-          monthDiv.classList.toggle('open');
-          var toggle = header.querySelector('.archive-month-toggle');
-          toggle.textContent = monthDiv.classList.contains('open') ? '−' : '+';
-        };
-
-        var daysDiv = document.createElement('div');
-        daysDiv.className = 'archive-days';
-
-        var sortedDays = Object.keys(group.days).map(Number).sort(function(a, b) { return b - a; });
-
-        sortedDays.forEach(function(day) {
-          var indices = group.days[day];
-          var dayEl = document.createElement('div');
-          dayEl.className = 'archive-day';
-          var dayNum = String(day).padStart(2, '0');
-          dayEl.innerHTML = group.monthNum + '/' + dayNum + '/' + group.year +
-            '<span class="archive-day-count">(' + indices.length + ')</span>';
-
-          dayEl.onclick = function() {
-            var index = indices[0];
-            document.getElementById(entries[index].id || 'post-' + index).scrollIntoView({ behavior: 'smooth', block: 'start' });
-          };
-          daysDiv.appendChild(dayEl);
-        });
-
-        monthDiv.appendChild(header);
-        monthDiv.appendChild(daysDiv);
-        archiveBody.appendChild(monthDiv);
-      });
     });
 
   // Journal lightbox
   var journalLbImgs = [];
   var journalLbIndex = 0;
 
+  function openJournalImage(){
+    var lb=document.getElementById('journalLightbox');var selected=journalLbImgs[journalLbIndex];lb.querySelector('.lightbox-body img').src=selected.dataset&&selected.dataset.fullSrc?selected.dataset.fullSrc:selected.src;
+    lb.querySelector('.win-title').textContent='salvi.world/photos · '+(journalLbIndex+1)+' / '+journalLbImgs.length;
+    SiteWindows.open(lb);if(!lb.classList.contains('window-maximized'))lb.querySelector('.win-max').click();
+  }
   document.getElementById('journalFeed').addEventListener('click', function(e) {
     var img = e.target.closest('.feed-images img, .feed-slide img');
     if (!img) return;
     journalLbImgs = Array.prototype.slice.call(img.closest('.feed-carousel, .feed-images').querySelectorAll('img'));
     journalLbIndex = journalLbImgs.indexOf(img);
-    var lb = document.getElementById('journalLightbox');
-    lb.querySelector('.lightbox-body img').src = img.src;
-    lb.classList.add('active');
+    openJournalImage();
   });
 
   window.journalLbNav = function(dir) {
     journalLbIndex = (journalLbIndex + dir + journalLbImgs.length) % journalLbImgs.length;
-    document.querySelector('#journalLightbox .lightbox-body img').src = journalLbImgs[journalLbIndex].src;
+    openJournalImage();
   };
 
   document.addEventListener('keydown', function(e) {
@@ -569,7 +591,7 @@
     var era = document.getElementById('paintEraser'), clr = document.getElementById('paintClear');
     var on = false, dr = false, er = false, lx, ly;
     var bSize = 8, eSize = 46;
-    var accent = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#97c3a0';
+    var accent = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#262626';
     var color = accent; col.value = color;
 
     function fit() {
@@ -616,5 +638,11 @@
 </script>
 <script data-goatcounter="https://salvasalva.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
-</body>
+<script src="/scripts/site-nav.js?v=20261224-19"></script>
+<script src="/scripts/site-bridge.js?v=20261224-3"></script>
+<script src="/scripts/slash-reader.js?v=20261220-4"></script>
+<script src="/scripts/writing-archive.js?v=20261220-8"></script>
+<script src="/scripts/widget-library.js?v=20261224-19"></script>
+<script src="/scripts/art-library.js?v=20261224-25"></script><script src="/scripts/video-library.js?v=20261224-25"></script>
+<script src="/scripts/journal-image-loading.js?v=20261224-18"></script><script src="/scripts/gallery-focus.js?v=20261224-26"></script><script src="/scripts/journal-scroll-motion.js?v=20261224-25"></script></body>
 </html>

@@ -1,0 +1,3947 @@
+[
+  {
+    "id": "2e5b5be907b06b012292fe233e5b6b79b8b2b114",
+    "date": "2026-11-15T22:21:09-05:00",
+    "title": "Add 55 journal posts and full photo carousels",
+    "files": [
+      "images/instagram/DWXiKQQADiL-01.jpg",
+      "images/instagram/DWaILaDAKu5-01.jpg",
+      "images/instagram/DWaILaDAKu5-02.jpg",
+      "images/instagram/DXj7dzlAANH-01.jpg",
+      "images/instagram/DXj7dzlAANH-02.jpg",
+      "images/instagram/DXj7dzlAANH-03.jpg",
+      "images/instagram/DXkDikzALIz-01.jpg",
+      "images/instagram/DXkDikzALIz-02.jpg",
+      "images/instagram/DXkDikzALIz-03.jpg",
+      "images/instagram/DXkEWHNAE-k-01.jpg",
+      "images/instagram/DXkEWHNAE-k-02.jpg",
+      "images/instagram/DXkEWHNAE-k-03.jpg",
+      "images/instagram/DXkEWHNAE-k-04.jpg",
+      "images/instagram/DXu1VP-AIfw-01.jpg",
+      "images/instagram/DXu1VP-AIfw-02.jpg",
+      "images/instagram/DXu1VP-AIfw-03.jpg",
+      "images/instagram/DXu1VP-AIfw-04.jpg",
+      "images/instagram/DXu1VP-AIfw-05.jpg",
+      "images/instagram/DXu1t2dgGdu-01.jpg",
+      "images/instagram/DXuWtgngJzv-01.jpg",
+      "images/instagram/DXuWtgngJzv-02.jpg",
+      "images/instagram/DXuwfhejxY8-01.jpg",
+      "images/instagram/DXuyaySAFfK-01.jpg",
+      "images/instagram/DXuyaySAFfK-02.jpg",
+      "images/instagram/DXuyaySAFfK-03.jpg",
+      "images/instagram/DXuyaySAFfK-04.jpg",
+      "images/instagram/DXxB9LlkQyg-01.jpg",
+      "images/instagram/DXxB9LlkQyg-02.jpg",
+      "images/instagram/DY3g_-KAMCf-01.jpg",
+      "images/instagram/DY5va9egE5b-01.jpg",
+      "images/instagram/DY5va9egE5b-02.jpg",
+      "images/instagram/DY5xY0UgNMi-01.jpg",
+      "images/instagram/DY5xY0UgNMi-02.jpg",
+      "images/instagram/DY5xY0UgNMi-03.jpg",
+      "images/instagram/DY5xY0UgNMi-04.jpg",
+      "images/instagram/DY5xY0UgNMi-05.jpg",
+      "images/instagram/DY5zGfKAJYP-01.jpg",
+      "images/instagram/DY5zGfKAJYP-02.jpg",
+      "images/instagram/DYPMgb1gKS8-01.jpg",
+      "images/instagram/DYPMgb1gKS8-03.jpg",
+      "images/instagram/DYR_STygFTI-01.jpg",
+      "images/instagram/DZB_o39AMH9-01.jpg",
+      "images/instagram/DZjVGfFlOI9-01.jpg",
+      "images/instagram/DZjVGfFlOI9-02.jpg",
+      "images/instagram/DZjVGfFlOI9-03.jpg",
+      "images/instagram/DZjVGfFlOI9-04.jpg",
+      "images/instagram/DZjVlMMzjQP-01.jpg",
+      "images/instagram/Da1b8PnAEpa-01.jpg",
+      "images/instagram/Da1b8PnAEpa-02.jpg",
+      "images/instagram/Da1b8PnAEpa-03.jpg",
+      "images/instagram/Da1bFQyAGzP-01.jpg",
+      "images/instagram/Da1bFQyAGzP-02.jpg",
+      "images/instagram/Da1bFQyAGzP-03.jpg",
+      "images/instagram/Da1bFQyAGzP-04.jpg",
+      "images/instagram/Da1bFQyAGzP-05.jpg",
+      "images/instagram/Da1bFQyAGzP-06.jpg",
+      "images/instagram/Da1bFQyAGzP-07.jpg",
+      "images/instagram/DbJ9xNsgIFh-01.jpg",
+      "images/instagram/DbJ9xNsgIFh-02.jpg",
+      "images/instagram/DbJ9xNsgIFh-03.jpg",
+      "images/instagram/DbJ9xNsgIFh-04.jpg",
+      "images/instagram/DbJ9xNsgIFh-05.jpg",
+      "images/instagram/DbJ9xNsgIFh-06.jpg",
+      "images/instagram/DbJ9xNsgIFh-07.jpg",
+      "images/instagram/DbJ9xNsgIFh-08.jpg",
+      "images/instagram/DbJ9xNsgIFh-09.jpg",
+      "images/instagram/DbJ9xNsgIFh-10.jpg",
+      "images/instagram/DbL-YHqj__I-01.jpg",
+      "images/instagram/DbL-YHqj__I-02.jpg",
+      "images/instagram/DbL-YHqj__I-04.jpg",
+      "images/instagram/DbL-YHqj__I-05.jpg",
+      "images/instagram/DbL-YHqj__I-06.jpg",
+      "images/instagram/DbL-YHqj__I-07.jpg",
+      "images/instagram/DbL-YHqj__I-08.jpg",
+      "images/instagram/DbMp618gK68-01.jpg",
+      "images/instagram/DbMp618gK68-02.jpg",
+      "images/instagram/DbMp618gK68-03.jpg",
+      "images/instagram/DbMp618gK68-04.jpg",
+      "images/instagram/DbMp618gK68-05.jpg",
+      "images/instagram/DbMp618gK68-06.jpg",
+      "images/instagram/DbMp618gK68-07.jpg",
+      "images/instagram/DbMzandgBcW-01.jpg",
+      "images/instagram/DbMzandgBcW-02.jpg",
+      "images/instagram/DbMzandgBcW-03.jpg",
+      "images/instagram/DbMzandgBcW-04.jpg",
+      "images/instagram/DbMzandgBcW-05.jpg",
+      "images/instagram/DbMzandgBcW-06.jpg",
+      "images/instagram/DbMzandgBcW-07.jpg",
+      "images/instagram/DbMzandgBcW-08.jpg",
+      "images/instagram/DbMzandgBcW-09.jpg",
+      "images/instagram/DcCoGXiAP1I-01.jpg",
+      "images/instagram/DcCoGXiAP1I-02.jpg",
+      "images/instagram/DcCoGXiAP1I-03.jpg",
+      "images/instagram/DcCoGXiAP1I-04.jpg",
+      "images/instagram/DcCoGXiAP1I-05.jpg",
+      "images/instagram/DcCoGXiAP1I-06.jpg",
+      "images/instagram/DcCoGXiAP1I-07.jpg",
+      "images/instagram/DcCoGXiAP1I-08.jpg",
+      "images/instagram/DcCqboMgDo4-01.jpg",
+      "images/instagram/DcCqboMgDo4-02.jpg",
+      "images/instagram/DcCqboMgDo4-03.jpg",
+      "images/instagram/DcCqboMgDo4-04.jpg",
+      "images/instagram/DcCqboMgDo4-05.jpg",
+      "images/instagram/DcCqboMgDo4-06.jpg",
+      "images/instagram/DcCqboMgDo4-07.jpg",
+      "images/instagram/DcCqboMgDo4-08.jpg",
+      "images/instagram/DcCsFjpgHSl-01.jpg",
+      "images/instagram/DcCsFjpgHSl-02.jpg",
+      "images/instagram/DcCsFjpgHSl-03.jpg",
+      "images/instagram/DcCsFjpgHSl-04.jpg",
+      "images/instagram/DcCsFjpgHSl-05.jpg",
+      "images/instagram/DcCsFjpgHSl-06.jpg",
+      "images/instagram/DcCsFjpgHSl-07.jpg",
+      "images/instagram/DcCsFjpgHSl-08.jpg",
+      "images/instagram/DcCv9wRAEcT-01.jpg",
+      "images/instagram/DcCv9wRAEcT-02.jpg",
+      "images/instagram/DcCv9wRAEcT-04.jpg",
+      "images/instagram/DcCv9wRAEcT-05.jpg",
+      "images/instagram/DcCv9wRAEcT-06.jpg",
+      "images/instagram/DcCv9wRAEcT-07.jpg",
+      "images/instagram/DcCv9wRAEcT-08.jpg",
+      "images/instagram/DcCxWEMABHg-01.jpg",
+      "images/instagram/DcCxWEMABHg-02.jpg",
+      "images/instagram/DcCxWEMABHg-03.jpg",
+      "images/instagram/DcCxWEMABHg-05.jpg",
+      "images/instagram/DcCxWEMABHg-06.jpg",
+      "images/instagram/DcCxWEMABHg-07.jpg",
+      "images/instagram/DdFrbsRAAJp-01.jpg",
+      "images/instagram/DdFrbsRAAJp-02.jpg",
+      "images/instagram/DdHrT6ZDx-3-01.jpg",
+      "images/instagram/DdHrT6ZDx-3-02.jpg",
+      "images/instagram/DdHrT6ZDx-3-03.jpg",
+      "images/instagram/DdHrT6ZDx-3-04.jpg",
+      "images/instagram/DdHrT6ZDx-3-05.jpg",
+      "images/instagram/DdHrT6ZDx-3-06.jpg",
+      "images/instagram/DdHrT6ZDx-3-07.jpg",
+      "images/instagram/DdHuFCZjyzt-01.jpg",
+      "images/instagram/DdHuFCZjyzt-02.jpg",
+      "images/instagram/DdHuFCZjyzt-03.jpg",
+      "images/instagram/DdHuFCZjyzt-04.jpg",
+      "images/instagram/DeFOkYoiWz--01.jpg",
+      "images/instagram/DeFOkYoiWz--02.jpg",
+      "images/instagram/DeFOkYoiWz--03.jpg",
+      "images/instagram/DeFOkYoiWz--04.jpg",
+      "images/instagram/DeFOkYoiWz--05.jpg",
+      "images/instagram/DeFOkYoiWz--06.jpg",
+      "images/instagram/DeFQZNTiW4Y-01.jpg",
+      "images/instagram/DeFQZNTiW4Y-02.jpg",
+      "images/instagram/DeFQZNTiW4Y-03.jpg",
+      "images/instagram/DeFQZNTiW4Y-04.jpg",
+      "images/instagram/DeFQZNTiW4Y-05.jpg",
+      "images/instagram/DeFQZNTiW4Y-06.jpg",
+      "images/instagram/DeFQZNTiW4Y-07.jpg",
+      "images/instagram/DeFQZNTiW4Y-08.jpg",
+      "images/instagram/DeFQZNTiW4Y-09.jpg",
+      "images/instagram/DeFSMzMGXDg-01.jpg",
+      "images/instagram/DeFSMzMGXDg-02.jpg",
+      "images/instagram/DeFSMzMGXDg-03.jpg",
+      "images/instagram/DeFSMzMGXDg-04.jpg",
+      "images/instagram/DeFSMzMGXDg-05.jpg",
+      "images/instagram/DeFSMzMGXDg-06.jpg",
+      "images/instagram/DeFSMzMGXDg-07.jpg",
+      "images/instagram/DeFSMzMGXDg-08.jpg",
+      "images/instagram/DeFSMzMGXDg-09.jpg",
+      "images/instagram/DeFSMzMGXDg-10.jpg",
+      "images/instagram/DeFTLTLGQxr-01.jpg",
+      "images/instagram/DeFTLTLGQxr-02.jpg",
+      "images/instagram/DeFTLTLGQxr-03.jpg",
+      "images/instagram/DeFTLTLGQxr-04.jpg",
+      "images/instagram/DeFTLTLGQxr-05.jpg",
+      "images/instagram/DeFTLTLGQxr-06.jpg",
+      "images/instagram/DeFTLTLGQxr-07.jpg",
+      "images/instagram/DeFTLTLGQxr-08.jpg",
+      "images/instagram/DeFTLTLGQxr-09.jpg",
+      "images/instagram/DeFTLTLGQxr-10.jpg",
+      "images/instagram/DeFUHSPDw1N-01.jpg",
+      "images/instagram/DeFUHSPDw1N-02.jpg",
+      "images/instagram/DeFUHSPDw1N-03.jpg",
+      "images/instagram/DeFUHSPDw1N-04.jpg",
+      "images/instagram/DeFUHSPDw1N-05.jpg",
+      "images/instagram/DeFUHSPDw1N-06.jpg",
+      "images/instagram/DeFUHSPDw1N-07.jpg",
+      "images/instagram/DeFVxdkjzii-01.jpg",
+      "images/instagram/DeFVxdkjzii-02.jpg",
+      "images/instagram/DeFVxdkjzii-03.jpg",
+      "images/instagram/DeFVxdkjzii-04.jpg",
+      "images/instagram/DeFVxdkjzii-05.jpg",
+      "images/instagram/DeFVxdkjzii-06.jpg",
+      "images/instagram/DeFVxdkjzii-07.jpg",
+      "images/instagram/DeFs9sQAC64-01.jpg",
+      "images/instagram/DeFs9sQAC64-04.jpg",
+      "images/instagram/DfqmIhKAOvq-01.jpg",
+      "images/instagram/DfqmIhKAOvq-02.jpg",
+      "images/instagram/DfqmIhKAOvq-03.jpg",
+      "images/instagram/DfqmIhKAOvq-04.jpg",
+      "images/instagram/DfqmIhKAOvq-05.jpg",
+      "images/instagram/DfqmIhKAOvq-06.jpg",
+      "images/instagram/Dfqmh2EgM2G-01.jpg",
+      "images/instagram/DfqmyxagIa7-01.jpg",
+      "images/instagram/DfqokoPgP1n-01.jpg",
+      "images/instagram/DfqokoPgP1n-02.jpg",
+      "images/instagram/DfqokoPgP1n-03.jpg",
+      "images/instagram/DfqokoPgP1n-04.jpg",
+      "images/instagram/DfqpU6ogP7l-01.jpg",
+      "images/instagram/DfqpU6ogP7l-02.jpg",
+      "images/instagram/DfqpU6ogP7l-03.jpg",
+      "images/instagram/Dfqpa9HApVl-01.jpg",
+      "images/instagram/Dfqqeo2gcKU-01.jpg",
+      "images/instagram/DfqquSrAr4S-01.jpg",
+      "images/instagram/DfqrNGCgMcV-01.jpg",
+      "images/instagram/DfqrNGCgMcV-02.jpg",
+      "images/instagram/DfqrNGCgMcV-03.jpg",
+      "images/instagram/DfqrNGCgMcV-04.jpg",
+      "images/instagram/DfqrNGCgMcV-05.jpg",
+      "images/instagram/DfqrNGCgMcV-06.jpg",
+      "images/instagram/Dfu_o3KDy1u-01.jpg",
+      "images/instagram/Dfu_o3KDy1u-02.jpg",
+      "images/instagram/Dfu_o3KDy1u-03.jpg",
+      "images/instagram/Dfu_o3KDy1u-04.jpg",
+      "images/instagram/DfvAHijv23C-01.jpg",
+      "images/instagram/DfvArVaHQxz-01.jpg",
+      "images/instagram/DfvArVaHQxz-02.jpg",
+      "images/instagram/DfvArVaHQxz-03.jpg",
+      "images/instagram/DfvArVaHQxz-04.jpg",
+      "images/instagram/DfvArVaHQxz-05.jpg",
+      "images/instagram/DfvBNcVTRGc-01.jpg",
+      "images/instagram/DfvESapmX4x-01.jpg",
+      "images/instagram/DfvESapmX4x-02.jpg",
+      "images/instagram/DfvESapmX4x-03.jpg",
+      "images/instagram/DfvESapmX4x-04.jpg",
+      "images/instagram/DfvESapmX4x-05.jpg",
+      "images/instagram/DfvESapmX4x-06.jpg",
+      "index.html",
+      "journal.html",
+      "journal.json",
+      "scripts/import-journal.py"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/2e5b5be907b06b012292fe233e5b6b79b8b2b114"
+  },
+  {
+    "id": "ed87b9d45fe44fdbff3d4887e9a4dfe46a90e9ac",
+    "date": "2026-04-14T12:27:01-04:00",
+    "title": "share and stuff",
+    "files": [
+      ".DS_Store",
+      "journal.html",
+      "style/main.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/ed87b9d45fe44fdbff3d4887e9a4dfe46a90e9ac"
+  },
+  {
+    "id": "16036129e67ea0cfb27195833b785fa17ed1e05e",
+    "date": "2026-04-06T23:17:43-04:00",
+    "title": "ooo",
+    "files": [
+      ".DS_Store",
+      "assets/.DS_Store",
+      "style/main.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/16036129e67ea0cfb27195833b785fa17ed1e05e"
+  },
+  {
+    "id": "1e7daa4a6bd52b591f2856025c2f70a72db91407",
+    "date": "2026-04-06T18:34:31-04:00",
+    "title": "yes",
+    "files": [
+      "animation.html",
+      "bookgarden.html",
+      "cgi.html",
+      "fultonarts.html",
+      "index.html",
+      "style/main.css",
+      "video.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/1e7daa4a6bd52b591f2856025c2f70a72db91407"
+  },
+  {
+    "id": "6c68c3a09a283a998062c4987ebccf28ddd8631e",
+    "date": "2026-04-06T18:12:28-04:00",
+    "title": "s",
+    "files": [
+      "animation.html",
+      "art.html",
+      "bookgarden.html",
+      "cgi.html",
+      "flighthouse.html",
+      "fultonarts.html",
+      "garment.html",
+      "slash.html",
+      "slashoverpower.html",
+      "sodacan.html",
+      "syd.html",
+      "video.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/6c68c3a09a283a998062c4987ebccf28ddd8631e"
+  },
+  {
+    "id": "4fc7acbe923401d8ede564c97dc538f328b84b46",
+    "date": "2026-04-06T18:11:37-04:00",
+    "title": "fav and banner",
+    "files": [
+      "animation.html",
+      "art.html",
+      "assets/.DS_Store",
+      "assets/banner.png",
+      "assets/favicon-sun.png",
+      "bookgarden.html",
+      "cgi.html",
+      "contact.html",
+      "flighthouse.html",
+      "fultonarts.html",
+      "garment.html",
+      "index.html",
+      "info.html",
+      "journal.html",
+      "slash.html",
+      "slashoverpower.html",
+      "sodacan.html",
+      "syd.html",
+      "video.html",
+      "work.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/4fc7acbe923401d8ede564c97dc538f328b84b46"
+  },
+  {
+    "id": "2a81923caf3bfb2ae865de9f3700901c5d905de3",
+    "date": "2026-04-06T18:06:17-04:00",
+    "title": "cg",
+    "files": [
+      "assets/cgi-cover1.png",
+      "work.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/2a81923caf3bfb2ae865de9f3700901c5d905de3"
+  },
+  {
+    "id": "4cf0aa13971fbc6c1234003476937892a3910f87",
+    "date": "2026-04-06T18:05:01-04:00",
+    "title": "updates",
+    "files": [
+      ".DS_Store",
+      ".claude/launch.json",
+      "assets/.DS_Store",
+      "assets/cgi-cover.png",
+      "assets/flighthouse/1.png",
+      "assets/flighthouse/2-1.png",
+      "assets/flighthouse/2-2.png",
+      "assets/flighthouse/3-1.png",
+      "assets/flighthouse/3-2.png",
+      "assets/flighthouse/4-1.png",
+      "assets/flighthouse/4-2.png",
+      "assets/flighthouse/Copy-of-Flighthouse-Music-Marketing-Deck-2023.pptx.png",
+      "assets/flighthouse/FLIGHTCREW-ONE-SHEET.png",
+      "assets/flighthouse/fh---branding-one-page-2.png",
+      "assets/flighthouse/fh-branding1.png",
+      "assets/slashovepower/.DS_Store",
+      "assets/slashovepower/18.png",
+      "assets/slashovepower/3dlogo.png",
+      "assets/slashovepower/3f7ee362-3374-49ba-8c79-dcf948300e23.png",
+      "assets/slashovepower/Coda-Regular.otf",
+      "assets/slashovepower/IMG-0267.JPG",
+      "assets/slashovepower/KISSPOWER.png",
+      "assets/slashovepower/Screen Shot 2020-09-29 at 11.37.07 AM.PNG",
+      "assets/slashovepower/Screen Shot 2020-09-29 at 11.45.00 AM.JPG",
+      "assets/slashovepower/Untitled-1.png",
+      "assets/slashovepower/a617f5be-1908-4bae-b447-895d31d07795.jpg",
+      "assets/slashovepower/aleinstore.png",
+      "assets/slashovepower/c6812cb6-88f4-40af-8f11-7b7a8cba19da.jpg",
+      "assets/slashovepower/capblank.png",
+      "assets/slashovepower/dennisREDBORDER.png",
+      "assets/slashovepower/drawn 3d alien car.png",
+      "assets/slashovepower/evilPOWER.png",
+      "assets/slashovepower/favicon.png",
+      "assets/slashovepower/hurakan-id.png",
+      "assets/slashovepower/hurakan-id2.png",
+      "assets/slashovepower/imgi_10_Screenshot-156.png",
+      "assets/slashovepower/imgi_12_Screenshot-157.png",
+      "assets/slashovepower/instapost.png",
+      "assets/slashovepower/kissme.png",
+      "assets/slashovepower/liarliar.png",
+      "assets/slashovepower/oopppp.png",
+      "assets/slashovepower/op2.jpg",
+      "assets/slashovepower/opflames.png",
+      "assets/slashovepower/opskull.png",
+      "assets/slashovepower/overpowerBOXlogo.png",
+      "assets/slashovepower/playlist-cover-1.png",
+      "assets/slashovepower/retroADforWEBSITE.jpg",
+      "assets/slashovepower/runningman.png",
+      "assets/slashovepower/sunnysideMOCKUP.png",
+      "assets/slashovepower/websitelogo.jpg",
+      "assets/soda can/.DS_Store",
+      "assets/soda can/Sodacan-Regular.otf",
+      "assets/soda can/dunvev3.png",
+      "assets/soda can/inspo.jpg",
+      "assets/soda can/metalsoda.png",
+      "assets/soda can/sodacan-letters-colors.png",
+      "assets/soda can/sodacan-letters-red_1-ezgif.com-video-to-gif-converter.gif",
+      "assets/soda can/sodacan-poster-final-1.png",
+      "assets/syd/.DS_Store",
+      "assets/syd/11syd-tour-poster-addedname.png",
+      "assets/syd/BHC_packaging.png",
+      "assets/syd/BHC_vinyl.png",
+      "assets/syd/SYD-SLEEVE-V2.png",
+      "assets/syd/SYD_ALBUM_COVER_4kversion-1.png",
+      "assets/syd/SYD_COVER_DONE-4k-1.png",
+      "assets/syd/Screenshot (33).png",
+      "assets/syd/syd-splice1.png",
+      "assets/wearable/.DS_Store",
+      "assets/wearable/333.png",
+      "assets/wearable/444.png",
+      "assets/wearable/67090394_179423613092484_7052322731537170142_n.jpg",
+      "assets/wearable/IMG-7927.jpg",
+      "assets/wearable/IMG-9088 (1).jpg",
+      "assets/wearable/ezgif-2-d0f0074c5a13.gif",
+      "assets/wearable/hermit boot sketch bottom.png",
+      "assets/wearable/hermit boot sketch1.png",
+      "assets/wearable/hoodies.png",
+      "assets/wearable/hurakan hoodie 2.png",
+      "assets/wearable/hurakan hoodie 5.png",
+      "assets/wearable/hurakan hoodie one.png",
+      "assets/wearable/hurakan hoodie.png",
+      "assets/wearable/imgi_11_88458005_1598770500288139_7017372174516552565_n.jpg",
+      "assets/wearable/imgi_16_87598923_188212189136915_3468217781902926330_n.jpg",
+      "assets/wearable/imgi_17_353756493_776624297531737_3968884964499032629_n.jpg",
+      "assets/wearable/imgi_18_354135378_1048179169499285_3195450555745490586_n-1.jpg",
+      "assets/wearable/imgi_1_345097269_644382547532090_5448800625892268192_n.jpg",
+      "assets/wearable/imgi_20_88310957_630515054454421_7108079470038540293_n.jpg",
+      "assets/wearable/imgi_23_88931502_150537006413556_6497164553843068895_n.jpg",
+      "assets/wearable/imgi_24_88458005_1598770500288139_7017372174516552565_n.jpg",
+      "assets/wearable/imgi_4_353756493_776624297531737_3968884964499032629_n.jpg",
+      "assets/wearable/imgi_8_354727934_2544716862371678_1297665659576438230_n.jpg",
+      "flighthouse.html",
+      "garment.html",
+      "index.html",
+      "slashoverpower.html",
+      "sodacan.html",
+      "style/main.css",
+      "syd.html",
+      "work.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/4cf0aa13971fbc6c1234003476937892a3910f87"
+  },
+  {
+    "id": "bdd98c3c04fe6b496215457289675459ac44138d",
+    "date": "2026-04-03T16:40:52-04:00",
+    "title": "boom",
+    "files": [
+      "animation.html",
+      "art.html",
+      "assets/.DS_Store",
+      "bookgarden.html",
+      "cgi.html",
+      "contact.html",
+      "fultonarts.html",
+      "index.html",
+      "info.html",
+      "journal.html",
+      "robots.txt",
+      "sitemap.xml",
+      "slash.html",
+      "video.html",
+      "work.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/bdd98c3c04fe6b496215457289675459ac44138d"
+  },
+  {
+    "id": "ee77480af7447c70411577b0834a2750513ef1f7",
+    "date": "2026-04-03T16:31:09-04:00",
+    "title": "yes",
+    "files": [
+      ".DS_Store",
+      "assets/.DS_Store",
+      "work.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/ee77480af7447c70411577b0834a2750513ef1f7"
+  },
+  {
+    "id": "cdcba91eb682bb5232dbe853bd70fe76c4299aad",
+    "date": "2026-04-03T16:16:20-04:00",
+    "title": "music vids",
+    "files": [
+      ".DS_Store",
+      "assets/.DS_Store",
+      "video.html",
+      "work.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/cdcba91eb682bb5232dbe853bd70fe76c4299aad"
+  },
+  {
+    "id": "d39b237f598fa64696d813ef5bd2cf011c07f954",
+    "date": "2026-04-02T19:36:37-04:00",
+    "title": "Update journal.html",
+    "files": [
+      "journal.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/d39b237f598fa64696d813ef5bd2cf011c07f954"
+  },
+  {
+    "id": "a984e729b5ef1e63b8d7a448d97331110ec00d63",
+    "date": "2026-04-02T19:32:59-04:00",
+    "title": "bam",
+    "files": [
+      ".DS_Store",
+      "animation.html",
+      "art.html",
+      "assets/.DS_Store",
+      "assets/art.png",
+      "assets/art/.DS_Store",
+      "assets/art/00POSTluci.jpg",
+      "assets/art/art 4.gif",
+      "assets/art/art-grid.PNG",
+      "assets/art/eternal whispers.png",
+      "assets/art/free the ruler.png",
+      "assets/art/imgi_10_flesh2-Edit.png",
+      "assets/art/imgi_11_ver2.png",
+      "assets/art/imgi_12_handofgod-FINAL.png",
+      "assets/art/imgi_13_POSTER8k.jpg",
+      "assets/art/imgi_15_mirrorv4-Edit.png",
+      "assets/art/imgi_16_apoetnamedrevolver.png",
+      "assets/art/imgi_17_5ef11b78-19b2-406a-8728-4581c8a67ba5_rw_1200.jpg",
+      "assets/art/imgi_18_RIBCAGE-final.png",
+      "assets/art/imgi_20_d4476e3a-0016-4546-a745-f91f25964b8c_rw_1200.png",
+      "assets/art/imgi_22_69632218-4d4f-4ab8-a8d2-a077ac2202df_rw_1200.png",
+      "assets/art/imgi_24_earthling-forpaint-Edit.png",
+      "assets/art/imgi_25_IMG_0315-1.png",
+      "assets/art/imgi_26_IMG_0301-1.png",
+      "assets/art/imgi_3_ezgif.com-gif-maker-2.gif",
+      "assets/art/imgi_7_judas-sky-final-Edit.png",
+      "assets/art/imgi_8_paradise-lost-large.png",
+      "assets/art/imgi_9_xmas4-Edit.png",
+      "assets/art/king of hearts.png",
+      "assets/art/me working.gif",
+      "assets/art/we who wrestle (FINAL).PNG",
+      "assets/viewmore.png",
+      "bookgarden.html",
+      "cgi.html",
+      "contact.html",
+      "fultonarts.html",
+      "index.html",
+      "info.html",
+      "journal.html",
+      "scripts/shared.js",
+      "slash.html",
+      "style/main.css",
+      "work.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/a984e729b5ef1e63b8d7a448d97331110ec00d63"
+  },
+  {
+    "id": "91a13ae5eeff0ad30d0e58a2eb25004a784ea1c7",
+    "date": "2026-04-02T18:00:27-04:00",
+    "title": "Update shared.js",
+    "files": [
+      "scripts/shared.js"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/91a13ae5eeff0ad30d0e58a2eb25004a784ea1c7"
+  },
+  {
+    "id": "77182829a818668e8813ed2f479fd49f865ec70b",
+    "date": "2026-04-02T17:54:00-04:00",
+    "title": "boom 2",
+    "files": [
+      ".DS_Store",
+      "art.html",
+      "assets/slash-art.jpg",
+      "contact.html",
+      "index.html",
+      "info.html",
+      "journal.html",
+      "scripts/shared.js",
+      "slash.html",
+      "style/main.css",
+      "work.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/77182829a818668e8813ed2f479fd49f865ec70b"
+  },
+  {
+    "id": "4b3ec01519e76eca54eb0172efa9bdf48e386df0",
+    "date": "2026-04-02T16:45:36-04:00",
+    "title": "lol",
+    "files": [
+      ".DS_Store",
+      "assets/.DS_Store",
+      "assets/cgi/.DS_Store",
+      "assets/cgi/2.png",
+      "assets/cgi/3.png",
+      "assets/cgi/329213199_146398431496574_6033404244661454437_n.jpg",
+      "assets/cgi/340786212_754181049567910_2235790537437137201_n.jpg",
+      "assets/cgi/341030511_769012734568139_689470924360261679_n.jpg",
+      "assets/cgi/4.png",
+      "assets/cgi/5.png",
+      "assets/cgi/6.png",
+      "assets/cgi/7.png",
+      "assets/cgi/8.png",
+      "assets/cgi/9.png",
+      "assets/cgi/CGI-3D-Scanning-Deck.png",
+      "assets/cgi/cg-landscape-cover.png",
+      "assets/cgi/cgi-cover.png",
+      "assets/cgi/cgi-disc.png",
+      "assets/cgi/cgi_videogame_cd.glb",
+      "bookgarden.html",
+      "cgi.html",
+      "fultonarts.html",
+      "index.html",
+      "style/main.css",
+      "work.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/4b3ec01519e76eca54eb0172efa9bdf48e386df0"
+  },
+  {
+    "id": "1a10a70c0beb0359c5e4b01da8b35f5d2ff7b65e",
+    "date": "2026-04-02T12:43:30-04:00",
+    "title": "yuh",
+    "files": [
+      "art.html",
+      "contact.html",
+      "index.html",
+      "info.html",
+      "journal.html",
+      "style/main.css",
+      "work.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/1a10a70c0beb0359c5e4b01da8b35f5d2ff7b65e"
+  },
+  {
+    "id": "33e5e0c3e4448a9e7337d3e69cace5e071073d4b",
+    "date": "2026-04-02T00:00:33-04:00",
+    "title": "canvas better",
+    "files": [
+      "journal.html",
+      "style/main.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/33e5e0c3e4448a9e7337d3e69cace5e071073d4b"
+  },
+  {
+    "id": "d91bf6da2cd989da944d7134b17c421a46cc2b1c",
+    "date": "2026-04-01T23:52:08-04:00",
+    "title": "drawing",
+    "files": [
+      "index.html",
+      "journal.html",
+      "scripts/shared.js",
+      "style/main.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/d91bf6da2cd989da944d7134b17c421a46cc2b1c"
+  },
+  {
+    "id": "9ba85d525abcba79d52964bf0d297381c9e01fe6",
+    "date": "2026-04-01T22:17:38-04:00",
+    "title": "bop",
+    "files": [
+      "scripts/shared.js",
+      "style/main.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/9ba85d525abcba79d52964bf0d297381c9e01fe6"
+  },
+  {
+    "id": "a375615973aa8c250aefb226c946dc7de4f49149",
+    "date": "2026-04-01T22:13:00-04:00",
+    "title": "bam",
+    "files": [
+      "scripts/shared.js",
+      "style/main.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/a375615973aa8c250aefb226c946dc7de4f49149"
+  },
+  {
+    "id": "755284a390945bd252c3d878f4b2c94e9822264c",
+    "date": "2026-04-01T22:03:32-04:00",
+    "title": "boom boom",
+    "files": [
+      "index.html",
+      "journal.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/755284a390945bd252c3d878f4b2c94e9822264c"
+  },
+  {
+    "id": "b519486911ed588231dbf23224025f2ce2bb94f9",
+    "date": "2026-04-01T21:55:08-04:00",
+    "title": "boom",
+    "files": [
+      "art.html",
+      "contact.html",
+      "index.html",
+      "info.html",
+      "journal.html",
+      "scripts/shared.js",
+      "style/main.css",
+      "work.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/b519486911ed588231dbf23224025f2ce2bb94f9"
+  },
+  {
+    "id": "6ea5f0d42b0f47cd8edadff42a8cd4918d346cc2",
+    "date": "2026-04-01T21:34:02-04:00",
+    "title": "big one",
+    "files": [
+      ".DS_Store",
+      "3d character.glb",
+      "art.html",
+      "contact.html",
+      "hero.glb",
+      "index.html",
+      "info.html",
+      "journal.html",
+      "style/main.css",
+      "work.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/6ea5f0d42b0f47cd8edadff42a8cd4918d346cc2"
+  },
+  {
+    "id": "c4c547222ed77600e0e521df3a9d6d9db374f8e9",
+    "date": "2026-04-01T17:48:23-04:00",
+    "title": "Update main.css",
+    "files": [
+      "style/main.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/c4c547222ed77600e0e521df3a9d6d9db374f8e9"
+  },
+  {
+    "id": "738f02a32c541311c818cd02452ece68761bcc0a",
+    "date": "2026-04-01T17:43:34-04:00",
+    "title": "layouts",
+    "files": [
+      "index.html",
+      "journal.html",
+      "style/main.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/738f02a32c541311c818cd02452ece68761bcc0a"
+  },
+  {
+    "id": "483e1ffa2c63bb099c4ded0b248826e37c2165ac",
+    "date": "2026-04-01T17:26:01-04:00",
+    "title": "new new",
+    "files": [
+      "art.html",
+      "contact.html",
+      "index.html",
+      "index2.html",
+      "info.html",
+      "journal.html",
+      "old.html",
+      "slash.html",
+      "work.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/483e1ffa2c63bb099c4ded0b248826e37c2165ac"
+  },
+  {
+    "id": "a7a5323933695d9eec7633983e168dd48a24d51b",
+    "date": "2026-04-01T17:10:59-04:00",
+    "title": "Merge branch 'master' of https://github.com/salviii/salviii.github.io",
+    "files": [],
+    "url": "https://github.com/salviii/salviii.github.io/commit/a7a5323933695d9eec7633983e168dd48a24d51b"
+  },
+  {
+    "id": "0941cb08603626ca039871de30562b1d8c1b71c6",
+    "date": "2026-04-01T17:10:57-04:00",
+    "title": "Update journal.html",
+    "files": [
+      "journal.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/0941cb08603626ca039871de30562b1d8c1b71c6"
+  },
+  {
+    "id": "f5a83afdc5ec2cd41a98e19afb8b6de26bf77d06",
+    "date": "2026-04-01T17:10:24-04:00",
+    "title": "v22",
+    "files": [
+      ".DS_Store",
+      "art.html",
+      "contact.html",
+      "images/img-000.jpg",
+      "images/img-001.jpg",
+      "images/img-002.jpg",
+      "images/img-003.jpg",
+      "images/img-004.jpg",
+      "images/img-005.jpg",
+      "images/img-006.jpg",
+      "images/img-007.jpg",
+      "images/img-008.jpg",
+      "images/img-009.jpg",
+      "images/img-010.jpg",
+      "images/img-011.jpg",
+      "images/img-012.jpg",
+      "images/img-013.jpg",
+      "images/img-014.jpg",
+      "images/img-015.jpg",
+      "images/img-016.jpg",
+      "images/img-017.jpg",
+      "images/img-018.jpg",
+      "images/img-019.jpg",
+      "images/img-020.jpg",
+      "images/img-021.jpg",
+      "images/img-022.jpg",
+      "images/img-023.jpg",
+      "images/img-024.jpg",
+      "images/img-025.jpg",
+      "images/img-026.jpg",
+      "images/img-027.jpg",
+      "images/img-028.jpg",
+      "images/img-029.jpg",
+      "images/img-030.jpg",
+      "images/img-031.jpg",
+      "images/img-032.jpg",
+      "images/img-033.jpg",
+      "images/img-034.jpg",
+      "images/img-035.jpg",
+      "images/img-036.jpg",
+      "images/img-037.jpg",
+      "images/img-038.jpg",
+      "images/img-039.jpg",
+      "images/img-040.jpg",
+      "images/img-041.jpg",
+      "images/img-042.jpg",
+      "images/img-043.jpg",
+      "images/img-044.jpg",
+      "images/img-045.jpg",
+      "images/img-046.jpg",
+      "images/img-047.jpg",
+      "images/img-048.jpg",
+      "images/img-049.jpg",
+      "images/img-050.jpg",
+      "images/img-051.jpg",
+      "images/img-052.jpg",
+      "images/img-053.jpg",
+      "images/img-054.jpg",
+      "images/img-055.jpg",
+      "images/img-056.jpg",
+      "images/img-057.jpg",
+      "images/img-058.jpg",
+      "images/img-059.jpg",
+      "images/img-060.jpg",
+      "images/img-061.jpg",
+      "images/img-062.jpg",
+      "images/img-063.jpg",
+      "images/img-064.jpg",
+      "images/img-065.jpg",
+      "images/img-066.jpg",
+      "images/img-067.jpg",
+      "images/img-068.jpg",
+      "images/img-069.jpg",
+      "images/img-070.jpg",
+      "images/img-071.jpg",
+      "images/img-072.jpg",
+      "images/img-073.jpg",
+      "images/img-074.jpg",
+      "images/img-075.jpg",
+      "images/img-076.jpg",
+      "images/img-077.jpg",
+      "images/img-078.jpg",
+      "images/img-079.jpg",
+      "images/img-080.jpg",
+      "images/img-081.jpg",
+      "images/img-082.jpg",
+      "images/img-083.jpg",
+      "images/img-084.jpg",
+      "images/img-085.jpg",
+      "images/img-086.jpg",
+      "images/img-087.jpg",
+      "images/img-088.jpg",
+      "images/img-089.jpg",
+      "images/img-090.jpg",
+      "images/img-091.jpg",
+      "images/img-092.jpg",
+      "images/img-093.jpg",
+      "images/img-094.jpg",
+      "images/img-095.jpg",
+      "images/img-096.jpg",
+      "images/img-097.jpg",
+      "images/img-098.jpg",
+      "images/img-099.jpg",
+      "images/img-100.jpg",
+      "images/img-101.jpg",
+      "images/img-102.jpg",
+      "images/img-103.jpg",
+      "images/img-104.jpg",
+      "images/img-105.jpg",
+      "images/img-106.jpg",
+      "images/img-107.jpg",
+      "images/img-108.jpg",
+      "images/img-109.jpg",
+      "images/img-110.jpg",
+      "images/img-111.jpg",
+      "images/img-112.jpg",
+      "images/img-113.jpg",
+      "images/img-114.jpg",
+      "images/img-115.jpg",
+      "images/img-116.jpg",
+      "images/img-117.jpg",
+      "images/img-118.jpg",
+      "images/img-119.jpg",
+      "images/img-120.jpg",
+      "images/img-121.jpg",
+      "images/img-122.jpg",
+      "images/img-123.jpg",
+      "images/img-124.jpg",
+      "images/img-125.jpg",
+      "images/img-126.jpg",
+      "images/img-127.jpg",
+      "images/img-128.jpg",
+      "images/img-129.jpg",
+      "images/img-130.jpg",
+      "images/img-131.jpg",
+      "images/img-132.jpg",
+      "images/img-133.jpg",
+      "images/img-134.jpg",
+      "images/img-135.jpg",
+      "images/img-136.jpg",
+      "images/img-137.jpg",
+      "images/img-138.jpg",
+      "images/img-139.jpg",
+      "images/img-140.jpg",
+      "images/img-141.jpg",
+      "images/img-142.jpg",
+      "images/img-143.jpg",
+      "images/img-144.jpg",
+      "images/img-145.jpg",
+      "images/img-146.jpg",
+      "images/img-147.jpg",
+      "images/img-148.jpg",
+      "images/img-149.jpg",
+      "images/img-150.jpg",
+      "images/img-151.jpg",
+      "images/img-152.jpg",
+      "images/img-153.jpg",
+      "images/img-154.jpg",
+      "images/img-155.jpg",
+      "images/img-156.jpg",
+      "images/img-157.jpg",
+      "images/img-158.jpg",
+      "images/img-159.jpg",
+      "images/img-160.jpg",
+      "images/img-161.jpg",
+      "images/img-162.jpg",
+      "images/img-163.jpg",
+      "images/img-164.jpg",
+      "index.html",
+      "info.html",
+      "journal.docx",
+      "journal.html",
+      "journal.json",
+      "style/main.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/f5a83afdc5ec2cd41a98e19afb8b6de26bf77d06"
+  },
+  {
+    "id": "30a34dc869f23471f2b67b7f6b0dc6a1a213d9d5",
+    "date": "2026-04-01T16:00:01-04:00",
+    "title": "Create CNAME",
+    "files": [
+      "CNAME"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/30a34dc869f23471f2b67b7f6b0dc6a1a213d9d5"
+  },
+  {
+    "id": "36e2511cdade56f7c6be372eebd64b2a4ada777d",
+    "date": "2026-04-01T15:57:26-04:00",
+    "title": "updateeee",
+    "files": [
+      ".DS_Store",
+      "about.html",
+      "art.html",
+      "assets/.DS_Store",
+      "assets/animation-grid.gif",
+      "assets/art-grid.PNG",
+      "assets/bookgarden-grid.png",
+      "assets/fulton-grid.png",
+      "assets/garment-grid.png",
+      "assets/overpower-grid.png",
+      "assets/sodacan-grid.png",
+      "contact.html",
+      "index.html",
+      "info.html",
+      "journal.html",
+      "old.html",
+      "style/main.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/36e2511cdade56f7c6be372eebd64b2a4ada777d"
+  },
+  {
+    "id": "f4000c3a75eea64b3dd70973161a29fa86afe072",
+    "date": "2026-04-01T01:53:02-04:00",
+    "title": "more",
+    "files": [
+      ".DS_Store",
+      "index.html",
+      "style/main.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/f4000c3a75eea64b3dd70973161a29fa86afe072"
+  },
+  {
+    "id": "3e742ad31908d56ef2698c57e489cdd2c2767a52",
+    "date": "2026-03-31T23:36:26-04:00",
+    "title": "Update .DS_Store",
+    "files": [
+      ".DS_Store"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/3e742ad31908d56ef2698c57e489cdd2c2767a52"
+  },
+  {
+    "id": "310561802e467508b1fe56aed2e35a493b48d10e",
+    "date": "2026-03-31T23:33:49-04:00",
+    "title": "oops x2",
+    "files": [
+      "old old pre 2026/.DS_Store",
+      "old old pre 2026/3d character.blend",
+      "old old pre 2026/3d character.blend1",
+      "old old pre 2026/about.html",
+      "old old pre 2026/art.html",
+      "old old pre 2026/assets/.DS_Store",
+      "old old pre 2026/assets/00POSTluci.jpg",
+      "old old pre 2026/assets/259722229_829025114507531_7702079918460797303_n.jpg",
+      "old old pre 2026/assets/IMG_0829.heic",
+      "old old pre 2026/assets/IMG_3407.JPG",
+      "old old pre 2026/assets/Screenshot (33).png",
+      "old old pre 2026/assets/Screenshot (68).png",
+      "old old pre 2026/assets/Untitled_Artwork.png",
+      "old old pre 2026/assets/art 4.gif",
+      "old old pre 2026/assets/art.png",
+      "old old pre 2026/assets/bamboo.png",
+      "old old pre 2026/assets/cgi-cover.png",
+      "old old pre 2026/assets/cgi.png",
+      "old old pre 2026/assets/coconut water swamp breakfast.mp3",
+      "old old pre 2026/assets/eternal whispers.png",
+      "old old pre 2026/assets/free the ruler.png",
+      "old old pre 2026/assets/fulton.png",
+      "old old pre 2026/assets/gggarment design.png",
+      "old old pre 2026/assets/hand.jpg",
+      "old old pre 2026/assets/hoko-hazy-salvi(1).gif",
+      "old old pre 2026/assets/imgi_10_ezgif.com-gif-maker-1.gif",
+      "old old pre 2026/assets/imgi_28_IMG-7927.png",
+      "old old pre 2026/assets/imgi_32_67090394_179423613092484_7052322731537170142_n.jpg",
+      "old old pre 2026/assets/imgi_33_ezgif.com-gif-maker-2.gif",
+      "old old pre 2026/assets/imgi_43_3dlogo.png",
+      "old old pre 2026/assets/imgi_44_Screenshot-149.png",
+      "old old pre 2026/assets/imgi_45_ezgif.com-gif-maker-22.gif",
+      "old old pre 2026/assets/king of hearts.png",
+      "old old pre 2026/assets/lidar shoe.gif",
+      "old old pre 2026/assets/marta card AR.gif",
+      "old old pre 2026/assets/me working.gif",
+      "old old pre 2026/assets/me.jpg",
+      "old old pre 2026/assets/musiiic.mp3",
+      "old old pre 2026/assets/nyc met photo.JPG",
+      "old old pre 2026/assets/orbit.glb",
+      "old old pre 2026/assets/salva idle tabs.glb",
+      "old old pre 2026/assets/salva logo.png",
+      "old old pre 2026/assets/salva-character-idle-empty--with-shoes-.glb",
+      "old old pre 2026/assets/sketch.png",
+      "old old pre 2026/assets/slash-art.jpg",
+      "old old pre 2026/assets/sodacan-cover.png",
+      "old old pre 2026/assets/sun dark.png",
+      "old old pre 2026/assets/sun.png",
+      "old old pre 2026/assets/syd-cover.png",
+      "old old pre 2026/assets/third eye.gif",
+      "old old pre 2026/assets/we who wrestle (FINAL).PNG",
+      "old old pre 2026/assets/xerox.jpg",
+      "old old pre 2026/contact.html",
+      "old old pre 2026/index-projects.html",
+      "old old pre 2026/index.html",
+      "old old pre 2026/journal.html",
+      "old old pre 2026/scripts/.DS_Store",
+      "old old pre 2026/scripts/model-viewer.min.js",
+      "old old pre 2026/slash.html",
+      "old old pre 2026/v1/.DS_Store",
+      "old old pre 2026/v1/3d character.blend",
+      "old old pre 2026/v1/3d character.blend1",
+      "old old pre 2026/v1/about.html",
+      "old old pre 2026/v1/art.html",
+      "old old pre 2026/v1/assets/.DS_Store",
+      "old old pre 2026/v1/assets/00POSTluci.jpg",
+      "old old pre 2026/v1/assets/259722229_829025114507531_7702079918460797303_n.jpg",
+      "old old pre 2026/v1/assets/IMG_0829.heic",
+      "old old pre 2026/v1/assets/IMG_3407.JPG",
+      "old old pre 2026/v1/assets/Screenshot (33).png",
+      "old old pre 2026/v1/assets/Screenshot (68).png",
+      "old old pre 2026/v1/assets/Untitled_Artwork.png",
+      "old old pre 2026/v1/assets/art 4.gif",
+      "old old pre 2026/v1/assets/art.png",
+      "old old pre 2026/v1/assets/bamboo.png",
+      "old old pre 2026/v1/assets/cgi-cover.png",
+      "old old pre 2026/v1/assets/cgi.png",
+      "old old pre 2026/v1/assets/character.glb",
+      "old old pre 2026/v1/assets/coconut water swamp breakfast.mp3",
+      "old old pre 2026/v1/assets/eternal whispers.png",
+      "old old pre 2026/v1/assets/free the ruler.png",
+      "old old pre 2026/v1/assets/fulton.png",
+      "old old pre 2026/v1/assets/gggarment design.png",
+      "old old pre 2026/v1/assets/hand.jpg",
+      "old old pre 2026/v1/assets/hoko-hazy-salvi(1).gif",
+      "old old pre 2026/v1/assets/imgi_10_ezgif.com-gif-maker-1.gif",
+      "old old pre 2026/v1/assets/imgi_28_IMG-7927.png",
+      "old old pre 2026/v1/assets/imgi_32_67090394_179423613092484_7052322731537170142_n.jpg",
+      "old old pre 2026/v1/assets/imgi_33_ezgif.com-gif-maker-2.gif",
+      "old old pre 2026/v1/assets/imgi_43_3dlogo.png",
+      "old old pre 2026/v1/assets/imgi_44_Screenshot-149.png",
+      "old old pre 2026/v1/assets/imgi_45_ezgif.com-gif-maker-22.gif",
+      "old old pre 2026/v1/assets/king of hearts.png",
+      "old old pre 2026/v1/assets/lidar shoe.gif",
+      "old old pre 2026/v1/assets/marta card AR.gif",
+      "old old pre 2026/v1/assets/me working.gif",
+      "old old pre 2026/v1/assets/musiiic.mp3",
+      "old old pre 2026/v1/assets/nyc met photo.JPG",
+      "old old pre 2026/v1/assets/orbit.glb",
+      "old old pre 2026/v1/assets/orbit2.glb",
+      "old old pre 2026/v1/assets/salva logo.png",
+      "old old pre 2026/v1/assets/salva-character-idle-empty--with-shoes-.glb",
+      "old old pre 2026/v1/assets/sketch.png",
+      "old old pre 2026/v1/assets/slash-art.jpg",
+      "old old pre 2026/v1/assets/sodacan-cover.png",
+      "old old pre 2026/v1/assets/sun dark.png",
+      "old old pre 2026/v1/assets/sun.png",
+      "old old pre 2026/v1/assets/syd-cover.png",
+      "old old pre 2026/v1/assets/third eye.gif",
+      "old old pre 2026/v1/assets/we who wrestle (FINAL).PNG",
+      "old old pre 2026/v1/contact.html",
+      "old old pre 2026/v1/index.html",
+      "old old pre 2026/v1/journal.html",
+      "old old pre 2026/v1/scripts/.DS_Store",
+      "old old pre 2026/v1/scripts/model-viewer.min.js",
+      "old old pre 2026/v1/slash.html",
+      "stylesheet.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/310561802e467508b1fe56aed2e35a493b48d10e"
+  },
+  {
+    "id": "4ba999f02311e26fd1e1a8fe818c078a5d67b19f",
+    "date": "2026-03-31T23:32:45-04:00",
+    "title": "Fix 404 for main.css by removing *.css from .gitignore",
+    "files": [
+      ".gitignore",
+      "style/main.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/4ba999f02311e26fd1e1a8fe818c078a5d67b19f"
+  },
+  {
+    "id": "650e6fc7d0fefea4e8a957183267ef741cc3df83",
+    "date": "2026-03-31T22:53:25-04:00",
+    "title": "Update index.html",
+    "files": [
+      "index.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/650e6fc7d0fefea4e8a957183267ef741cc3df83"
+  },
+  {
+    "id": "15cb5885d28ce06324bc107fd179e88b9b6f7bf6",
+    "date": "2026-03-31T22:48:09-04:00",
+    "title": "oops",
+    "files": [
+      "index.html",
+      "index2.html",
+      "new home/home.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/15cb5885d28ce06324bc107fd179e88b9b6f7bf6"
+  },
+  {
+    "id": "eef703ce91a66b3c79b412db6da2e31e13368464",
+    "date": "2026-03-31T22:46:54-04:00",
+    "title": "2026 folio barebones v1",
+    "files": [
+      "assets/.DS_Store",
+      "assets/metal.PNG",
+      "assets/spawn.png",
+      "assets/sun.png",
+      "foto work/.DS_Store",
+      "foto work/IMG_01.jpg",
+      "foto work/IMG_0202.JPG",
+      "foto work/IMG_0207.JPG",
+      "foto work/IMG_0208.JPG",
+      "foto work/IMG_0209.JPG",
+      "foto work/IMG_0210.JPG",
+      "foto work/IMG_0211.JPG",
+      "foto work/IMG_0212.JPG",
+      "foto work/IMG_0213.JPG",
+      "foto work/IMG_0214.JPG",
+      "foto work/IMG_0215.JPG",
+      "foto work/IMG_0216.JPG",
+      "foto work/IMG_0217.JPG",
+      "foto work/IMG_0218.JPG",
+      "foto work/IMG_0219.JPG",
+      "foto work/IMG_0220.JPG",
+      "foto work/IMG_0221.JPG",
+      "foto work/IMG_0222.JPG",
+      "foto work/IMG_0223.JPG",
+      "foto work/IMG_0224.JPG",
+      "foto work/IMG_0225.JPG",
+      "foto work/IMG_0226.JPG",
+      "foto work/IMG_0227.JPG",
+      "foto work/IMG_0228.JPG",
+      "foto work/IMG_0229.JPG",
+      "foto work/IMG_0230.JPG",
+      "foto work/IMG_0231.JPG",
+      "foto work/IMG_0232.JPG",
+      "foto work/IMG_0233.JPG",
+      "foto work/IMG_0234.JPG",
+      "foto work/IMG_0235.JPG",
+      "foto work/IMG_0236.JPG",
+      "foto work/IMG_0237.JPG",
+      "foto work/IMG_0239.JPG",
+      "foto work/IMG_0240.JPG",
+      "foto work/IMG_0241.JPG",
+      "foto work/IMG_0242.JPG",
+      "foto work/IMG_0243.JPG",
+      "foto work/IMG_0244.JPG",
+      "foto work/IMG_0245.JPG",
+      "foto work/IMG_0246.JPG",
+      "foto work/IMG_0247.jpg",
+      "foto work/IMG_0248.JPG",
+      "foto work/IMG_0249.JPG",
+      "foto work/IMG_0250.jpg",
+      "foto work/IMG_0253.JPG",
+      "foto work/IMG_0254.JPG",
+      "foto work/IMG_0255.JPG",
+      "foto work/IMG_0256.JPG",
+      "foto work/IMG_0495.JPG",
+      "foto work/IMG_2196.PNG",
+      "foto work/IMG_294.jpg",
+      "foto work/IMG_4198.jpg",
+      "foto work/IMG_5565_SnapseedCopy.jpg",
+      "foto work/IMG_5565_SnapseedCopy_SnapseedCopy.jpg",
+      "foto work/IMG_9633_SnapseedCopy.jpg",
+      "index.html",
+      "new home/home.html",
+      "old old pre 2026/.DS_Store",
+      "old old pre 2026/3d character.blend",
+      "old old pre 2026/3d character.blend1",
+      "old old pre 2026/about.html",
+      "old old pre 2026/art.html",
+      "old old pre 2026/assets/.DS_Store",
+      "old old pre 2026/assets/00POSTluci.jpg",
+      "old old pre 2026/assets/259722229_829025114507531_7702079918460797303_n.jpg",
+      "old old pre 2026/assets/IMG_0829.heic",
+      "old old pre 2026/assets/IMG_3407.JPG",
+      "old old pre 2026/assets/Screenshot (33).png",
+      "old old pre 2026/assets/Screenshot (68).png",
+      "old old pre 2026/assets/Untitled_Artwork.png",
+      "old old pre 2026/assets/art 4.gif",
+      "old old pre 2026/assets/art.png",
+      "old old pre 2026/assets/bamboo.png",
+      "old old pre 2026/assets/cgi-cover.png",
+      "old old pre 2026/assets/cgi.png",
+      "old old pre 2026/assets/coconut water swamp breakfast.mp3",
+      "old old pre 2026/assets/eternal whispers.png",
+      "old old pre 2026/assets/free the ruler.png",
+      "old old pre 2026/assets/fulton.png",
+      "old old pre 2026/assets/gggarment design.png",
+      "old old pre 2026/assets/hand.jpg",
+      "old old pre 2026/assets/hoko-hazy-salvi(1).gif",
+      "old old pre 2026/assets/imgi_10_ezgif.com-gif-maker-1.gif",
+      "old old pre 2026/assets/imgi_28_IMG-7927.png",
+      "old old pre 2026/assets/imgi_32_67090394_179423613092484_7052322731537170142_n.jpg",
+      "old old pre 2026/assets/imgi_33_ezgif.com-gif-maker-2.gif",
+      "old old pre 2026/assets/imgi_43_3dlogo.png",
+      "old old pre 2026/assets/imgi_44_Screenshot-149.png",
+      "old old pre 2026/assets/imgi_45_ezgif.com-gif-maker-22.gif",
+      "old old pre 2026/assets/king of hearts.png",
+      "old old pre 2026/assets/lidar shoe.gif",
+      "old old pre 2026/assets/marta card AR.gif",
+      "old old pre 2026/assets/me working.gif",
+      "old old pre 2026/assets/me.jpg",
+      "old old pre 2026/assets/musiiic.mp3",
+      "old old pre 2026/assets/nyc met photo.JPG",
+      "old old pre 2026/assets/orbit.glb",
+      "old old pre 2026/assets/salva idle tabs.glb",
+      "old old pre 2026/assets/salva logo.png",
+      "old old pre 2026/assets/salva-character-idle-empty--with-shoes-.glb",
+      "old old pre 2026/assets/sketch.png",
+      "old old pre 2026/assets/slash-art.jpg",
+      "old old pre 2026/assets/sodacan-cover.png",
+      "old old pre 2026/assets/sun dark.png",
+      "old old pre 2026/assets/sun.png",
+      "old old pre 2026/assets/syd-cover.png",
+      "old old pre 2026/assets/third eye.gif",
+      "old old pre 2026/assets/we who wrestle (FINAL).PNG",
+      "old old pre 2026/assets/xerox.jpg",
+      "old old pre 2026/contact.html",
+      "old old pre 2026/index-projects.html",
+      "old old pre 2026/index.html",
+      "old old pre 2026/journal.html",
+      "old old pre 2026/scripts/.DS_Store",
+      "old old pre 2026/scripts/model-viewer.min.js",
+      "old old pre 2026/slash.html",
+      "old old pre 2026/v1/.DS_Store",
+      "old old pre 2026/v1/3d character.blend",
+      "old old pre 2026/v1/3d character.blend1",
+      "old old pre 2026/v1/about.html",
+      "old old pre 2026/v1/art.html",
+      "old old pre 2026/v1/assets/.DS_Store",
+      "old old pre 2026/v1/assets/00POSTluci.jpg",
+      "old old pre 2026/v1/assets/259722229_829025114507531_7702079918460797303_n.jpg",
+      "old old pre 2026/v1/assets/IMG_0829.heic",
+      "old old pre 2026/v1/assets/IMG_3407.JPG",
+      "old old pre 2026/v1/assets/Screenshot (33).png",
+      "old old pre 2026/v1/assets/Screenshot (68).png",
+      "old old pre 2026/v1/assets/Untitled_Artwork.png",
+      "old old pre 2026/v1/assets/art 4.gif",
+      "old old pre 2026/v1/assets/art.png",
+      "old old pre 2026/v1/assets/bamboo.png",
+      "old old pre 2026/v1/assets/cgi-cover.png",
+      "old old pre 2026/v1/assets/cgi.png",
+      "old old pre 2026/v1/assets/character.glb",
+      "old old pre 2026/v1/assets/coconut water swamp breakfast.mp3",
+      "old old pre 2026/v1/assets/eternal whispers.png",
+      "old old pre 2026/v1/assets/free the ruler.png",
+      "old old pre 2026/v1/assets/fulton.png",
+      "old old pre 2026/v1/assets/gggarment design.png",
+      "old old pre 2026/v1/assets/hand.jpg",
+      "old old pre 2026/v1/assets/hoko-hazy-salvi(1).gif",
+      "old old pre 2026/v1/assets/imgi_10_ezgif.com-gif-maker-1.gif",
+      "old old pre 2026/v1/assets/imgi_28_IMG-7927.png",
+      "old old pre 2026/v1/assets/imgi_32_67090394_179423613092484_7052322731537170142_n.jpg",
+      "old old pre 2026/v1/assets/imgi_33_ezgif.com-gif-maker-2.gif",
+      "old old pre 2026/v1/assets/imgi_43_3dlogo.png",
+      "old old pre 2026/v1/assets/imgi_44_Screenshot-149.png",
+      "old old pre 2026/v1/assets/imgi_45_ezgif.com-gif-maker-22.gif",
+      "old old pre 2026/v1/assets/king of hearts.png",
+      "old old pre 2026/v1/assets/lidar shoe.gif",
+      "old old pre 2026/v1/assets/marta card AR.gif",
+      "old old pre 2026/v1/assets/me working.gif",
+      "old old pre 2026/v1/assets/musiiic.mp3",
+      "old old pre 2026/v1/assets/nyc met photo.JPG",
+      "old old pre 2026/v1/assets/orbit.glb",
+      "old old pre 2026/v1/assets/orbit2.glb",
+      "old old pre 2026/v1/assets/salva logo.png",
+      "old old pre 2026/v1/assets/salva-character-idle-empty--with-shoes-.glb",
+      "old old pre 2026/v1/assets/sketch.png",
+      "old old pre 2026/v1/assets/slash-art.jpg",
+      "old old pre 2026/v1/assets/sodacan-cover.png",
+      "old old pre 2026/v1/assets/sun dark.png",
+      "old old pre 2026/v1/assets/sun.png",
+      "old old pre 2026/v1/assets/syd-cover.png",
+      "old old pre 2026/v1/assets/third eye.gif",
+      "old old pre 2026/v1/assets/we who wrestle (FINAL).PNG",
+      "old old pre 2026/v1/contact.html",
+      "old old pre 2026/v1/index.html",
+      "old old pre 2026/v1/journal.html",
+      "old old pre 2026/v1/scripts/.DS_Store",
+      "old old pre 2026/v1/scripts/model-viewer.min.js",
+      "old old pre 2026/v1/slash.html",
+      "old.html",
+      "stylesheet.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/eef703ce91a66b3c79b412db6da2e31e13368464"
+  },
+  {
+    "id": "411532e00ce7f7ac47f66ea53fc4f56c0db56928",
+    "date": "2026-02-10T12:26:43-05:00",
+    "title": "update",
+    "files": [
+      ".DS_Store",
+      "3d character.blend",
+      "3d character.blend1",
+      "about.html",
+      "art.html",
+      "assets/.DS_Store",
+      "assets/me.jpg",
+      "assets/salva idle tabs.glb",
+      "assets/xerox.jpg",
+      "contact.html",
+      "index-projects.html",
+      "index.html",
+      "slash.html",
+      "stylesheet.css",
+      "v1/.DS_Store",
+      "v1/3d character.blend",
+      "v1/3d character.blend1",
+      "v1/about.html",
+      "v1/art.html",
+      "v1/assets/.DS_Store",
+      "v1/assets/00POSTluci.jpg",
+      "v1/assets/259722229_829025114507531_7702079918460797303_n.jpg",
+      "v1/assets/IMG_0829.heic",
+      "v1/assets/IMG_3407.JPG",
+      "v1/assets/Screenshot (33).png",
+      "v1/assets/Screenshot (68).png",
+      "v1/assets/Untitled_Artwork.png",
+      "v1/assets/art 4.gif",
+      "v1/assets/art.png",
+      "v1/assets/bamboo.png",
+      "v1/assets/cgi-cover.png",
+      "v1/assets/cgi.png",
+      "v1/assets/character.glb",
+      "v1/assets/coconut water swamp breakfast.mp3",
+      "v1/assets/eternal whispers.png",
+      "v1/assets/free the ruler.png",
+      "v1/assets/fulton.png",
+      "v1/assets/gggarment design.png",
+      "v1/assets/hand.jpg",
+      "v1/assets/hoko-hazy-salvi(1).gif",
+      "v1/assets/imgi_10_ezgif.com-gif-maker-1.gif",
+      "v1/assets/imgi_28_IMG-7927.png",
+      "v1/assets/imgi_32_67090394_179423613092484_7052322731537170142_n.jpg",
+      "v1/assets/imgi_33_ezgif.com-gif-maker-2.gif",
+      "v1/assets/imgi_43_3dlogo.png",
+      "v1/assets/imgi_44_Screenshot-149.png",
+      "v1/assets/imgi_45_ezgif.com-gif-maker-22.gif",
+      "v1/assets/king of hearts.png",
+      "v1/assets/lidar shoe.gif",
+      "v1/assets/marta card AR.gif",
+      "v1/assets/me working.gif",
+      "v1/assets/musiiic.mp3",
+      "v1/assets/nyc met photo.JPG",
+      "v1/assets/orbit.glb",
+      "v1/assets/orbit2.glb",
+      "v1/assets/salva logo.png",
+      "v1/assets/salva-character-idle-empty--with-shoes-.glb",
+      "v1/assets/sketch.png",
+      "v1/assets/slash-art.jpg",
+      "v1/assets/sodacan-cover.png",
+      "v1/assets/sun dark.png",
+      "v1/assets/sun.png",
+      "v1/assets/syd-cover.png",
+      "v1/assets/third eye.gif",
+      "v1/assets/we who wrestle (FINAL).PNG",
+      "v1/contact.html",
+      "v1/index.html",
+      "v1/journal.html",
+      "v1/scripts/.DS_Store",
+      "v1/scripts/model-viewer.min.js",
+      "v1/slash.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/411532e00ce7f7ac47f66ea53fc4f56c0db56928"
+  },
+  {
+    "id": "df4cc0914deb7f5d5ba63e90393c8c473fe44c97",
+    "date": "2025-08-14T22:37:59-04:00",
+    "title": "Update index.html",
+    "files": [
+      "index.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/df4cc0914deb7f5d5ba63e90393c8c473fe44c97"
+  },
+  {
+    "id": "15849d4411bcd92d0df0defa31c4a286bf90c884",
+    "date": "2025-08-14T22:33:59-04:00",
+    "title": "radiiooo",
+    "files": [
+      "assets/slash-art.jpg",
+      "index.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/15849d4411bcd92d0df0defa31c4a286bf90c884"
+  },
+  {
+    "id": "caa461cb3effb90aa4dec4a24680e5949d0aac06",
+    "date": "2025-08-14T21:22:44-04:00",
+    "title": "layout",
+    "files": [
+      ".DS_Store",
+      "about.html",
+      "index.html",
+      "stylesheet.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/caa461cb3effb90aa4dec4a24680e5949d0aac06"
+  },
+  {
+    "id": "5c2944b10effcb7ccfe6cbfef53296a3f19d8600",
+    "date": "2025-08-03T22:12:41-04:00",
+    "title": "Update index.html",
+    "files": [
+      "index.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/5c2944b10effcb7ccfe6cbfef53296a3f19d8600"
+  },
+  {
+    "id": "a139288f102282dc77280b3c7cdbbaf8b5d1cf17",
+    "date": "2025-08-03T11:17:34-04:00",
+    "title": "3rd eye gif",
+    "files": [
+      "about.html",
+      "contact.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/a139288f102282dc77280b3c7cdbbaf8b5d1cf17"
+  },
+  {
+    "id": "01c9a96620943f2c7991d7c1d23a86ff834a2b9c",
+    "date": "2025-08-03T11:15:39-04:00",
+    "title": "about page",
+    "files": [
+      "about.html",
+      "contact.html",
+      "stylesheet.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/01c9a96620943f2c7991d7c1d23a86ff834a2b9c"
+  },
+  {
+    "id": "f30a0f71891228b2dc8f34d1ff906f3526afeecd",
+    "date": "2025-08-03T10:54:21-04:00",
+    "title": "style changes",
+    "files": [
+      "index.html",
+      "journal.html",
+      "stylesheet.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/f30a0f71891228b2dc8f34d1ff906f3526afeecd"
+  },
+  {
+    "id": "2cfcd94a3a85fa4b6b7d8992e9b4d808df2774c2",
+    "date": "2025-07-30T09:33:33-04:00",
+    "title": "3d files",
+    "files": [
+      ".DS_Store",
+      "assets/orbit.glb",
+      "assets/orbit2.glb",
+      "index.html",
+      "journal.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/2cfcd94a3a85fa4b6b7d8992e9b4d808df2774c2"
+  },
+  {
+    "id": "05a24049c2f154ce88fb0181189627303073b1af",
+    "date": "2025-07-28T20:27:29-04:00",
+    "title": "Update index.html",
+    "files": [
+      "index.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/05a24049c2f154ce88fb0181189627303073b1af"
+  },
+  {
+    "id": "b359b4339a53d7fede934ee57e0fd42509976502",
+    "date": "2025-07-28T20:23:44-04:00",
+    "title": "style",
+    "files": [
+      "index.html",
+      "stylesheet.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/b359b4339a53d7fede934ee57e0fd42509976502"
+  },
+  {
+    "id": "fd584e96cb69e4b9e6c9821042657906f6f39755",
+    "date": "2025-07-28T20:21:17-04:00",
+    "title": "Merge branch 'master' of https://github.com/salviii/salviii.github.io",
+    "files": [],
+    "url": "https://github.com/salviii/salviii.github.io/commit/fd584e96cb69e4b9e6c9821042657906f6f39755"
+  },
+  {
+    "id": "a0c89f6acaf96092d3ef6f65eec5e21a7fde64f9",
+    "date": "2025-07-28T20:21:08-04:00",
+    "title": "yea",
+    "files": [
+      ".DS_Store",
+      "assets/.DS_Store",
+      "assets/bamboo.png"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/a0c89f6acaf96092d3ef6f65eec5e21a7fde64f9"
+  },
+  {
+    "id": "25494a8b20bcceeedfe109c2f8491a5a5abcd84a",
+    "date": "2025-07-28T20:19:49-04:00",
+    "title": "Add files via upload",
+    "files": [
+      "stylesheet.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/25494a8b20bcceeedfe109c2f8491a5a5abcd84a"
+  },
+  {
+    "id": "95104caab30068a048cbc0f86badb48a0642e56b",
+    "date": "2025-07-28T20:18:10-04:00",
+    "title": "Update .DS_Store",
+    "files": [
+      ".DS_Store"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/95104caab30068a048cbc0f86badb48a0642e56b"
+  },
+  {
+    "id": "a60bc8aaf97829516b3b96b682954b0a8edbcc4f",
+    "date": "2025-07-28T20:13:19-04:00",
+    "title": "Update index.html",
+    "files": [
+      "index.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/a60bc8aaf97829516b3b96b682954b0a8edbcc4f"
+  },
+  {
+    "id": "a025aab0e8055f65410e2d6d082dd19252adf40b",
+    "date": "2025-07-28T20:08:17-04:00",
+    "title": "removing jekyll blog",
+    "files": [
+      ".DS_Store",
+      "_config.yml",
+      "blog/.DS_Store",
+      "blog/2020-07-07-overview-post.md",
+      "blog/Gemfile",
+      "blog/LICENSE.txt",
+      "blog/README.md",
+      "blog/_config.yml",
+      "blog/_data/menu.yml",
+      "blog/_includes/back_link.html",
+      "blog/_includes/goat_counter.html",
+      "blog/_includes/head.html",
+      "blog/_includes/menu_item.html",
+      "blog/_includes/post_list.html",
+      "blog/_layouts/archive.html",
+      "blog/_layouts/default.html",
+      "blog/_layouts/home.html",
+      "blog/_layouts/page.html",
+      "blog/_layouts/post.html",
+      "blog/_posts/2025-04-21-concrete cerberus.md",
+      "blog/_posts/2025-04-21-dune-prophecy-and-a-search.md",
+      "blog/_posts/2025-04-21-genesis.md",
+      "blog/_posts/2025-04-21-my first post.md",
+      "blog/_posts/2025-04-21-time.md",
+      "blog/_posts/2025-04-21-tweet.md",
+      "blog/_posts/2025-04-21-weekly-witch-watching-ritual.md",
+      "blog/_posts/2025-04-22-i-need-nothing-from-you.md",
+      "blog/_posts/2025-04-22-sun-walk.md",
+      "blog/_posts/2025-04-23-in-search-of-new-ways.md",
+      "blog/_posts/2025-04-24-out-the-wilderness.md",
+      "blog/_posts/2025-04-25-florida-journal.md",
+      "blog/_posts/2025-04-26-tabula-rasa.md",
+      "blog/_sass/no-style-please.scss",
+      "blog/about.md",
+      "blog/archive.md",
+      "blog/assets/IMG_0996.jpg",
+      "blog/assets/IMG_1128.jpg",
+      "blog/assets/bamboo.png",
+      "blog/assets/css/main.scss",
+      "blog/assets/one-punch-quote.png",
+      "blog/example2-archive.md",
+      "blog/index.md",
+      "blog/logo.png",
+      "blog/no-style-please.gemspec",
+      "blog/theme-README.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/a025aab0e8055f65410e2d6d082dd19252adf40b"
+  },
+  {
+    "id": "358e3ae4c40c9723db1a492fe316d78f43878a0b",
+    "date": "2025-07-28T20:05:23-04:00",
+    "title": "Update index.html",
+    "files": [
+      "index.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/358e3ae4c40c9723db1a492fe316d78f43878a0b"
+  },
+  {
+    "id": "293193510d6427dd2461e5cceab2c14c7ff83d6b",
+    "date": "2025-07-28T20:04:37-04:00",
+    "title": "stylesheet",
+    "files": [
+      "about.html",
+      "contact.html",
+      "index.html",
+      "scripts/.DS_Store"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/293193510d6427dd2461e5cceab2c14c7ff83d6b"
+  },
+  {
+    "id": "dfb7a26c9800dff7b7355a58b066300312fb9d96",
+    "date": "2025-07-28T20:02:35-04:00",
+    "title": "Update index.html",
+    "files": [
+      "index.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/dfb7a26c9800dff7b7355a58b066300312fb9d96"
+  },
+  {
+    "id": "06b8b551d2b41c6b74c1281f86103d02217b425d",
+    "date": "2025-07-28T19:59:00-04:00",
+    "title": "style changes to tabs mostly and added 3d model",
+    "files": [
+      ".DS_Store",
+      "about.html",
+      "contact.html",
+      "index.html",
+      "scripts/model-viewer.min.js"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/06b8b551d2b41c6b74c1281f86103d02217b425d"
+  },
+  {
+    "id": "f0af8769b5fb1f990f31222b762d9f06fb1139f8",
+    "date": "2025-07-27T19:17:19-04:00",
+    "title": "yes",
+    "files": [
+      ".DS_Store",
+      "assets/00POSTluci.jpg",
+      "assets/259722229_829025114507531_7702079918460797303_n.jpg",
+      "assets/IMG_0829.heic",
+      "assets/IMG_3407.JPG",
+      "assets/Screenshot (33).png",
+      "assets/Screenshot (68).png",
+      "assets/Untitled_Artwork.png",
+      "assets/art 4.gif",
+      "assets/art.png",
+      "assets/cgi-cover.png",
+      "assets/cgi.png",
+      "assets/coconut water swamp breakfast.mp3",
+      "assets/eternal whispers.png",
+      "assets/free the ruler.png",
+      "assets/fulton.png",
+      "assets/gggarment design.png",
+      "assets/hand.jpg",
+      "assets/hoko-hazy-salvi(1).gif",
+      "assets/imgi_10_ezgif.com-gif-maker-1.gif",
+      "assets/imgi_28_IMG-7927.png",
+      "assets/imgi_32_67090394_179423613092484_7052322731537170142_n.jpg",
+      "assets/imgi_33_ezgif.com-gif-maker-2.gif",
+      "assets/imgi_43_3dlogo.png",
+      "assets/imgi_44_Screenshot-149.png",
+      "assets/imgi_45_ezgif.com-gif-maker-22.gif",
+      "assets/king of hearts.png",
+      "assets/lidar shoe.gif",
+      "assets/marta card AR.gif",
+      "assets/me working.gif",
+      "assets/musiiic.mp3",
+      "assets/nyc met photo.JPG",
+      "assets/salva logo.png",
+      "assets/salva-character-idle-empty--with-shoes-.glb",
+      "assets/sketch.png",
+      "assets/sodacan-cover.png",
+      "assets/sun dark.png",
+      "assets/sun.png",
+      "assets/syd-cover.png",
+      "assets/third eye.gif",
+      "assets/we who wrestle (FINAL).PNG",
+      "index.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/f0af8769b5fb1f990f31222b762d9f06fb1139f8"
+  },
+  {
+    "id": "3c968398f8cf3c75809ffc8eb859f85815f10a5f",
+    "date": "2025-07-26T09:41:19-04:00",
+    "title": "ANOTHER post and some style changes",
+    "files": [
+      "index.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/3c968398f8cf3c75809ffc8eb859f85815f10a5f"
+  },
+  {
+    "id": "b2db93900e0d9cd8e6f7af2ea8c170ddb2ac45df",
+    "date": "2025-07-25T22:22:27-04:00",
+    "title": "incipio",
+    "files": [
+      ".DS_Store",
+      "about.html",
+      "blog/.DS_Store",
+      "blog/assets/bamboo.png",
+      "contact.html",
+      "index.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/b2db93900e0d9cd8e6f7af2ea8c170ddb2ac45df"
+  },
+  {
+    "id": "4aabe713b3e23bbbdf296de7aed877ad853cf2d4",
+    "date": "2025-07-25T12:28:58-04:00",
+    "title": "s",
+    "files": [
+      ".DS_Store",
+      "blog/_config.yml",
+      "blog/_data/menu.yml",
+      "blog/_layouts/home.html",
+      "blog/_layouts/post.html",
+      "blog/_posts/2025-04-27-limbo.md",
+      "blog/_posts/2025-04-29-digital-tribe-ghost-in-the-shell.md",
+      "blog/assets/css/main.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/4aabe713b3e23bbbdf296de7aed877ad853cf2d4"
+  },
+  {
+    "id": "416bc0304f00a0dcea60b4a74c514ff089efdf01",
+    "date": "2025-07-25T12:25:37-04:00",
+    "title": "s",
+    "files": [
+      ".github/jekyll.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/416bc0304f00a0dcea60b4a74c514ff089efdf01"
+  },
+  {
+    "id": "47264e717c5aeea4379e93ab71f87dc47cd54305",
+    "date": "2025-07-25T12:18:34-04:00",
+    "title": "s",
+    "files": [
+      "_config.yml",
+      "blog/_layouts/home.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/47264e717c5aeea4379e93ab71f87dc47cd54305"
+  },
+  {
+    "id": "38405140f4feccb53716b23cb6d62594eaee262b",
+    "date": "2025-07-25T12:13:13-04:00",
+    "title": "Update _config.yml",
+    "files": [
+      "_config.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/38405140f4feccb53716b23cb6d62594eaee262b"
+  },
+  {
+    "id": "b2009ffc19d9944575b74781587204e2d48fb5d5",
+    "date": "2025-07-25T11:52:18-04:00",
+    "title": "sa",
+    "files": [
+      "blog/_layouts/post.html",
+      "blog/assets/css/main.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/b2009ffc19d9944575b74781587204e2d48fb5d5"
+  },
+  {
+    "id": "45ff95a0ac3e2ff7a1d7a09f9f9f2243f05cd7f8",
+    "date": "2025-07-25T11:49:19-04:00",
+    "title": "Update head.html",
+    "files": [
+      "blog/_includes/head.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/45ff95a0ac3e2ff7a1d7a09f9f9f2243f05cd7f8"
+  },
+  {
+    "id": "91fc3f53f04e81a002e94206b414bb293919da88",
+    "date": "2025-07-25T11:44:31-04:00",
+    "title": "Update head.html",
+    "files": [
+      "blog/_includes/head.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/91fc3f53f04e81a002e94206b414bb293919da88"
+  },
+  {
+    "id": "f65789e896c3268b20bd70e4e9f1fff4c4d84c48",
+    "date": "2025-07-25T11:43:51-04:00",
+    "title": ".",
+    "files": [
+      "blog/_includes/head.html",
+      "index.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/f65789e896c3268b20bd70e4e9f1fff4c4d84c48"
+  },
+  {
+    "id": "3ab4bd1a85cdc4140b5c87c0aeaf0ab7b0fef30f",
+    "date": "2025-07-25T11:38:18-04:00",
+    "title": ".",
+    "files": [
+      "_config.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/3ab4bd1a85cdc4140b5c87c0aeaf0ab7b0fef30f"
+  },
+  {
+    "id": "559c15aa3d8d3c5124a3c87da50e8d73e0083900",
+    "date": "2025-07-25T11:32:27-04:00",
+    "title": ".",
+    "files": [
+      ".DS_Store",
+      ".github/gh-pages.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/559c15aa3d8d3c5124a3c87da50e8d73e0083900"
+  },
+  {
+    "id": "3f7cc628d1e3c47c85cdcfe19616f3f6d31c25bb",
+    "date": "2025-07-25T11:26:44-04:00",
+    "title": "Update menu.yml",
+    "files": [
+      "blog/_data/menu.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/3f7cc628d1e3c47c85cdcfe19616f3f6d31c25bb"
+  },
+  {
+    "id": "32c11e396204bbed24ca4e30559bec01a0b44ce6",
+    "date": "2025-07-25T11:21:58-04:00",
+    "title": ".",
+    "files": [
+      ".DS_Store",
+      ".github/workflows/jekyll.yml",
+      ".jektex-cache/jektex-cache.marshal"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/32c11e396204bbed24ca4e30559bec01a0b44ce6"
+  },
+  {
+    "id": "f601f5a73727ecfff48cc723095743738e503205",
+    "date": "2025-07-25T11:18:06-04:00",
+    "title": ".",
+    "files": [
+      "blog/_layouts/home.html",
+      "index.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/f601f5a73727ecfff48cc723095743738e503205"
+  },
+  {
+    "id": "48576010e4c841c66edecba8ef41f461e67ee84f",
+    "date": "2025-07-25T11:08:22-04:00",
+    "title": "cut out glitch script",
+    "files": [
+      "blog/_layouts/post.html",
+      "blog/glitch.js"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/48576010e4c841c66edecba8ef41f461e67ee84f"
+  },
+  {
+    "id": "4fe5f82bcc2786b467a9b105f18b595c437fc2ed",
+    "date": "2025-07-25T11:03:53-04:00",
+    "title": "Update _config.yml",
+    "files": [
+      "blog/_config.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/4fe5f82bcc2786b467a9b105f18b595c437fc2ed"
+  },
+  {
+    "id": "bc6cee734785eedcf8ef7cabe19774c73ebacc03",
+    "date": "2025-07-25T11:02:09-04:00",
+    "title": "move blog to blog subfolder",
+    "files": [
+      ".DS_Store",
+      "Jogging.otf",
+      "blog/.DS_Store",
+      "blog/2020-07-07-overview-post.md",
+      "blog/Gemfile",
+      "blog/LICENSE.txt",
+      "blog/README.md",
+      "blog/_config.yml",
+      "blog/_data/menu.yml",
+      "blog/_includes/back_link.html",
+      "blog/_includes/goat_counter.html",
+      "blog/_includes/head.html",
+      "blog/_includes/menu_item.html",
+      "blog/_includes/post_list.html",
+      "blog/_layouts/archive.html",
+      "blog/_layouts/default.html",
+      "blog/_layouts/home.html",
+      "blog/_layouts/page.html",
+      "blog/_layouts/post.html",
+      "blog/_posts/2025-04-21-concrete cerberus.md",
+      "blog/_posts/2025-04-21-dune-prophecy-and-a-search.md",
+      "blog/_posts/2025-04-21-genesis.md",
+      "blog/_posts/2025-04-21-my first post.md",
+      "blog/_posts/2025-04-21-time.md",
+      "blog/_posts/2025-04-21-tweet.md",
+      "blog/_posts/2025-04-21-weekly-witch-watching-ritual.md",
+      "blog/_posts/2025-04-22-i-need-nothing-from-you.md",
+      "blog/_posts/2025-04-22-sun-walk.md",
+      "blog/_posts/2025-04-23-in-search-of-new-ways.md",
+      "blog/_posts/2025-04-24-out-the-wilderness.md",
+      "blog/_posts/2025-04-25-florida-journal.md",
+      "blog/_posts/2025-04-26-tabula-rasa.md",
+      "blog/_posts/2025-04-27-limbo.md",
+      "blog/_posts/2025-04-29-digital-tribe-ghost-in-the-shell.md",
+      "blog/_sass/no-style-please.scss",
+      "blog/about.md",
+      "blog/archive.md",
+      "blog/assets/IMG_0996.jpg",
+      "blog/assets/IMG_1128.jpg",
+      "blog/assets/css/main.scss",
+      "blog/assets/one-punch-quote.png",
+      "blog/example2-archive.md",
+      "blog/glitch.js",
+      "blog/index.md",
+      "blog/logo.png",
+      "blog/no-style-please.gemspec",
+      "blog/theme-README.md",
+      "fuuse.html",
+      "fuuse/fuuse-bg.png",
+      "fuuse/logo.png",
+      "index.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/bc6cee734785eedcf8ef7cabe19774c73ebacc03"
+  },
+  {
+    "id": "397d0ed203ae0d062829c189d249f839e8a5375e",
+    "date": "2025-06-17T13:00:48-04:00",
+    "title": "Update fuuse.html",
+    "files": [
+      "fuuse.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/397d0ed203ae0d062829c189d249f839e8a5375e"
+  },
+  {
+    "id": "ca87f4263c209ff3110d0fdd36789be5b146045c",
+    "date": "2025-06-17T12:55:29-04:00",
+    "title": "fuuse",
+    "files": [
+      "Jogging.otf",
+      "fuuse.html",
+      "fuuse/fuuse-bg.png",
+      "fuuse/logo.png"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/ca87f4263c209ff3110d0fdd36789be5b146045c"
+  },
+  {
+    "id": "cdb64323011b665f0ff5e9f38c8acf73a8c66422",
+    "date": "2025-04-29T13:00:48-04:00",
+    "title": "Create 2025-04-29-digital-tribe-ghost-in-the-shell.md",
+    "files": [
+      "_posts/2025-04-29-digital-tribe-ghost-in-the-shell.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/cdb64323011b665f0ff5e9f38c8acf73a8c66422"
+  },
+  {
+    "id": "dc31bd57c9c60dde0fed5af3f3fa1836ef4521a5",
+    "date": "2025-04-27T22:39:57-04:00",
+    "title": "ms",
+    "files": [
+      "_layouts/post.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/dc31bd57c9c60dde0fed5af3f3fa1836ef4521a5"
+  },
+  {
+    "id": "2b3d971d72763abd7df6df1967a4290936477ccd",
+    "date": "2025-04-27T22:39:16-04:00",
+    "title": "Update post.html",
+    "files": [
+      "_layouts/post.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/2b3d971d72763abd7df6df1967a4290936477ccd"
+  },
+  {
+    "id": "5ccdba1bcb8091063c35428a4ec3d8ebf7aebb6d",
+    "date": "2025-04-27T22:33:26-04:00",
+    "title": "glitchhhhh",
+    "files": [
+      "_layouts/post.html",
+      "assets/css/main.scss",
+      "glitch.js"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/5ccdba1bcb8091063c35428a4ec3d8ebf7aebb6d"
+  },
+  {
+    "id": "8e698e341312f19eb40f6d4c91b67eb4f33cd1f9",
+    "date": "2025-04-27T22:24:01-04:00",
+    "title": "Create 2025-04-27-limbo.md",
+    "files": [
+      "_posts/2025-04-27-limbo.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/8e698e341312f19eb40f6d4c91b67eb4f33cd1f9"
+  },
+  {
+    "id": "1c7d09598a2765e5290d416c6d00af16b046c746",
+    "date": "2025-04-26T18:03:30-04:00",
+    "title": "Create 2025-04-26-tabula-rasa.md",
+    "files": [
+      "_posts/2025-04-26-tabula-rasa.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/1c7d09598a2765e5290d416c6d00af16b046c746"
+  },
+  {
+    "id": "32b8a00a38c3ae87a693e1cee44df6a18ac6ee37",
+    "date": "2025-04-25T22:02:26-04:00",
+    "title": "ayy",
+    "files": [
+      "_posts/2025-04-25-florida-journal.md",
+      "assets/IMG_1128.jpg"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/32b8a00a38c3ae87a693e1cee44df6a18ac6ee37"
+  },
+  {
+    "id": "ac73b6d07295fc41ac414ddad6576ded2b5babfd",
+    "date": "2025-04-25T22:00:03-04:00",
+    "title": "Create 2025-04-25-florida-journal.md",
+    "files": [
+      "_posts/2025-04-25-florida-journal.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/ac73b6d07295fc41ac414ddad6576ded2b5babfd"
+  },
+  {
+    "id": "480c379b2f1fc6dd21cc816d0df3d304e7b7164b",
+    "date": "2025-04-24T10:22:54-04:00",
+    "title": "\\",
+    "files": [
+      "_posts/2025-04-24-out-the-wilderness.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/480c379b2f1fc6dd21cc816d0df3d304e7b7164b"
+  },
+  {
+    "id": "eaaf0e01c5373e5a2722fbacb77240d5549975f9",
+    "date": "2025-04-24T10:18:47-04:00",
+    "title": "Create 2025-04-24-out-the-wilderness.md",
+    "files": [
+      "_posts/2025-04-24-out-the-wilderness.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/eaaf0e01c5373e5a2722fbacb77240d5549975f9"
+  },
+  {
+    "id": "36fc77a478a80b82f9f88eb2b74fdf9ac239fd8b",
+    "date": "2025-04-23T11:04:06-04:00",
+    "title": "Update main.scss",
+    "files": [
+      "assets/css/main.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/36fc77a478a80b82f9f88eb2b74fdf9ac239fd8b"
+  },
+  {
+    "id": "662386bc47af9c473f9a98b3c4587a7391ebf726",
+    "date": "2025-04-23T10:36:24-04:00",
+    "title": "Update home.html",
+    "files": [
+      "_layouts/home.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/662386bc47af9c473f9a98b3c4587a7391ebf726"
+  },
+  {
+    "id": "165d591ad383168771511b610ca44b32393dd70a",
+    "date": "2025-04-23T10:31:17-04:00",
+    "title": "streak counter",
+    "files": [
+      "_layouts/home.html",
+      "_posts/2025-04-23-in-search-of-new-ways.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/165d591ad383168771511b610ca44b32393dd70a"
+  },
+  {
+    "id": "8bc73efe9e601ce1695d547745817fc99f3fca06",
+    "date": "2025-04-23T10:25:06-04:00",
+    "title": "post",
+    "files": [
+      "_posts/2025-04-22-sun-walk(copy 1).md",
+      "assets/one-punch-quote.png"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/8bc73efe9e601ce1695d547745817fc99f3fca06"
+  },
+  {
+    "id": "a4143890fc4736ba59f87986c25a58cc12f180d4",
+    "date": "2025-04-22T11:41:28-04:00",
+    "title": "s",
+    "files": [
+      ".jektex-cache/jektex-cache.marshal",
+      "Gemfile",
+      "assets/css/main.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/a4143890fc4736ba59f87986c25a58cc12f180d4"
+  },
+  {
+    "id": "e2233f32d3eb80959a8fbbf7c1a18e9f4abfb000",
+    "date": "2025-04-22T10:47:14-04:00",
+    "title": "Create 2025-04-22-i-need-nothing-from-you.md",
+    "files": [
+      "_posts/2025-04-22-i-need-nothing-from-you.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/e2233f32d3eb80959a8fbbf7c1a18e9f4abfb000"
+  },
+  {
+    "id": "184a9e99b1a49ead9d443137dbab709ec05fd402",
+    "date": "2025-04-22T10:29:05-04:00",
+    "title": "Create 2025-04-22-sun-walk.md",
+    "files": [
+      "_posts/2025-04-22-sun-walk.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/184a9e99b1a49ead9d443137dbab709ec05fd402"
+  },
+  {
+    "id": "80208c3e553076954aef5e7300aa1a554088a573",
+    "date": "2025-04-21T21:29:42-04:00",
+    "title": "Update 2025-04-21-dune-prophecy-and-a-search.md",
+    "files": [
+      "_posts/2025-04-21-dune-prophecy-and-a-search.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/80208c3e553076954aef5e7300aa1a554088a573"
+  },
+  {
+    "id": "fde7d0bee95850cfddb4b5c652fd2ab58edd1758",
+    "date": "2025-04-21T21:20:38-04:00",
+    "title": "Merge branch 'master' of https://github.com/salviii/salviii.github.io",
+    "files": [],
+    "url": "https://github.com/salviii/salviii.github.io/commit/fde7d0bee95850cfddb4b5c652fd2ab58edd1758"
+  },
+  {
+    "id": "88c4f279259af550e1c1f63caff61065e4606a5d",
+    "date": "2025-04-21T21:20:28-04:00",
+    "title": "s",
+    "files": [
+      "_posts/2025-04-21-dune-prophecy-and-a-search.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/88c4f279259af550e1c1f63caff61065e4606a5d"
+  },
+  {
+    "id": "5f080ba552cb483005d8dc61ec7bdcee12ec40ac",
+    "date": "2025-04-21T21:19:19-04:00",
+    "title": "Update 2025-04-21-dune prophecy and a search.md",
+    "files": [
+      "_posts/2025-04-21-dune prophecy and a search.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/5f080ba552cb483005d8dc61ec7bdcee12ec40ac"
+  },
+  {
+    "id": "44be2864ebaf2cf1faac1c6d79510e6b62317d4f",
+    "date": "2025-04-21T21:18:34-04:00",
+    "title": "Rename 2025-04-21-dune prophecy and a search.md to 2025-04-21-dune-prophecy-and-a-search.md",
+    "files": [
+      "_posts/2025-04-21-dune-prophecy-and-a-search.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/44be2864ebaf2cf1faac1c6d79510e6b62317d4f"
+  },
+  {
+    "id": "abc90729ecb9ce5f8119834cbdd5058df98a3932",
+    "date": "2025-04-21T21:16:27-04:00",
+    "title": "Update 2025-04-21-dune prophecy and a search.md",
+    "files": [
+      "_posts/2025-04-21-dune prophecy and a search.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/abc90729ecb9ce5f8119834cbdd5058df98a3932"
+  },
+  {
+    "id": "a29a4a8d15569ea6d18b1d9c73f142ab934bbf13",
+    "date": "2025-04-21T21:11:16-04:00",
+    "title": "post",
+    "files": [
+      "2020-07-07-overview-post.md",
+      "_posts/2025-04-21-dune prophecy and a search.md",
+      "_posts/2025-04-21-tweet.md",
+      "assets/IMG_0996.jpg"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/a29a4a8d15569ea6d18b1d9c73f142ab934bbf13"
+  },
+  {
+    "id": "cfaf798db4fd98d1240784c502373c3c85cd4cbc",
+    "date": "2025-04-21T13:18:00-04:00",
+    "title": "Update no-style-please.scss",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/cfaf798db4fd98d1240784c502373c3c85cd4cbc"
+  },
+  {
+    "id": "9e3a310d03a094c999ad023442540d33fe00dc2f",
+    "date": "2025-04-21T13:16:25-04:00",
+    "title": "Update no-style-please.scss",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/9e3a310d03a094c999ad023442540d33fe00dc2f"
+  },
+  {
+    "id": "59fd12b4f89968fe8cd458262cd729bc8162fd57",
+    "date": "2025-04-21T13:12:33-04:00",
+    "title": "Update no-style-please.scss",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/59fd12b4f89968fe8cd458262cd729bc8162fd57"
+  },
+  {
+    "id": "fbb38d8ed94025433311c2d221fdf2deb9c5d9fa",
+    "date": "2025-04-21T13:10:20-04:00",
+    "title": "Update no-style-please.scss",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/fbb38d8ed94025433311c2d221fdf2deb9c5d9fa"
+  },
+  {
+    "id": "696e1a3f26deccb52199e4f4927e39719805a6a1",
+    "date": "2025-04-21T13:06:03-04:00",
+    "title": "Update _config.yml",
+    "files": [
+      "_config.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/696e1a3f26deccb52199e4f4927e39719805a6a1"
+  },
+  {
+    "id": "099744c6453246bc1fc86b8c43188fdfd47120f4",
+    "date": "2025-04-21T12:52:33-04:00",
+    "title": "Update menu_item.html",
+    "files": [
+      "_includes/menu_item.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/099744c6453246bc1fc86b8c43188fdfd47120f4"
+  },
+  {
+    "id": "4c54e1cfdefe3bc6dc0e3b9e3079b4b1dd85efe4",
+    "date": "2025-04-21T12:50:18-04:00",
+    "title": "Update menu_item.html",
+    "files": [
+      "_includes/menu_item.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/4c54e1cfdefe3bc6dc0e3b9e3079b4b1dd85efe4"
+  },
+  {
+    "id": "68387895686c46aae0cc0cee104f6da1f361d768",
+    "date": "2025-04-21T12:48:43-04:00",
+    "title": "Update no-style-please.scss",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/68387895686c46aae0cc0cee104f6da1f361d768"
+  },
+  {
+    "id": "b92cdc7231c09110555b6da4e86caa32a29c3f79",
+    "date": "2025-04-21T12:47:10-04:00",
+    "title": "phone style",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/b92cdc7231c09110555b6da4e86caa32a29c3f79"
+  },
+  {
+    "id": "34ef48797b683978729047f44494cc197054fef3",
+    "date": "2025-04-21T12:39:12-04:00",
+    "title": "s",
+    "files": [
+      "_posts/2025-04-21-tweet(copy 1).md",
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/34ef48797b683978729047f44494cc197054fef3"
+  },
+  {
+    "id": "32f6dbb2a9e7391b2f93f50f8f12a122cac9c531",
+    "date": "2025-04-21T12:36:00-04:00",
+    "title": "Create 2025-04-21-tweet(copy 1).md",
+    "files": [
+      "_posts/2025-04-21-tweet(copy 1).md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/32f6dbb2a9e7391b2f93f50f8f12a122cac9c531"
+  },
+  {
+    "id": "49094ff08ef1924b46c744a1c07192e5a260c29f",
+    "date": "2025-04-21T12:32:31-04:00",
+    "title": "Update no-style-please.scss",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/49094ff08ef1924b46c744a1c07192e5a260c29f"
+  },
+  {
+    "id": "b27a50a2db28ff0ef8ea36053729569c79318472",
+    "date": "2025-04-21T12:25:00-04:00",
+    "title": "Update post.html",
+    "files": [
+      "_layouts/post.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/b27a50a2db28ff0ef8ea36053729569c79318472"
+  },
+  {
+    "id": "f80e3d197ff07fc69251d668706c9801ea5d8b21",
+    "date": "2025-04-21T12:24:01-04:00",
+    "title": "Update no-style-please.scss",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/f80e3d197ff07fc69251d668706c9801ea5d8b21"
+  },
+  {
+    "id": "80c81a9f3715c9c1f8cd5c662668293183fbb5d5",
+    "date": "2025-04-21T12:22:35-04:00",
+    "title": "p",
+    "files": [
+      "_layouts/post.html",
+      "_posts/2025-04-21-tweet.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/80c81a9f3715c9c1f8cd5c662668293183fbb5d5"
+  },
+  {
+    "id": "e315f0645630c6272e9683bf31acf18655788f1b",
+    "date": "2025-04-21T12:14:58-04:00",
+    "title": "Create 2025-04-21-genesis.md",
+    "files": [
+      "_posts/2025-04-21-genesis.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/e315f0645630c6272e9683bf31acf18655788f1b"
+  },
+  {
+    "id": "b5a06a8f78f3fda37f5fcf96d5943ec18004c43e",
+    "date": "2025-04-21T12:07:00-04:00",
+    "title": "dates",
+    "files": [
+      "_layouts/post.html",
+      "_posts/2025-04-21-concrete cerberus.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/b5a06a8f78f3fda37f5fcf96d5943ec18004c43e"
+  },
+  {
+    "id": "01bd53b340292d27025a1ffb0b73517586add41e",
+    "date": "2025-04-21T12:05:46-04:00",
+    "title": "globe",
+    "files": [
+      "_layouts/post.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/01bd53b340292d27025a1ffb0b73517586add41e"
+  },
+  {
+    "id": "577f475cef9643003e394eac22f38bb17ed43ded",
+    "date": "2025-04-21T12:03:31-04:00",
+    "title": "location",
+    "files": [
+      "_layouts/post.html",
+      "_posts/2025-04-21-my first post.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/577f475cef9643003e394eac22f38bb17ed43ded"
+  },
+  {
+    "id": "29a76d853790c90c6fe37674a20c60b07c4a4090",
+    "date": "2025-04-21T12:00:03-04:00",
+    "title": "color",
+    "files": [
+      "_sass/no-style-please.scss",
+      "assets/css/main.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/29a76d853790c90c6fe37674a20c60b07c4a4090"
+  },
+  {
+    "id": "da412b2809d976d8bae0ea80e9362e1263419c8f",
+    "date": "2025-04-21T11:59:01-04:00",
+    "title": "Update 2025-04-21-weekly-witch-watching-ritual.md",
+    "files": [
+      "_posts/2025-04-21-weekly-witch-watching-ritual.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/da412b2809d976d8bae0ea80e9362e1263419c8f"
+  },
+  {
+    "id": "3c5a26d528cf72407b71da13547279691dbe5a5c",
+    "date": "2025-04-21T11:57:49-04:00",
+    "title": "time 2",
+    "files": [
+      "_posts/2025-04-21-time.md",
+      "_posts/2025-04-21-weekly-witch-watching-ritual.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/3c5a26d528cf72407b71da13547279691dbe5a5c"
+  },
+  {
+    "id": "b03301423e6657699bfda8839dea2e2f481eb14d",
+    "date": "2025-04-21T11:54:17-04:00",
+    "title": "s",
+    "files": [
+      "_posts/time.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/b03301423e6657699bfda8839dea2e2f481eb14d"
+  },
+  {
+    "id": "79d5ba39dcb21d6c1ee5141c4a3278b117af40fd",
+    "date": "2025-04-21T11:51:33-04:00",
+    "title": "time",
+    "files": [
+      "_posts/2025-04-21-weekly-witch-watching-ritual(copy 1).md",
+      "_posts/2025-04-21-weekly-witch-watching-ritual.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/79d5ba39dcb21d6c1ee5141c4a3278b117af40fd"
+  },
+  {
+    "id": "623665a8566fb1592ef894ee8b043acb0ddb7e25",
+    "date": "2025-04-21T11:46:06-04:00",
+    "title": "sa",
+    "files": [
+      "_config.yml",
+      "_posts/2025-04-21-concrete cerberus.md",
+      "_posts/2025-04-21-weekly-witch-watching-ritual.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/623665a8566fb1592ef894ee8b043acb0ddb7e25"
+  },
+  {
+    "id": "3038794a03caddd19e0d00d577f91db57c3fd734",
+    "date": "2025-04-21T11:42:39-04:00",
+    "title": "Update _config.yml",
+    "files": [
+      "_config.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/3038794a03caddd19e0d00d577f91db57c3fd734"
+  },
+  {
+    "id": "378413a0065372ec45a32e55509caeb22b949e2f",
+    "date": "2025-04-21T11:41:51-04:00",
+    "title": "Update _config.yml",
+    "files": [
+      "_config.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/378413a0065372ec45a32e55509caeb22b949e2f"
+  },
+  {
+    "id": "1311c87e5448c849eb3e2980f578f6498c704661",
+    "date": "2025-04-21T11:38:54-04:00",
+    "title": "Update home.html",
+    "files": [
+      "_layouts/home.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/1311c87e5448c849eb3e2980f578f6498c704661"
+  },
+  {
+    "id": "994c7bf16821d9488ab589e2cc6bc4347cfb0989",
+    "date": "2025-04-21T11:38:04-04:00",
+    "title": "s",
+    "files": [
+      "_posts/2025-04-21-concrete cerberus.md",
+      "assets/css/main.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/994c7bf16821d9488ab589e2cc6bc4347cfb0989"
+  },
+  {
+    "id": "ffe851f42e23bbd5495d7945b08c6f0f84b949db",
+    "date": "2025-04-21T11:34:39-04:00",
+    "title": "a",
+    "files": [
+      "_posts/2025-04-21-weekly-witch-watching-ritual.md",
+      "_sass/no-style-please.scss",
+      "assets/css/main.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/ffe851f42e23bbd5495d7945b08c6f0f84b949db"
+  },
+  {
+    "id": "3c8e0bfd57d0a6d17049096d42f6f00abb6c2719",
+    "date": "2025-04-21T11:30:04-04:00",
+    "title": "Update home.html",
+    "files": [
+      "_layouts/home.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/3c8e0bfd57d0a6d17049096d42f6f00abb6c2719"
+  },
+  {
+    "id": "c3066bc63540ed59479335e7584d94c1225e1b44",
+    "date": "2025-04-21T11:26:55-04:00",
+    "title": "bg",
+    "files": [
+      "_sass/no-style-please.scss",
+      "assets/css/main.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/c3066bc63540ed59479335e7584d94c1225e1b44"
+  },
+  {
+    "id": "9de006bf50ec0094b3f09cec40339629b66f5c5d",
+    "date": "2025-04-21T11:25:25-04:00",
+    "title": "s",
+    "files": [
+      "_config.yml",
+      "_layouts/home.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/9de006bf50ec0094b3f09cec40339629b66f5c5d"
+  },
+  {
+    "id": "4372d4fe83fb7da41fc82c7603c830b7dd8791f7",
+    "date": "2025-04-21T11:20:24-04:00",
+    "title": "fix menu.yml",
+    "files": [
+      "_data/menu.yml",
+      "_posts/2025-04-21-my first post.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/4372d4fe83fb7da41fc82c7603c830b7dd8791f7"
+  },
+  {
+    "id": "9ef4b7ca9ea5e1f7f06b4b118c437ad164fd2955",
+    "date": "2025-04-21T11:16:35-04:00",
+    "title": "Update _config.yml",
+    "files": [
+      "_config.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/9ef4b7ca9ea5e1f7f06b4b118c437ad164fd2955"
+  },
+  {
+    "id": "97d97d422aaf64ce1b6d71c7ed7f95d1134758b2",
+    "date": "2025-04-21T11:13:50-04:00",
+    "title": "a",
+    "files": [
+      "_config.yml",
+      "_data/menu.yml",
+      "_posts/2025-04-21-concrete cerberus.md",
+      "_posts/2025-04-21-weekly-witch-watching-ritual.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/97d97d422aaf64ce1b6d71c7ed7f95d1134758b2"
+  },
+  {
+    "id": "845516844d860c8eb24b20724126d068e8cfa475",
+    "date": "2025-04-21T11:08:50-04:00",
+    "title": "Update 2025-04-21-weekly-witch-watching-ritual.md",
+    "files": [
+      "_posts/2025-04-21-weekly-witch-watching-ritual.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/845516844d860c8eb24b20724126d068e8cfa475"
+  },
+  {
+    "id": "74459745ccfebe804f0f237647c29201c8c46317",
+    "date": "2025-04-21T11:01:45-04:00",
+    "title": "a",
+    "files": [
+      "_config.yml",
+      "_layouts/home.html",
+      "_layouts/post.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/74459745ccfebe804f0f237647c29201c8c46317"
+  },
+  {
+    "id": "39eb65bb78a647ae9497bea0a126f76f2605bb6e",
+    "date": "2025-04-21T10:56:42-04:00",
+    "title": "witch",
+    "files": [
+      "_posts/2025-04-21-weekly-witch-watching-ritual.md",
+      "assets/css/main.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/39eb65bb78a647ae9497bea0a126f76f2605bb6e"
+  },
+  {
+    "id": "14630bd485e87556d158bb7bce7c0247c4df4300",
+    "date": "2025-04-21T10:48:19-04:00",
+    "title": "Update home.html",
+    "files": [
+      "_layouts/home.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/14630bd485e87556d158bb7bce7c0247c4df4300"
+  },
+  {
+    "id": "fba135708bb53ba31ee3effb58d5e27b45452342",
+    "date": "2025-04-21T10:47:17-04:00",
+    "title": "a",
+    "files": [
+      "_data/menu.yml",
+      "_layouts/home.html",
+      "assets/css/main.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/fba135708bb53ba31ee3effb58d5e27b45452342"
+  },
+  {
+    "id": "f0d540b40e7eccfa68a3ad0e356ad762d12255fb",
+    "date": "2025-04-21T10:44:24-04:00",
+    "title": ".",
+    "files": [
+      "_layouts/home.html",
+      "_posts/2025-04-21-concrete cerberus.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/f0d540b40e7eccfa68a3ad0e356ad762d12255fb"
+  },
+  {
+    "id": "1fdb5451669c14adf368b11760a3ef3d736e69f8",
+    "date": "2025-04-21T10:41:08-04:00",
+    "title": "a",
+    "files": [
+      "2020-07-07-overview-post.md",
+      "_layouts/home.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/1fdb5451669c14adf368b11760a3ef3d736e69f8"
+  },
+  {
+    "id": "0d242815505bbf23e6c3f5eadb39cda76ca30596",
+    "date": "2025-04-21T10:38:22-04:00",
+    "title": "Update logo.png",
+    "files": [
+      "logo.png"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/0d242815505bbf23e6c3f5eadb39cda76ca30596"
+  },
+  {
+    "id": "24639da355756ed1f81d1213f51466bf71277048",
+    "date": "2025-04-21T10:35:37-04:00",
+    "title": "Create 2025-04-21-concrete cerberus",
+    "files": [
+      "_posts/2025-04-21-concrete cerberus"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/24639da355756ed1f81d1213f51466bf71277048"
+  },
+  {
+    "id": "cc8be36ee61615d17f74f0b22e5fe86107ff03c7",
+    "date": "2025-04-21T10:30:56-04:00",
+    "title": "Update main.scss",
+    "files": [
+      "assets/css/main.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/cc8be36ee61615d17f74f0b22e5fe86107ff03c7"
+  },
+  {
+    "id": "f1b47189b818a7cd9de32da7b52506f5e0571649",
+    "date": "2025-04-21T10:28:44-04:00",
+    "title": "Update home.html",
+    "files": [
+      "_layouts/home.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/f1b47189b818a7cd9de32da7b52506f5e0571649"
+  },
+  {
+    "id": "b471fb514a0d0dcfa281a10725812cabc36f974e",
+    "date": "2025-04-21T10:27:13-04:00",
+    "title": "z",
+    "files": [
+      "README.md",
+      "_screenshots/featured-image.png",
+      "_screenshots/lighthouse-report.png",
+      "_screenshots/page-speed-insights-report.png",
+      "theme-README.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/b471fb514a0d0dcfa281a10725812cabc36f974e"
+  },
+  {
+    "id": "e676866484b1f2920d4f38f6e2fc59567ae5d0cc",
+    "date": "2025-04-21T10:23:30-04:00",
+    "title": ".",
+    "files": [
+      "_posts/2020-07-06-strange-post.md",
+      "_sass/no-style-please.scss",
+      "assets/js/mouse_coords.js",
+      "example2-archive.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/e676866484b1f2920d4f38f6e2fc59567ae5d0cc"
+  },
+  {
+    "id": "30fcb1940e564adb3eaa720fbfdfb6f69b700488",
+    "date": "2025-04-21T10:18:18-04:00",
+    "title": "theme changes",
+    "files": [
+      "_data/menu.yml",
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/30fcb1940e564adb3eaa720fbfdfb6f69b700488"
+  },
+  {
+    "id": "80e60b891b5193cbc70e937b72dc097f01014069",
+    "date": "2025-04-21T10:12:03-04:00",
+    "title": "removing stuff from template",
+    "files": [
+      "_posts/2020-07-08-language-tests.md",
+      "_posts/2020-07-08-very-very-very-long-title-and-very-very-very-short-content.md",
+      "_posts/2020-07-09-post-example-with-headings-and-toc.md",
+      "_posts/2020-07-09-post-example-with-hr.md",
+      "_posts/2023-02-03-jektex-post.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/80e60b891b5193cbc70e937b72dc097f01014069"
+  },
+  {
+    "id": "ac68db7a844055d4087d689cfd6be8de69c30d97",
+    "date": "2025-04-21T10:08:53-04:00",
+    "title": "Create 2025-04-21-my first post.md",
+    "files": [
+      "_posts/2025-04-21-my first post.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/ac68db7a844055d4087d689cfd6be8de69c30d97"
+  },
+  {
+    "id": "ff0d37a3be791d648675473943ecbcd030565588",
+    "date": "2025-04-21T10:06:48-04:00",
+    "title": "Update _config.yml",
+    "files": [
+      "_config.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/ff0d37a3be791d648675473943ecbcd030565588"
+  },
+  {
+    "id": "2f8dba2c23633b21e45dce0fe2e34ec2d79bb1ca",
+    "date": "2025-03-15T21:00:03+01:00",
+    "title": "Remove compiled CSS (#109)",
+    "files": [
+      ".gitignore",
+      "assets/css/main.css",
+      "assets/css/main.css.map",
+      "assets/css/main.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/2f8dba2c23633b21e45dce0fe2e34ec2d79bb1ca"
+  },
+  {
+    "id": "fd391cdb7eabe5405a6b664efdf04e58cea883b2",
+    "date": "2025-03-06T21:10:16+05:30",
+    "title": "Merge pull request #110 from tijssen/fix-seo-tag",
+    "files": [],
+    "url": "https://github.com/salviii/salviii.github.io/commit/fd391cdb7eabe5405a6b664efdf04e58cea883b2"
+  },
+  {
+    "id": "d4f6f9a09410e6341a2b6ae794885bfb65c94927",
+    "date": "2025-02-10T19:46:57+01:00",
+    "title": "Uncomment seo tag because it stopped working",
+    "files": [
+      "_includes/head.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/d4f6f9a09410e6341a2b6ae794885bfb65c94927"
+  },
+  {
+    "id": "b1583870760fc548889d924a1d67316cd6455f66",
+    "date": "2025-01-23T23:07:13+05:30",
+    "title": "Fix ruby version in jekyll workflow",
+    "files": [
+      ".github/workflows/jekyll-build.yml",
+      ".github/workflows/jekyll.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/b1583870760fc548889d924a1d67316cd6455f66"
+  },
+  {
+    "id": "fb89be01aca613f63dae81eb0e4b201f71d12abc",
+    "date": "2025-01-23T22:19:43+05:30",
+    "title": "Fix improper rendering of latex",
+    "files": [
+      ".github/workflows/jekyll-build.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/fb89be01aca613f63dae81eb0e4b201f71d12abc"
+  },
+  {
+    "id": "3d621a7a12b638297b9cae23f35e0165b45988c1",
+    "date": "2025-01-21T00:01:09+05:30",
+    "title": "Merge pull request #73 from yagarea/master",
+    "files": [],
+    "url": "https://github.com/salviii/salviii.github.io/commit/3d621a7a12b638297b9cae23f35e0165b45988c1"
+  },
+  {
+    "id": "2369e06f2279178ad64f92e5104a0429ac624ab3",
+    "date": "2025-01-17T20:09:17+05:30",
+    "title": "Merge pull request #101 from riggraz/iframe-inversion-fix",
+    "files": [],
+    "url": "https://github.com/salviii/salviii.github.io/commit/2369e06f2279178ad64f92e5104a0429ac624ab3"
+  },
+  {
+    "id": "e7fe4522f9a1f5b577dc40de7c6cf87066eb3bc2",
+    "date": "2025-01-17T20:04:50+05:30",
+    "title": "Fix inversion of iframes in dark mode",
+    "files": [
+      "_sass/no-style-please.scss",
+      "assets/css/main.css",
+      "assets/css/main.css.map"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/e7fe4522f9a1f5b577dc40de7c6cf87066eb3bc2"
+  },
+  {
+    "id": "429219b6b59c52191f4a110cdea8fb5ea8b9be6f",
+    "date": "2025-01-10T23:48:15+05:30",
+    "title": "Merge branch 'master' into master",
+    "files": [],
+    "url": "https://github.com/salviii/salviii.github.io/commit/429219b6b59c52191f4a110cdea8fb5ea8b9be6f"
+  },
+  {
+    "id": "d27f888f24376bb28b06747ffd53aad10e65e7e5",
+    "date": "2025-01-04T19:20:08+05:30",
+    "title": "Add gem version badge in README.md",
+    "files": [
+      "README.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/d27f888f24376bb28b06747ffd53aad10e65e7e5"
+  },
+  {
+    "id": "5a4c17e3a9c04a84804c9050f24abb528b0e8164",
+    "date": "2025-01-02T01:34:16+05:30",
+    "title": "Update gem version to 0.4.9",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/5a4c17e3a9c04a84804c9050f24abb528b0e8164"
+  },
+  {
+    "id": "48c13eea7403b420e4b37dd6d5e801101f8c3e44",
+    "date": "2025-01-02T00:51:47+05:30",
+    "title": "Merge pull request #98 from riggraz/patch-3",
+    "files": [],
+    "url": "https://github.com/salviii/salviii.github.io/commit/48c13eea7403b420e4b37dd6d5e801101f8c3e44"
+  },
+  {
+    "id": "24b9d4f2add9cf806cc081c4dae2fd6fb82096eb",
+    "date": "2025-01-01T05:08:34-06:00",
+    "title": "added option for uppercase titles (#21)",
+    "files": [
+      "_config.yml",
+      "_includes/post_list.html",
+      "_posts/2020-07-09-post-example-with-hr.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/24b9d4f2add9cf806cc081c4dae2fd6fb82096eb"
+  },
+  {
+    "id": "2f1e4d49a8c85669631714a155212dae728ae6e6",
+    "date": "2024-12-28T20:14:29+05:30",
+    "title": "Update gem version to 0.4.8",
+    "files": [
+      "Gemfile",
+      "_config.yml",
+      "assets/css/main.css",
+      "assets/css/main.css.map",
+      "assets/css/main.scss",
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/2f1e4d49a8c85669631714a155212dae728ae6e6"
+  },
+  {
+    "id": "8834f3d4912f5d86c4464c9f6bb6e26c0a0c9199",
+    "date": "2024-12-28T16:32:39+05:30",
+    "title": "Merge pull request #97 from riggraz/patch-2",
+    "files": [],
+    "url": "https://github.com/salviii/salviii.github.io/commit/8834f3d4912f5d86c4464c9f6bb6e26c0a0c9199"
+  },
+  {
+    "id": "0d1f2b81c319fe0a60da05808cf500296b06b260",
+    "date": "2024-12-28T16:19:34+05:30",
+    "title": "Add smooth scrolling for in-page navigation",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/0d1f2b81c319fe0a60da05808cf500296b06b260"
+  },
+  {
+    "id": "8590b99204acf4d67251762f03edbd6090741034",
+    "date": "2024-12-27T19:27:55+05:30",
+    "title": "Merge pull request #96 from riggraz/build-error",
+    "files": [],
+    "url": "https://github.com/salviii/salviii.github.io/commit/8590b99204acf4d67251762f03edbd6090741034"
+  },
+  {
+    "id": "3458cbe5aa6c63ac793685a8a9790646184cb5c3",
+    "date": "2024-12-27T19:26:43+05:30",
+    "title": "Fix failing page-deployment-build error",
+    "files": [
+      "_config.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/3458cbe5aa6c63ac793685a8a9790646184cb5c3"
+  },
+  {
+    "id": "bfee564c097897eff8040efd4b6e5cae09c506ca",
+    "date": "2024-12-27T18:46:44+05:30",
+    "title": "Merge pull request #69 from unbeatable-101/patch-1",
+    "files": [],
+    "url": "https://github.com/salviii/salviii.github.io/commit/bfee564c097897eff8040efd4b6e5cae09c506ca"
+  },
+  {
+    "id": "6bf989b80d64d51ba93739f370103606e3bb689d",
+    "date": "2024-12-27T00:38:47+05:30",
+    "title": "Merge pull request #91 from witi42/master",
+    "files": [],
+    "url": "https://github.com/salviii/salviii.github.io/commit/6bf989b80d64d51ba93739f370103606e3bb689d"
+  },
+  {
+    "id": "ad1d89872cd2565ec411974e4c1ba12181027924",
+    "date": "2024-12-26T22:26:39+05:30",
+    "title": "Merge pull request #94 from tanvincible/patch-1",
+    "files": [],
+    "url": "https://github.com/salviii/salviii.github.io/commit/ad1d89872cd2565ec411974e4c1ba12181027924"
+  },
+  {
+    "id": "8b038bf04d00d696b4feebd375ed2839fb934207",
+    "date": "2024-12-14T17:39:41+05:30",
+    "title": "Update no-style-please.gemspec",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/8b038bf04d00d696b4feebd375ed2839fb934207"
+  },
+  {
+    "id": "1dff4e05be20bf4daace03e7387b95a094132ca9",
+    "date": "2024-09-11T15:03:28+02:00",
+    "title": "fixed Gemfile for ruby 3.3.5 removing LoadError for webrick",
+    "files": [
+      "Gemfile"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/1dff4e05be20bf4daace03e7387b95a094132ca9"
+  },
+  {
+    "id": "a90cd2a734d889b728da8538c221f50731226221",
+    "date": "2024-03-02T12:29:12+01:00",
+    "title": "add post testing jektex",
+    "files": [
+      "_posts/2023-02-03-jektex-post.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/a90cd2a734d889b728da8538c221f50731226221"
+  },
+  {
+    "id": "5563cd90ce2d0da4f9598d0f4cc35472219a2db5",
+    "date": "2024-03-02T12:26:23+01:00",
+    "title": "update head - comment seo tag because it does not escape strings - update integrity check to current hash",
+    "files": [
+      "_includes/head.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/5563cd90ce2d0da4f9598d0f4cc35472219a2db5"
+  },
+  {
+    "id": "c50376dca44b35c4904dbdf5a80d261ece206eba",
+    "date": "2024-03-02T11:56:54+01:00",
+    "title": "add jektex configuration",
+    "files": [
+      "_config.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/c50376dca44b35c4904dbdf5a80d261ece206eba"
+  },
+  {
+    "id": "76dd3994b2d490026dbec957592ae6e6fa06b8fa",
+    "date": "2024-03-02T11:56:39+01:00",
+    "title": "add KaTeX styles to head",
+    "files": [
+      "_includes/head.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/76dd3994b2d490026dbec957592ae6e6fa06b8fa"
+  },
+  {
+    "id": "815b27e45f48ea53e3ada7e665a9e3d5be035bf8",
+    "date": "2024-03-02T11:56:15+01:00",
+    "title": "add jektex gem",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/815b27e45f48ea53e3ada7e665a9e3d5be035bf8"
+  },
+  {
+    "id": "08d3f16afcd7e3c52acd6cbd360cf9c3b6dca5ce",
+    "date": "2024-01-01T02:52:52-05:00",
+    "title": "no-style-please.scss: do not invert emoji in darkmode",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/08d3f16afcd7e3c52acd6cbd360cf9c3b6dca5ce"
+  },
+  {
+    "id": "9011f75e2e8af5eaaff96dc8f939357d1a417deb",
+    "date": "2021-07-08T20:21:44+02:00",
+    "title": "Update gem version to 0.4.7",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/9011f75e2e8af5eaaff96dc8f939357d1a417deb"
+  },
+  {
+    "id": "ffb152cc9538713ad4d9466668fbb17e90526e6f",
+    "date": "2021-07-08T20:21:16+02:00",
+    "title": "Remove fit-content width",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/ffb152cc9538713ad4d9466668fbb17e90526e6f"
+  },
+  {
+    "id": "c8cd6eda12100c24a1dff5b515f9c1f26366998c",
+    "date": "2021-06-13T19:57:45+02:00",
+    "title": "Update gem version to 0.4.6",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/c8cd6eda12100c24a1dff5b515f9c1f26366998c"
+  },
+  {
+    "id": "2ef4052242df0a97b9f39f717beed75eb4e39364",
+    "date": "2021-06-13T19:57:18+02:00",
+    "title": "Add custom JS in default layout",
+    "files": [
+      "_layouts/default.html",
+      "_posts/2020-07-06-strange-post.md",
+      "assets/js/mouse_coords.js"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/2ef4052242df0a97b9f39f717beed75eb4e39364"
+  },
+  {
+    "id": "4eb7a5914665208326d7ee379cd6f9201262cc09",
+    "date": "2021-05-29T12:54:15+02:00",
+    "title": "Update Jekyll version to 3.9.0",
+    "files": [
+      "Gemfile",
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/4eb7a5914665208326d7ee379cd6f9201262cc09"
+  },
+  {
+    "id": "7c317b1dcebe5737320ef6592baff6ee0f90727a",
+    "date": "2021-05-29T12:51:26+02:00",
+    "title": "Update Jekyll to version 3.9.0",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/7c317b1dcebe5737320ef6592baff6ee0f90727a"
+  },
+  {
+    "id": "d16a499d8449e0accd98dda1aa64d96f7105dde5",
+    "date": "2021-05-29T12:28:34+02:00",
+    "title": "Update gem version to 0.4.4",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/d16a499d8449e0accd98dda1aa64d96f7105dde5"
+  },
+  {
+    "id": "6dcc644b32c92d1f1d640dcc75d48b3e534d6c3d",
+    "date": "2021-05-29T12:27:03+02:00",
+    "title": "Improve typography",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/6dcc644b32c92d1f1d640dcc75d48b3e534d6c3d"
+  },
+  {
+    "id": "ca795f2cdb7206544a896ed0196a061b58dc9408",
+    "date": "2021-04-13T19:41:17+02:00",
+    "title": "Update gem version to 0.4.3",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/ca795f2cdb7206544a896ed0196a061b58dc9408"
+  },
+  {
+    "id": "e66ab8ee50cd2719eda320b3cb6dea436beeb89d",
+    "date": "2021-04-10T19:44:55+02:00",
+    "title": "Fix table style",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/e66ab8ee50cd2719eda320b3cb6dea436beeb89d"
+  },
+  {
+    "id": "f1d48369680d11dc5af7360d110f3c55ec76b06c",
+    "date": "2021-03-25T20:28:12+01:00",
+    "title": "Update gem version to 0.4.2",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/f1d48369680d11dc5af7360d110f3c55ec76b06c"
+  },
+  {
+    "id": "3dec4a0e332f69038fea6cb69bcef21098ab5f8a",
+    "date": "2021-03-25T20:23:11+01:00",
+    "title": "Fix code blocks overflowing",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/3dec4a0e332f69038fea6cb69bcef21098ab5f8a"
+  },
+  {
+    "id": "4c10349275cc6e72153a2df213e215d3188961dc",
+    "date": "2021-03-17T21:23:42+01:00",
+    "title": "Update gem version to 0.4.1",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/4c10349275cc6e72153a2df213e215d3188961dc"
+  },
+  {
+    "id": "3432e31045f14ee57dedd1e0653c3d94d19eed01",
+    "date": "2021-03-05T13:32:41+02:00",
+    "title": "Remove some whitespaces in generated html",
+    "files": [
+      "_config.yml",
+      "_includes/head.html",
+      "_includes/menu_item.html",
+      "_includes/post_list.html",
+      "_layouts/archive.html",
+      "_layouts/default.html",
+      "_layouts/home.html",
+      "_layouts/page.html",
+      "_layouts/post.html",
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/3432e31045f14ee57dedd1e0653c3d94d19eed01"
+  },
+  {
+    "id": "9bc6185a9bfd251639ae423bbd3ff4678bc7b390",
+    "date": "2020-11-21T11:50:05+01:00",
+    "title": "Improve explainatory comment for baseurl in _config",
+    "files": [
+      "_config.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/9bc6185a9bfd251639ae423bbd3ff4678bc7b390"
+  },
+  {
+    "id": "38c0ae1af5c9cce598094be0721cb0083fa44d40",
+    "date": "2020-11-20T22:38:19+01:00",
+    "title": "Add baseurl",
+    "files": [
+      "_config.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/38c0ae1af5c9cce598094be0721cb0083fa44d40"
+  },
+  {
+    "id": "8d3efe077b57a1d451fb4e213d9e51c4394bd764",
+    "date": "2020-11-20T22:35:51+01:00",
+    "title": "Fix bugs concerning relative URLs",
+    "files": [
+      "_config.yml",
+      "_includes/back_link.html",
+      "_includes/head.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/8d3efe077b57a1d451fb4e213d9e51c4394bd764"
+  },
+  {
+    "id": "0a8ef94aac31a70d306d7463248386f0d9314a1a",
+    "date": "2020-11-18T15:37:03+01:00",
+    "title": "Update css kb count in README",
+    "files": [
+      "README.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/0a8ef94aac31a70d306d7463248386f0d9314a1a"
+  },
+  {
+    "id": "650d9eac1e7ea2e8efc89dd61d780d132543a865",
+    "date": "2020-11-18T14:53:52+01:00",
+    "title": "Change wrapper width to fit content",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/650d9eac1e7ea2e8efc89dd61d780d132543a865"
+  },
+  {
+    "id": "2e79099b404b4e7741dd6c358f5671aaa29f1d4d",
+    "date": "2020-11-18T14:38:00+01:00",
+    "title": "Remove some whitespaces due to Liquid",
+    "files": [
+      "_includes/head.html",
+      "_includes/menu_item.html",
+      "_includes/post_list.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/2e79099b404b4e7741dd6c358f5671aaa29f1d4d"
+  },
+  {
+    "id": "a26b8545dd55cfebae045a592c9ecdcce26b597c",
+    "date": "2020-11-18T14:20:36+01:00",
+    "title": "Edit whitespace in default layout",
+    "files": [
+      "_layouts/default.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/a26b8545dd55cfebae045a592c9ecdcce26b597c"
+  },
+  {
+    "id": "a9fe9706f32bb261594e6b3a098d5a45a2218c87",
+    "date": "2020-11-18T14:18:24+01:00",
+    "title": "Change about page to page layout",
+    "files": [
+      "about.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/a9fe9706f32bb261594e6b3a098d5a45a2218c87"
+  },
+  {
+    "id": "19639143f9f77ab59e39db0bbfa202f003312e9b",
+    "date": "2020-11-18T14:18:13+01:00",
+    "title": "Add page layout",
+    "files": [
+      "_layouts/page.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/19639143f9f77ab59e39db0bbfa202f003312e9b"
+  },
+  {
+    "id": "b769da9b8afa58b124211056c641c9ebba5b4d5d",
+    "date": "2020-11-18T14:18:06+01:00",
+    "title": "Edit post layout",
+    "files": [
+      "_layouts/post.html",
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/b769da9b8afa58b124211056c641c9ebba5b4d5d"
+  },
+  {
+    "id": "6d0c64c982e2b8b9051c7ca5f5ae4085382bc7ae",
+    "date": "2020-11-18T14:07:45+01:00",
+    "title": "Reduce CSS size",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/6d0c64c982e2b8b9051c7ca5f5ae4085382bc7ae"
+  },
+  {
+    "id": "a961b0263081072bc0dc0ce2ab38c0043e804691",
+    "date": "2020-11-18T13:52:35+01:00",
+    "title": "Change name of archive pages for clarity",
+    "files": [
+      "_data/menu.yml",
+      "archive.md",
+      "example2-archive.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/a961b0263081072bc0dc0ce2ab38c0043e804691"
+  },
+  {
+    "id": "e062c5b1c1088b04dfa1beeec3b01bd6d3964510",
+    "date": "2020-11-18T13:48:34+01:00",
+    "title": "Update README with archive page usage",
+    "files": [
+      "README.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/e062c5b1c1088b04dfa1beeec3b01bd6d3964510"
+  },
+  {
+    "id": "12cf9a68e0501cce90690f0b4f9b3f85ad08253b",
+    "date": "2020-11-18T13:04:35+01:00",
+    "title": "Fix post_list show more bug",
+    "files": [
+      "_includes/post_list.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/12cf9a68e0501cce90690f0b4f9b3f85ad08253b"
+  },
+  {
+    "id": "bc2d77cc403672f7e8bbce4ea29b0f9a5fe00750",
+    "date": "2020-11-17T15:19:07+01:00",
+    "title": "Fix some URLs in menu.yml",
+    "files": [
+      "_data/menu.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/bc2d77cc403672f7e8bbce4ea29b0f9a5fe00750"
+  },
+  {
+    "id": "0bef1611f85309c7dc2f3e306d1a9cbe0fde937a",
+    "date": "2020-11-17T15:13:49+01:00",
+    "title": "Add archive layout",
+    "files": [
+      "_data/menu.yml",
+      "_includes/back_link.html",
+      "_layouts/archive.html",
+      "_layouts/post.html",
+      "_posts/2020-07-06-strange-post.md",
+      "all-posts.md",
+      "example2.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/0bef1611f85309c7dc2f3e306d1a9cbe0fde937a"
+  },
+  {
+    "id": "e9f8559afca10343cf3c3cd092962e026191d502",
+    "date": "2020-11-17T14:35:00+01:00",
+    "title": "Simplify conditional expression in home.html",
+    "files": [
+      "_layouts/home.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/e9f8559afca10343cf3c3cd092962e026191d502"
+  },
+  {
+    "id": "10de688884e75cdaf414fc596186ad964bbab61c",
+    "date": "2020-11-17T14:30:49+01:00",
+    "title": "Add post list by category",
+    "files": [
+      "README.md",
+      "_data/menu.yml",
+      "_includes/menu_item.html",
+      "_includes/post_list.html",
+      "_posts/2020-07-07-overview-post.md",
+      "_posts/2020-07-08-language-tests.md",
+      "_posts/2020-07-08-very-very-very-long-title-and-very-very-very-short-content.md",
+      "_posts/2020-07-09-post-example-with-headings-and-toc.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/10de688884e75cdaf414fc596186ad964bbab61c"
+  },
+  {
+    "id": "c030caf3d5515c2397185fcfd736588bd97e2e35",
+    "date": "2020-11-17T12:17:24+01:00",
+    "title": "Add content to home layout",
+    "files": [
+      "README.md",
+      "_layouts/home.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/c030caf3d5515c2397185fcfd736588bd97e2e35"
+  },
+  {
+    "id": "3379b92a136589a209e7002f03c27b4b2c75f5ba",
+    "date": "2020-11-15T16:46:58+01:00",
+    "title": "Simplify menu syntax",
+    "files": [
+      "README.md",
+      "_data/menu.yml",
+      "_includes/menu_item.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/3379b92a136589a209e7002f03c27b4b2c75f5ba"
+  },
+  {
+    "id": "2a112de8b705a4b48bd28a3cf7d9807e68220f90",
+    "date": "2020-11-15T16:39:13+01:00",
+    "title": "Update gitignore",
+    "files": [
+      ".gitignore"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/2a112de8b705a4b48bd28a3cf7d9807e68220f90"
+  },
+  {
+    "id": "cccf5c427ef78734db561a40c5759e010ac9cd60",
+    "date": "2020-11-02T00:45:32Z",
+    "title": "Fix menu item condition to avoid empty ul",
+    "files": [
+      "_includes/menu_item.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/cccf5c427ef78734db561a40c5759e010ac9cd60"
+  },
+  {
+    "id": "e26a67c39f34d842011343f6f9c145211b4d650b",
+    "date": "2020-09-26T14:04:12+02:00",
+    "title": "Update gem version to 0.3.1",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/e26a67c39f34d842011343f6f9c145211b4d650b"
+  },
+  {
+    "id": "b14a13f208b32cc7776a3b0a3973f630af4cdb0c",
+    "date": "2020-09-26T13:25:51+02:00",
+    "title": "Fix Firefox dark mode bug",
+    "files": [
+      "_layouts/default.html",
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/b14a13f208b32cc7776a3b0a3973f630af4cdb0c"
+  },
+  {
+    "id": "698890e6a40824cefac0c7979d3e4238867052b6",
+    "date": "2020-09-20T12:47:15+02:00",
+    "title": "Update gem version to 0.3.0",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/698890e6a40824cefac0c7979d3e4238867052b6"
+  },
+  {
+    "id": "8652adc972b86af89670b3ecfcad58f35e0985c3",
+    "date": "2020-09-20T12:36:33+02:00",
+    "title": "Update README",
+    "files": [
+      "README.md",
+      "_screenshots/featured-image.png"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/8652adc972b86af89670b3ecfcad58f35e0985c3"
+  },
+  {
+    "id": "f8bae52e8076c65e9f44e45c1efedf88339513ee",
+    "date": "2020-09-19T23:37:22+02:00",
+    "title": "Add dark theme",
+    "files": [
+      "_config.yml",
+      "_layouts/default.html",
+      "_posts/2020-07-07-overview-post.md",
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/f8bae52e8076c65e9f44e45c1efedf88339513ee"
+  },
+  {
+    "id": "cffbecdba2c7f26ead9cf25d615c82bb68a66b00",
+    "date": "2020-09-19T22:21:45+02:00",
+    "title": "Remove webkit font smoothing",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/cffbecdba2c7f26ead9cf25d615c82bb68a66b00"
+  },
+  {
+    "id": "9b7a4a17201c0d6e5ec27c3840a467eaa63c3349",
+    "date": "2020-09-19T22:20:35+02:00",
+    "title": "Add style to img tags",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/9b7a4a17201c0d6e5ec27c3840a467eaa63c3349"
+  },
+  {
+    "id": "8cc24087f41059074d7be13dfb076a8475fd09bc",
+    "date": "2020-07-24T11:36:12+02:00",
+    "title": "Change image links from relative to absolute in README",
+    "files": [
+      "README.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/8cc24087f41059074d7be13dfb076a8475fd09bc"
+  },
+  {
+    "id": "5d7584a47c9a97e2846792599ed0e6a6898c2c04",
+    "date": "2020-07-23T12:25:17+02:00",
+    "title": "Update gem version to 0.2.0",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/5d7584a47c9a97e2846792599ed0e6a6898c2c04"
+  },
+  {
+    "id": "c165a8e5a6bb94261a6d2fb1c243797b439a3614",
+    "date": "2020-07-22T13:21:35+02:00",
+    "title": "Fix README images links",
+    "files": [
+      "README.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/c165a8e5a6bb94261a6d2fb1c243797b439a3614"
+  },
+  {
+    "id": "5cd31567155ffed04c7a58cd5b85df37cf07609a",
+    "date": "2020-07-22T13:15:51+02:00",
+    "title": "Exclude screenshots from site build",
+    "files": [
+      "_screenshots/featured-image.png",
+      "_screenshots/lighthouse-report.png",
+      "_screenshots/page-speed-insights-report.png"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/5cd31567155ffed04c7a58cd5b85df37cf07609a"
+  },
+  {
+    "id": "7211ff082edb724c8560f5eb3c9049cf91a28c1b",
+    "date": "2020-07-22T13:15:27+02:00",
+    "title": "Change post permalink to slug",
+    "files": [
+      "_config.yml",
+      "_posts/2020-07-09-post-example-with-hr.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/7211ff082edb724c8560f5eb3c9049cf91a28c1b"
+  },
+  {
+    "id": "a328cdf573379485cd2e8bdb173f188dd34a5af1",
+    "date": "2020-07-22T13:04:37+02:00",
+    "title": "Add highlight to target elements",
+    "files": [
+      "_posts/2020-07-07-overview-post.md",
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/a328cdf573379485cd2e8bdb173f188dd34a5af1"
+  },
+  {
+    "id": "ad91d0034abff37abca63bdf8e23f78ca05a75f4",
+    "date": "2020-07-21T17:18:53+02:00",
+    "title": "Update README",
+    "files": [
+      "README.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/ad91d0034abff37abca63bdf8e23f78ca05a75f4"
+  },
+  {
+    "id": "301e37f5425a6e7ce46c20712dfa8a8f27f5be51",
+    "date": "2020-07-21T17:13:21+02:00",
+    "title": "Update some metadata",
+    "files": [
+      "README.md",
+      "_config.yml",
+      "_data/menu.yml",
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/301e37f5425a6e7ce46c20712dfa8a8f27f5be51"
+  },
+  {
+    "id": "6870b161713ce606be5b2951a57b4baa8997e921",
+    "date": "2020-07-21T16:52:54+02:00",
+    "title": "Update README with list of features",
+    "files": [
+      "README.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/6870b161713ce606be5b2951a57b4baa8997e921"
+  },
+  {
+    "id": "c58ca7a6c5ec184f67d976b99556eaea9c9f18d7",
+    "date": "2020-07-21T16:36:36+02:00",
+    "title": "Add screenshots of performance tests",
+    "files": [
+      "screenshots/home.png",
+      "screenshots/lighthouse-report.png",
+      "screenshots/page-speed-insights-report.png",
+      "screenshots/post.png"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/c58ca7a6c5ec184f67d976b99556eaea9c9f18d7"
+  },
+  {
+    "id": "4262f40952db3488c24d244b948d7ee2787bbd7c",
+    "date": "2020-07-21T13:05:37+02:00",
+    "title": "Update gem version in gemspec",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/4262f40952db3488c24d244b948d7ee2787bbd7c"
+  },
+  {
+    "id": "9a503a7114414f9f76b8bf321084495d2cc69821",
+    "date": "2020-07-21T13:04:51+02:00",
+    "title": "Add vertical margin to hr",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/9a503a7114414f9f76b8bf321084495d2cc69821"
+  },
+  {
+    "id": "82135abc9d2b70df2299deadebdfc874a091183b",
+    "date": "2020-07-17T13:09:52+02:00",
+    "title": "Update README's featured image",
+    "files": [
+      "screenshots/featured-image.png"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/82135abc9d2b70df2299deadebdfc874a091183b"
+  },
+  {
+    "id": "9b8cbefef7ebbfb7c75ce7c4f6cae2b762fbfa6e",
+    "date": "2020-07-17T13:04:45+02:00",
+    "title": "Update README featured screenshot",
+    "files": [
+      "README.md",
+      "screenshots/composition.png",
+      "screenshots/featured-image.png"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/9b8cbefef7ebbfb7c75ce7c4f6cae2b762fbfa6e"
+  },
+  {
+    "id": "44efd2b25a6617d564c62bf4078f6718c01aa081",
+    "date": "2020-07-17T13:04:30+02:00",
+    "title": "Improve typography",
+    "files": [
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/44efd2b25a6617d564c62bf4078f6718c01aa081"
+  },
+  {
+    "id": "64473194e52a61a7357d97db6f5b2db050829db6",
+    "date": "2020-07-16T12:16:46+02:00",
+    "title": "Update README with theme logo",
+    "files": [
+      "README.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/64473194e52a61a7357d97db6f5b2db050829db6"
+  },
+  {
+    "id": "ed9c9294f3601a0ba2c2a2bf49033ca9911e093f",
+    "date": "2020-07-16T11:58:11+02:00",
+    "title": "Update version to 0.1.5 in gemspec",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/ed9c9294f3601a0ba2c2a2bf49033ca9911e093f"
+  },
+  {
+    "id": "39151a7188fb344d6604ed79bfe826166d16eff6",
+    "date": "2020-07-16T11:57:06+02:00",
+    "title": "Add style for inline code",
+    "files": [
+      "_posts/2020-07-07-overview-post.md",
+      "_posts/2020-07-09-post-example-with-hr.md",
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/39151a7188fb344d6604ed79bfe826166d16eff6"
+  },
+  {
+    "id": "0da8b4ba03072b5e324821cefdfc266b86933180",
+    "date": "2020-07-16T11:50:24+02:00",
+    "title": "Fix favicon url in head.html",
+    "files": [
+      "_includes/head.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/0da8b4ba03072b5e324821cefdfc266b86933180"
+  },
+  {
+    "id": "b738929d4fbdc1c0898fd385ed913272687c814b",
+    "date": "2020-07-13T20:42:43+02:00",
+    "title": "Update gem version to 0.1.4",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/b738929d4fbdc1c0898fd385ed913272687c814b"
+  },
+  {
+    "id": "0852eade4edc5a4ce162b989a4bd9bc886fabe41",
+    "date": "2020-07-13T20:42:03+02:00",
+    "title": "Compress css",
+    "files": [
+      "_config.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/0852eade4edc5a4ce162b989a4bd9bc886fabe41"
+  },
+  {
+    "id": "9087d22c14d17dc3773380ff8193b236432fb6c6",
+    "date": "2020-07-13T19:54:35+02:00",
+    "title": "Move goatcounter script to just before end of body",
+    "files": [
+      "_includes/head.html",
+      "_layouts/default.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/9087d22c14d17dc3773380ff8193b236432fb6c6"
+  },
+  {
+    "id": "a9bdf50288696edcf556367790cc54513e768fe0",
+    "date": "2020-07-13T19:53:24+02:00",
+    "title": "title now changes depending on the page",
+    "files": [
+      "_data/menu.yml",
+      "_includes/head.html",
+      "about.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/a9bdf50288696edcf556367790cc54513e768fe0"
+  },
+  {
+    "id": "aa6325e6f9d72983a8419d051ff7fe6dbad3cd37",
+    "date": "2020-07-13T17:56:30+02:00",
+    "title": "Improve code and blockquote styles",
+    "files": [
+      "_posts/2020-07-07-overview-post.md",
+      "_sass/no-style-please.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/aa6325e6f9d72983a8419d051ff7fe6dbad3cd37"
+  },
+  {
+    "id": "2c18479a1a0a2bd4c9c1f8f658a6da61bfabfcfe",
+    "date": "2020-07-12T18:24:53+02:00",
+    "title": "Update gem version to 0.1.3",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/2c18479a1a0a2bd4c9c1f8f658a6da61bfabfcfe"
+  },
+  {
+    "id": "6fde58cf7bf039b7c62e6cfcb18ea090a59a2c2c",
+    "date": "2020-07-12T18:21:49+02:00",
+    "title": "Merge branch 'master' of https://github.com/riggraz/no-style-please",
+    "files": [],
+    "url": "https://github.com/salviii/salviii.github.io/commit/6fde58cf7bf039b7c62e6cfcb18ea090a59a2c2c"
+  },
+  {
+    "id": "eeb6413759e4078f91319706e474fb5809235608",
+    "date": "2020-07-12T18:21:28+02:00",
+    "title": "Improve docs regarding menu.yml",
+    "files": [
+      "_data/menu.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/eeb6413759e4078f91319706e474fb5809235608"
+  },
+  {
+    "id": "2c8de3256bb01db0d32359a0a414559a3d0363d6",
+    "date": "2020-07-12T18:17:26+02:00",
+    "title": "Update README",
+    "files": [
+      "README.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/2c8de3256bb01db0d32359a0a414559a3d0363d6"
+  },
+  {
+    "id": "ed1fbf06afefe7162a2b98d4aad66f82cac653c2",
+    "date": "2020-07-12T18:01:22+02:00",
+    "title": "Change post links from absolute to relative",
+    "files": [
+      "_config.yml",
+      "_includes/post_list.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/ed1fbf06afefe7162a2b98d4aad66f82cac653c2"
+  },
+  {
+    "id": "1b3960c29f44ced31db5a17216f1e414961694a1",
+    "date": "2020-07-12T17:05:47+02:00",
+    "title": "Fix favicon link in head",
+    "files": [
+      "_includes/head.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/1b3960c29f44ced31db5a17216f1e414961694a1"
+  },
+  {
+    "id": "e97ae1db88824373483ef33358496f43660e53b1",
+    "date": "2020-07-12T16:55:46+02:00",
+    "title": "Update baseurl in _config",
+    "files": [
+      "_config.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/e97ae1db88824373483ef33358496f43660e53b1"
+  },
+  {
+    "id": "69309b4442a50cbe6fb7f9346e7a080f70284072",
+    "date": "2020-07-12T16:49:25+02:00",
+    "title": "Update gem version to 0.1.2",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/69309b4442a50cbe6fb7f9346e7a080f70284072"
+  },
+  {
+    "id": "3d63e5d17fa943b96f3f2c18f96bc47c4aeef92b",
+    "date": "2020-07-12T16:47:26+02:00",
+    "title": "Merge branch 'master' of https://github.com/riggraz/no-style-please",
+    "files": [],
+    "url": "https://github.com/salviii/salviii.github.io/commit/3d63e5d17fa943b96f3f2c18f96bc47c4aeef92b"
+  },
+  {
+    "id": "9639260791e1f6dbfc7375ebf750df174809c64f",
+    "date": "2020-07-12T16:47:02+02:00",
+    "title": "Change tag title content",
+    "files": [
+      "_includes/head.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/9639260791e1f6dbfc7375ebf750df174809c64f"
+  },
+  {
+    "id": "8e87051b756cc553d86d50f17c48b3b85e76102e",
+    "date": "2020-07-12T16:43:45+02:00",
+    "title": "Change url in _config",
+    "files": [
+      "_config.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/8e87051b756cc553d86d50f17c48b3b85e76102e"
+  },
+  {
+    "id": "1bed0e28e692e940979074810ff7471ad8b0b795",
+    "date": "2020-07-12T16:43:19+02:00",
+    "title": "Update gemspec to be compatible with Jekyll 3.8.7",
+    "files": [
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/1bed0e28e692e940979074810ff7471ad8b0b795"
+  },
+  {
+    "id": "c0720080928928467d3bc47110ad2bb05a26ebb1",
+    "date": "2020-07-12T12:25:02+02:00",
+    "title": "Add screenshot to README",
+    "files": [
+      "README.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/c0720080928928467d3bc47110ad2bb05a26ebb1"
+  },
+  {
+    "id": "07fa48e06c107f364997330ff3db3ee2ebb555c1",
+    "date": "2020-07-12T12:11:06+02:00",
+    "title": "Add screenshots",
+    "files": [
+      "screenshots/composition.png",
+      "screenshots/home.png",
+      "screenshots/post.png"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/07fa48e06c107f364997330ff3db3ee2ebb555c1"
+  },
+  {
+    "id": "c4e39ed3f86127a935c770ce107cfe42defc2cb8",
+    "date": "2020-07-12T11:47:06+02:00",
+    "title": "Rename main stylesheet to theme name",
+    "files": [
+      "_sass/no-style-please.scss",
+      "assets/css/main.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/c4e39ed3f86127a935c770ce107cfe42defc2cb8"
+  },
+  {
+    "id": "5e7e2625e64ee2d7bdfdc0ae11c561115e29b6d7",
+    "date": "2020-07-11T19:49:42+02:00",
+    "title": "Update README",
+    "files": [
+      "README.md",
+      "_config.yml",
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/5e7e2625e64ee2d7bdfdc0ae11c561115e29b6d7"
+  },
+  {
+    "id": "c20a2791de05b202e42d3edc36e4d289dae2d911",
+    "date": "2020-07-11T19:26:01+02:00",
+    "title": "Add jekyll-seo-tag to config plugins",
+    "files": [
+      "_config.yml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/c20a2791de05b202e42d3edc36e4d289dae2d911"
+  },
+  {
+    "id": "a05e429de7863714c2a063a1b67f2eb718ebc7ce",
+    "date": "2020-07-10T21:22:37+02:00",
+    "title": "Add goat counter analytics",
+    "files": [
+      "_config.yml",
+      "_includes/goat_counter.html",
+      "_includes/head.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/a05e429de7863714c2a063a1b67f2eb718ebc7ce"
+  },
+  {
+    "id": "98631bfe362274c53d2d5e2525098516bab471d3",
+    "date": "2020-07-10T20:52:02+02:00",
+    "title": "Add seo plugin",
+    "files": [
+      "_includes/head.html",
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/98631bfe362274c53d2d5e2525098516bab471d3"
+  },
+  {
+    "id": "77adc3f1fc00679df06f1c4c8723e74866ea5d53",
+    "date": "2020-07-10T20:51:45+02:00",
+    "title": "Remove unneeded question mark in head",
+    "files": [
+      "_includes/head.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/77adc3f1fc00679df06f1c4c8723e74866ea5d53"
+  },
+  {
+    "id": "e16b68f73e85aec65e5b747c56b1a356fffecabb",
+    "date": "2020-07-10T20:51:10+02:00",
+    "title": "Add rss feed metadata to head",
+    "files": [
+      "_includes/head.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/e16b68f73e85aec65e5b747c56b1a356fffecabb"
+  },
+  {
+    "id": "f7b1776b94b9b6a7aed9890b30da9c1af1432abb",
+    "date": "2020-07-10T20:42:49+02:00",
+    "title": "Add rss feed",
+    "files": [
+      "_config.yml",
+      "_data/menu.yml",
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/f7b1776b94b9b6a7aed9890b30da9c1af1432abb"
+  },
+  {
+    "id": "b9219efc1c6bdcbfac9f8791c380e3a8ae231c84",
+    "date": "2020-07-10T20:28:06+02:00",
+    "title": "Add demo posts",
+    "files": [
+      "_posts/2020-07-07-overview-post.md",
+      "_posts/2020-07-08-language-tests.md",
+      "_posts/2020-07-08-very-very-very-long-title-and-very-very-very-short-content.md",
+      "_posts/2020-07-09-post-example-with-headings-and-toc.md",
+      "_posts/2020-07-09-post-example-with-hr.md",
+      "_posts/2020-07-09-yet-another-post.md",
+      "_posts/2020-07-10-another-post-example-but-very-very-very-long.md"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/b9219efc1c6bdcbfac9f8791c380e3a8ae231c84"
+  },
+  {
+    "id": "edeb7a25dc1dd46d8e0bb951970c22b62644960c",
+    "date": "2020-07-10T20:27:56+02:00",
+    "title": "Add style for table element",
+    "files": [
+      "_sass/_style.scss"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/edeb7a25dc1dd46d8e0bb951970c22b62644960c"
+  },
+  {
+    "id": "299df2082ccc936e018efec9da4403687c42edfa",
+    "date": "2020-07-10T14:12:38+02:00",
+    "title": "Add style for hr tag",
+    "files": [
+      "_posts/2020-07-09-another-post-example-but-with-hr.md",
+      "_posts/2020-07-09-another-post-example.md",
+      "_sass/_style.scss",
+      "logo.png"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/299df2082ccc936e018efec9da4403687c42edfa"
+  },
+  {
+    "id": "a8d718e4638f49ccc26c48b3bc2f7cdea7c1b48d",
+    "date": "2020-07-10T13:12:55+02:00",
+    "title": "Change favicon",
+    "files": [
+      "_config.yml",
+      "favicon.ico",
+      "logo.png"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/a8d718e4638f49ccc26c48b3bc2f7cdea7c1b48d"
+  },
+  {
+    "id": "ddd80db78ee9fe79436016298e9cf18a7f9018ca",
+    "date": "2020-07-10T12:24:56+02:00",
+    "title": "Add some config fields",
+    "files": [
+      "_config.yml",
+      "_includes/post_list.html",
+      "_layouts/home.html",
+      "_layouts/post.html"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/ddd80db78ee9fe79436016298e9cf18a7f9018ca"
+  },
+  {
+    "id": "8dd4b6810b2a593b61abb90d1cbfc035344ef89c",
+    "date": "2020-07-10T11:49:50+02:00",
+    "title": "Improve style and add favicon",
+    "files": [
+      "_config.yml",
+      "_includes/head.html",
+      "_layouts/post.html",
+      "_posts/2020-07-10-another-post-example-but-very-very-very-long.md",
+      "_sass/_style.scss",
+      "favicon.ico"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/8dd4b6810b2a593b61abb90d1cbfc035344ef89c"
+  },
+  {
+    "id": "150d460aba2ab8941ee4d2e047cf5b5cd46b91f2",
+    "date": "2020-07-09T20:59:01+02:00",
+    "title": "Basic version",
+    "files": [
+      "_config.yml",
+      "_data/menu.yml",
+      "_includes/head.html",
+      "_includes/menu_item.html",
+      "_includes/post_list.html",
+      "_layouts/default.html",
+      "_layouts/home.html",
+      "_layouts/page.html",
+      "_layouts/post.html",
+      "_posts/2020-06-07-sample-post.md",
+      "_posts/2020-07-09-another-post-example.md",
+      "_posts/2020-07-09-yet-another-post.md",
+      "_sass/_style.scss",
+      "assets/css/main.scss",
+      "index.md",
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/150d460aba2ab8941ee4d2e047cf5b5cd46b91f2"
+  },
+  {
+    "id": "7d0fb4fb3fd41868576a464c27261077edde20f4",
+    "date": "2020-07-09T17:46:25+02:00",
+    "title": "Initialize repository",
+    "files": [
+      ".gitignore",
+      "Gemfile",
+      "LICENSE.txt",
+      "README.md",
+      "_layouts/default.html",
+      "_layouts/page.html",
+      "_layouts/post.html",
+      "no-style-please.gemspec"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/7d0fb4fb3fd41868576a464c27261077edde20f4"
+  }
+]

@@ -1,0 +1,36 @@
+name: Update feeds and changelog history
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: site-content-update
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate public history and subscription feeds
+        run: python scripts/build-site-data.py --publish
+      - name: Verify catalog and feeds
+        run: python -m unittest discover -s tests -v
+      - name: Commit generated content and request Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data journal.xml feed.xml; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data journal.xml feed.xml
+          git commit -m 'Update site feeds and changelog history'
+          git push
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/scripts/site-bootstrap.js?v=20261224-11"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -14,7 +15,7 @@
     <meta property="og:description" content="Music videos directed and animated by Salva — lyric videos and visualizers for Norah Jones, Imagine Dragons, Kings of Leon, Renee Rapp, and more.">
     <meta property="og:image" content="https://img.youtube.com/vi/EWud5YxjV1c/maxresdefault.jpg">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="stylesheet" href="/style/main.css">
+    <link rel="stylesheet" href="/style/main.css?v=20261220-4">
     <style>
       .project-wrapper {
         max-width: 1200px;
@@ -172,7 +173,7 @@
         white-space: nowrap;
       }
       .vg-ytlink:hover {
-        color: var(--accent, #97c3a0);
+        color: var(--accent, #262626);
       }
 
       /* AI disclaimer badge */
@@ -267,7 +268,7 @@
         transition: color 0.2s;
         white-space: nowrap;
       }
-      .vid-modal-ytlink:hover { color: var(--accent, #97c3a0); }
+      .vid-modal-ytlink:hover { color: var(--accent, #262626); }
       body.night .vid-modal-box {
         background: #1e1e1e;
         border-color: #444;
@@ -290,7 +291,15 @@
         .project-wrapper { padding: 20% 5% 8%; }
       }
     </style>
-</head>
+<link rel="stylesheet" href="/style/site-nav.css?v=20261224-10">
+<link rel="stylesheet" href="/style/slash-reader.css?v=20261220-4">
+<link rel="alternate" type="application/rss+xml" title="salvi.world journal" href="/journal.xml">
+<link rel="alternate" type="application/rss+xml" title="salvi.world all updates" href="/feed.xml">
+<link rel="stylesheet" href="/style/windows.css?v=20261224-28">
+<link rel="stylesheet" href="/style/video-library.css?v=20261224-2">
+<script src="/scripts/site-theme.js?v=20261223-1"></script>
+<link rel="stylesheet" href="/style/footer.css?v=20261224-1">
+<link rel="stylesheet" href="/style/frames.css?v=20261224-25"><link rel="stylesheet" href="/style/motion.css?v=20261224-23"></head>
 <body>
 
     <div class="search-widget">
@@ -317,6 +326,7 @@
         <li><a href="index.html"><img class="nav-logo" src="/assets/salva logo.png" alt="salva"></a></li>
         <li class="nav-menu-trigger"><span class="highlight" onclick="this.closest('.navBar-new').classList.toggle('open')">menu <small>(5)</small> ☰</span>
           <div class="nav-dropdown">
+            <a href="/lab/">* lab</a>
             <a href="index.html" class="nav-drop-page">🏠 home</a>
             <a href="work.html" class="nav-drop-page">💼 work</a>
             <a href="info.html" class="nav-drop-page">ℹ️ info</a>
@@ -352,7 +362,7 @@
             <img class="vg-thumb" src="https://img.youtube.com/vi/2DGrMQzWTes/maxresdefault.jpg" alt="Imagine Dragons / J Balvin — Eyes Closed">
           </div>
           <div class="vg-info">
-            <div class="vg-title">Imagine Dragons / J Balvin — Eyes Closed</div>
+            <div class="vg-title"><a href="/projects/imagine-dragons-jbalvin.html">Imagine Dragons / J Balvin — Eyes Closed</a></div>
             <div class="vg-meta">
               <span class="vg-role">lyric video / animation</span>
               <span class="vg-year">2023</span>
@@ -366,11 +376,11 @@
             <img class="vg-thumb" src="https://img.youtube.com/vi/JFIC0s3lcUg/maxresdefault.jpg" alt="Em Beihold">
           </div>
           <div class="vg-info">
-            <div class="vg-title">Em Beihold</div>
+            <div class="vg-title"><a href="/projects/em-beihold.html">Em Beihold</a></div>
             <div class="vg-meta">
               <span class="vg-role">lyric video / animation</span>
               <span class="vg-year">2023</span>
-              <a href="https://www.youtube.com/watch?v=JFIC0s3lcUg" target="_blank" class="vg-ytlink">↗ youtube</a>
+              <a href="https://www.youtube.com/watch?v=JFIC0s3lcUg" target="_blank" class="vg-ytlink">* youtube</a>
             </div>
           </div>
         </div>
@@ -381,11 +391,11 @@
             <img class="vg-thumb" src="https://img.youtube.com/vi/dub4vob1qrE/maxresdefault.jpg" alt="Kings of Leon — Split Screen">
           </div>
           <div class="vg-info">
-            <div class="vg-title">Kings of Leon — Split Screen</div>
+            <div class="vg-title"><a href="/projects/kings-of-leon.html">Kings of Leon — Split Screen</a></div>
             <div class="vg-meta">
               <span class="vg-role">lyric video / animation</span>
               <span class="vg-year">2023</span>
-              <a href="https://www.youtube.com/watch?v=dub4vob1qrE" target="_blank" class="vg-ytlink">↗ youtube</a>
+              <a href="https://www.youtube.com/watch?v=dub4vob1qrE" target="_blank" class="vg-ytlink">* youtube</a>
             </div>
           </div>
         </div>
@@ -396,11 +406,11 @@
             <img class="vg-thumb" src="https://img.youtube.com/vi/EWud5YxjV1c/maxresdefault.jpg" alt="J Balvin — Europe Tour Recap">
           </div>
           <div class="vg-info">
-            <div class="vg-title">J Balvin — Europe Tour Recap</div>
+            <div class="vg-title"><a href="/projects/jbalvin-recap.html">J Balvin — Europe Tour Recap</a></div>
             <div class="vg-meta">
               <span class="vg-role">direction / editing</span>
               <span class="vg-year">2023</span>
-              <a href="https://youtu.be/EWud5YxjV1c" target="_blank" class="vg-ytlink">↗ youtube</a>
+              <a href="https://youtu.be/EWud5YxjV1c" target="_blank" class="vg-ytlink">* youtube</a>
             </div>
           </div>
         </div>
@@ -411,11 +421,11 @@
             <img class="vg-thumb" src="https://img.youtube.com/vi/DXIydv0Wt5o/maxresdefault.jpg" alt="Brenn! — Rearview">
           </div>
           <div class="vg-info">
-            <div class="vg-title">Brenn! — Rearview</div>
+            <div class="vg-title"><a href="/projects/breen-rearview.html">Brenn! — Rearview</a></div>
             <div class="vg-meta">
               <span class="vg-role">lyric video / animation</span>
               <span class="vg-year">2022</span>
-              <a href="https://www.youtube.com/watch?v=DXIydv0Wt5o" target="_blank" class="vg-ytlink">↗ youtube</a>
+              <a href="https://www.youtube.com/watch?v=DXIydv0Wt5o" target="_blank" class="vg-ytlink">* youtube</a>
             </div>
           </div>
         </div>
@@ -426,11 +436,11 @@
             <img class="vg-thumb" src="https://img.youtube.com/vi/Ld4U9gnUugc/maxresdefault.jpg" alt="Prentiss — Sky Is Falling">
           </div>
           <div class="vg-info">
-            <div class="vg-title">Prentiss — Sky Is Falling</div>
+            <div class="vg-title"><a href="/projects/prentiss-sky-is-falling.html">Prentiss — Sky Is Falling</a></div>
             <div class="vg-meta">
               <span class="vg-role">visualizer / animation</span>
               <span class="vg-year">2023</span>
-              <a href="https://www.youtube.com/watch?v=Ld4U9gnUugc" target="_blank" class="vg-ytlink">↗ youtube</a>
+              <a href="https://www.youtube.com/watch?v=Ld4U9gnUugc" target="_blank" class="vg-ytlink">* youtube</a>
             </div>
           </div>
         </div>
@@ -441,11 +451,11 @@
             <img class="vg-thumb" src="https://img.youtube.com/vi/v5eA4LOa0Z4/maxresdefault.jpg" alt="DACEY — My Baby">
           </div>
           <div class="vg-info">
-            <div class="vg-title">DACEY — My Baby</div>
+            <div class="vg-title"><a href="/projects/dacey-my-baby.html">DACEY — My Baby</a></div>
             <div class="vg-meta">
               <span class="vg-role">music video / direction</span>
               <span class="vg-year">2023</span>
-              <a href="https://youtu.be/v5eA4LOa0Z4" target="_blank" class="vg-ytlink">↗ youtube</a>
+              <a href="https://youtu.be/v5eA4LOa0Z4" target="_blank" class="vg-ytlink">* youtube</a>
             </div>
           </div>
         </div>
@@ -456,11 +466,11 @@
             <img class="vg-thumb" src="https://img.youtube.com/vi/IBvaVFWyI_g/maxresdefault.jpg" alt="Allen Haley — Rearview">
           </div>
           <div class="vg-info">
-            <div class="vg-title">Allen Haley — Rearview</div>
+            <div class="vg-title"><a href="/projects/allen-haley-rearview.html">Allen Haley — Rearview</a></div>
             <div class="vg-meta">
               <span class="vg-role">lyric video / animation</span>
               <span class="vg-year">2023</span>
-              <a href="https://www.youtube.com/watch?v=IBvaVFWyI_g" target="_blank" class="vg-ytlink">↗ youtube</a>
+              <a href="https://www.youtube.com/watch?v=IBvaVFWyI_g" target="_blank" class="vg-ytlink">* youtube</a>
             </div>
           </div>
         </div>
@@ -471,11 +481,11 @@
             <img class="vg-thumb" src="https://img.youtube.com/vi/c4X7AgUZap8/maxresdefault.jpg" alt="HOKO — Hazy">
           </div>
           <div class="vg-info">
-            <div class="vg-title">HOKO — Hazy</div>
+            <div class="vg-title"><a href="/projects/hoko-hazy.html">HOKO — Hazy</a></div>
             <div class="vg-meta">
               <span class="vg-role">visualizer / ai direction</span>
               <span class="vg-year">2023</span>
-              <a href="https://youtu.be/c4X7AgUZap8" target="_blank" class="vg-ytlink">↗ youtube</a>
+              <a href="https://youtu.be/c4X7AgUZap8" target="_blank" class="vg-ytlink">* youtube</a>
             </div>
             <div class="vg-ai-note">⚠️ Made in 2023 using AI-generated imagery — an experimental project from early in the generative AI era, before the tooling had fully matured.</div>
           </div>
@@ -487,11 +497,11 @@
             <img class="vg-thumb" src="https://img.youtube.com/vi/LTptGqn53VE/maxresdefault.jpg" alt="Norah Jones — Staring at the Wall">
           </div>
           <div class="vg-info">
-            <div class="vg-title">Norah Jones — Staring at the Wall</div>
+            <div class="vg-title"><a href="/projects/norah-jones.html">Norah Jones — Staring at the Wall</a></div>
             <div class="vg-meta">
               <span class="vg-role">lyric video / animation</span>
               <span class="vg-year">2024</span>
-              <a href="https://youtu.be/LTptGqn53VE" target="_blank" class="vg-ytlink">↗ youtube</a>
+              <a href="https://youtu.be/LTptGqn53VE" target="_blank" class="vg-ytlink">* youtube</a>
             </div>
           </div>
         </div>
@@ -502,11 +512,11 @@
             <img class="vg-thumb" src="https://img.youtube.com/vi/UDHNJnAJXw8/maxresdefault.jpg" alt="Shotgun Willy — Winnebago">
           </div>
           <div class="vg-info">
-            <div class="vg-title">Shotgun Willy — Winnebago</div>
+            <div class="vg-title"><a href="/projects/shotgun-willy.html">Shotgun Willy — Winnebago</a></div>
             <div class="vg-meta">
               <span class="vg-role">lyric video / animation</span>
               <span class="vg-year">2022</span>
-              <a href="https://youtu.be/UDHNJnAJXw8" target="_blank" class="vg-ytlink">↗ youtube</a>
+              <a href="https://youtu.be/UDHNJnAJXw8" target="_blank" class="vg-ytlink">* youtube</a>
             </div>
           </div>
         </div>
@@ -517,11 +527,11 @@
             <img class="vg-thumb" src="https://img.youtube.com/vi/iSCrHkdkJxg/maxresdefault.jpg" alt="Frex — Hoodie Back">
           </div>
           <div class="vg-info">
-            <div class="vg-title">Frex — Hoodie Back</div>
+            <div class="vg-title"><a href="/projects/frex-hoodie-back.html">Frex — Hoodie Back</a></div>
             <div class="vg-meta">
               <span class="vg-role">lyric video / animation</span>
               <span class="vg-year">2022</span>
-              <a href="https://www.youtube.com/watch?v=iSCrHkdkJxg" target="_blank" class="vg-ytlink">↗ youtube</a>
+              <a href="https://www.youtube.com/watch?v=iSCrHkdkJxg" target="_blank" class="vg-ytlink">* youtube</a>
             </div>
           </div>
         </div>
@@ -532,11 +542,11 @@
             <img class="vg-thumb" src="https://img.youtube.com/vi/tDEtbBaBxnE/maxresdefault.jpg" alt="41 — Fetty">
           </div>
           <div class="vg-info">
-            <div class="vg-title">41 — Fetty</div>
+            <div class="vg-title"><a href="/projects/41-fetty.html">41 — Fetty</a></div>
             <div class="vg-meta">
               <span class="vg-role">visualizer / animation</span>
               <span class="vg-year">2023</span>
-              <a href="https://www.youtube.com/watch?v=tDEtbBaBxnE" target="_blank" class="vg-ytlink">↗ youtube</a>
+              <a href="https://www.youtube.com/watch?v=tDEtbBaBxnE" target="_blank" class="vg-ytlink">* youtube</a>
             </div>
           </div>
         </div>
@@ -547,11 +557,11 @@
             <img class="vg-thumb" src="https://img.youtube.com/vi/7RcWoKe6lNY/maxresdefault.jpg" alt="41 — Split">
           </div>
           <div class="vg-info">
-            <div class="vg-title">41 — Split</div>
+            <div class="vg-title"><a href="/projects/41-split.html">41 — Split</a></div>
             <div class="vg-meta">
               <span class="vg-role">visualizer / animation</span>
               <span class="vg-year">2023</span>
-              <a href="https://www.youtube.com/watch?v=7RcWoKe6lNY" target="_blank" class="vg-ytlink">↗ youtube</a>
+              <a href="https://www.youtube.com/watch?v=7RcWoKe6lNY" target="_blank" class="vg-ytlink">* youtube</a>
             </div>
           </div>
         </div>
@@ -562,11 +572,11 @@
             <img class="vg-thumb" src="https://img.youtube.com/vi/QVPZ_WwD3Pg/maxresdefault.jpg" alt="Renee Rapp — Tattoos">
           </div>
           <div class="vg-info">
-            <div class="vg-title">Renee Rapp — Tattoos</div>
+            <div class="vg-title"><a href="/projects/renee-rapp-tattoos.html">Renee Rapp — Tattoos</a></div>
             <div class="vg-meta">
               <span class="vg-role">lyric video / animation</span>
               <span class="vg-year">2023</span>
-              <a href="https://www.youtube.com/watch?v=QVPZ_WwD3Pg" target="_blank" class="vg-ytlink">↗ youtube</a>
+              <a href="https://www.youtube.com/watch?v=QVPZ_WwD3Pg" target="_blank" class="vg-ytlink">* youtube</a>
             </div>
           </div>
         </div>
@@ -591,7 +601,7 @@
             <div class="vid-modal-title" id="vidModalTitle"></div>
             <div class="vid-modal-role" id="vidModalRole"></div>
           </div>
-          <a href="#" target="_blank" class="vid-modal-ytlink" id="vidModalYTLink" style="display:none;">View on YouTube ↗</a>
+          <a href="#" target="_blank" class="vid-modal-ytlink" id="vidModalYTLink" style="display:none;">View on YouTube *</a>
         </div>
       </div>
     </div>
@@ -600,19 +610,23 @@
     <footer class="site-footer">
       <div class="footer-inner">
         <div class="footer-brand">salva / liquiidmetal</div>
-        <nav class="footer-links">
+        <nav data-shared-footer class="footer-links">
+<a href="/changelog/">changelog</a>
+<a href="/journal.xml" target="_blank" rel="noopener">journal RSS</a>
+<a href="/feed.xml" target="_blank" rel="noopener">all updates RSS</a>
           <a href="index.html">home</a>
           <a href="work.html">work</a>
           <a href="art.html">art</a>
           <a href="contact.html">contact</a>
           <a href="info.html">info</a>
           <a href="https://instagram.com/liquiidmetal" target="_blank">@liquiidmetal</a>
-        </nav>
+        <a href="/slash.html">slash</a><a href="/journal.html">writing</a><a href="/links/">links</a><a href="/sitemap/">sitemap</a></nav>
         <div class="footer-copy">&copy; 2026 salva. all rights reserved.</div>
       </div>
     </footer>
 
-    <script src="/scripts/shared.js"></script>
+    <script src="/scripts/windows.js?v=20261224-23"></script>
+<script src="/scripts/shared.js?v=20261224-19"></script>
     <script>
       var modal = document.getElementById('vidModal');
       var modalInner = document.getElementById('vidModalInner');
@@ -716,5 +730,11 @@
     </script>
     <script data-goatcounter="https://salvasalva.goatcounter.com/count"
             async src="//gc.zgo.at/count.js"></script>
-</body>
+<script src="/scripts/site-nav.js?v=20261224-19"></script>
+<script src="/scripts/site-bridge.js?v=20261224-3"></script>
+<script src="/scripts/slash-reader.js?v=20261220-4"></script>
+<script src="/scripts/writing-archive.js?v=20261220-8"></script>
+<script src="/scripts/widget-library.js?v=20261224-19"></script>
+<script src="/scripts/art-library.js?v=20261224-25"></script><script src="/scripts/video-library.js?v=20261224-25"></script>
+<script src="/scripts/gallery-focus.js?v=20261224-26"></script></body>
 </html>

@@ -1,0 +1,200 @@
+{
+  "items": [
+    {
+      "id": "coyote",
+      "caption": "coyote · October 4, 2026",
+      "original": "/assets/recent/coyote.jpg",
+      "title": "coyote",
+      "image": "/assets/art/exhibition/01.jpg"
+    },
+    {
+      "id": "quantum-salv",
+      "caption": "quantum salv · July 25, 2026",
+      "original": "/assets/recent/quantum-salv.jpg",
+      "title": "quantum salv",
+      "image": "/assets/art/exhibition/02.jpg"
+    },
+    {
+      "id": "thorns",
+      "caption": "thorns · June 1, 2026",
+      "original": "/assets/recent/thorns.jpg",
+      "title": "thorns",
+      "image": "/assets/art/exhibition/03.jpg"
+    },
+    {
+      "id": "artwork-04",
+      "caption": "",
+      "original": "/assets/art/00POSTluci.jpg",
+      "title": "Work 04",
+      "image": "/assets/art/exhibition/04.jpg"
+    },
+    {
+      "id": "artwork-05",
+      "caption": "",
+      "original": "/assets/art/free the ruler.png",
+      "title": "Work 05",
+      "image": "/assets/art/exhibition/05.jpg"
+    },
+    {
+      "id": "artwork-06",
+      "caption": "",
+      "original": "/assets/art/eternal whispers.png",
+      "title": "Work 06",
+      "image": "/assets/art/exhibition/06.jpg"
+    },
+    {
+      "id": "artwork-07",
+      "caption": "",
+      "original": "/assets/art/king of hearts.png",
+      "title": "Work 07",
+      "image": "/assets/art/exhibition/07.jpg"
+    },
+    {
+      "id": "artwork-08",
+      "caption": "",
+      "original": "/assets/art/imgi_3_ezgif.com-gif-maker-2.gif",
+      "title": "Work 08",
+      "image": "/assets/art/imgi_3_ezgif.com-gif-maker-2.gif"
+    },
+    {
+      "id": "artwork-09",
+      "caption": "",
+      "original": "/assets/art/we who wrestle (FINAL).PNG",
+      "title": "Work 09",
+      "image": "/assets/art/exhibition/09.jpg"
+    },
+    {
+      "id": "artwork-10",
+      "caption": "",
+      "original": "/assets/art/me working.gif",
+      "title": "Work 10",
+      "image": "/assets/art/me working.gif"
+    },
+    {
+      "id": "artwork-11",
+      "caption": "",
+      "original": "/assets/art/art 4.gif",
+      "title": "Work 11",
+      "image": "/assets/art/art 4.gif"
+    },
+    {
+      "id": "artwork-12",
+      "caption": "",
+      "original": "/assets/art/art-grid.PNG",
+      "title": "Work 12",
+      "image": "/assets/art/exhibition/12.jpg"
+    },
+    {
+      "id": "artwork-13",
+      "caption": "",
+      "original": "/assets/art/imgi_25_IMG_0315-1.png",
+      "title": "Work 13",
+      "image": "/assets/art/exhibition/13.jpg"
+    },
+    {
+      "id": "artwork-14",
+      "caption": "",
+      "original": "/assets/art/imgi_11_ver2.png",
+      "title": "Work 14",
+      "image": "/assets/art/exhibition/14.jpg"
+    },
+    {
+      "id": "artwork-15",
+      "caption": "",
+      "original": "/assets/art/imgi_8_paradise-lost-large.png",
+      "title": "Work 15",
+      "image": "/assets/art/exhibition/15.jpg"
+    },
+    {
+      "id": "artwork-16",
+      "caption": "",
+      "original": "/assets/art/imgi_13_POSTER8k.jpg",
+      "title": "Work 16",
+      "image": "/assets/art/exhibition/16.jpg"
+    },
+    {
+      "id": "artwork-17",
+      "caption": "",
+      "original": "/assets/art/imgi_26_IMG_0301-1.png",
+      "title": "Work 17",
+      "image": "/assets/art/exhibition/17.jpg"
+    },
+    {
+      "id": "artwork-18",
+      "caption": "",
+      "original": "/assets/art/imgi_18_RIBCAGE-final.png",
+      "title": "Work 18",
+      "image": "/assets/art/exhibition/18.jpg"
+    },
+    {
+      "id": "artwork-19",
+      "caption": "",
+      "original": "/assets/art/imgi_16_apoetnamedrevolver.png",
+      "title": "Work 19",
+      "image": "/assets/art/exhibition/19.jpg"
+    },
+    {
+      "id": "artwork-20",
+      "caption": "",
+      "original": "/assets/art/imgi_7_judas-sky-final-Edit.png",
+      "title": "Work 20",
+      "image": "/assets/art/exhibition/20.jpg"
+    },
+    {
+      "id": "artwork-21",
+      "caption": "",
+      "original": "/assets/art/imgi_15_mirrorv4-Edit.png",
+      "title": "Work 21",
+      "image": "/assets/art/exhibition/21.jpg"
+    },
+    {
+      "id": "artwork-22",
+      "caption": "",
+      "original": "/assets/art/imgi_24_earthling-forpaint-Edit.png",
+      "title": "Work 22",
+      "image": "/assets/art/exhibition/22.jpg"
+    },
+    {
+      "id": "artwork-23",
+      "caption": "",
+      "original": "/assets/art/imgi_9_xmas4-Edit.png",
+      "title": "Work 23",
+      "image": "/assets/art/exhibition/23.jpg"
+    },
+    {
+      "id": "artwork-24",
+      "caption": "",
+      "original": "/assets/art/imgi_12_handofgod-FINAL.png",
+      "title": "Work 24",
+      "image": "/assets/art/exhibition/24.jpg"
+    },
+    {
+      "id": "artwork-25",
+      "caption": "",
+      "original": "/assets/art/imgi_17_5ef11b78-19b2-406a-8728-4581c8a67ba5_rw_1200.jpg",
+      "title": "Work 25",
+      "image": "/assets/art/exhibition/25.jpg"
+    },
+    {
+      "id": "artwork-26",
+      "caption": "",
+      "original": "/assets/art/imgi_20_d4476e3a-0016-4546-a745-f91f25964b8c_rw_1200.png",
+      "title": "Work 26",
+      "image": "/assets/art/exhibition/26.jpg"
+    },
+    {
+      "id": "artwork-27",
+      "caption": "",
+      "original": "/assets/art/imgi_22_69632218-4d4f-4ab8-a8d2-a077ac2202df_rw_1200.png",
+      "title": "Work 27",
+      "image": "/assets/art/exhibition/27.jpg"
+    },
+    {
+      "id": "artwork-28",
+      "caption": "",
+      "title": "Work 28",
+      "original": "/assets/art/imgi_10_flesh2-Edit.png",
+      "image": "/assets/art/exhibition/28.jpg"
+    }
+  ]
+}

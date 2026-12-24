@@ -1,0 +1,1515 @@
+{
+  "projects": [
+    {
+      "slug": "cgi",
+      "route": "/cgi.html",
+      "title": "CGI Packaging Design",
+      "discipline": "CGI / Product Design / 3D Modeling",
+      "paragraphs": [
+        "<p>3D product visualization and CGI packaging design — renders built to feel like something you could pick up off a shelf. The work covers disc packaging, product mockups, and custom 3D scanning decks.</p>",
+        "<p>Each render is built from scratch in 3D — lighting, materials, and composition dialed in to make digital objects feel physical. Designed for client use, pitch decks, and release materials.</p>",
+        "<p>The interactive 3D model in this collection is one of the pieces from the collection — camera-controlled and fully explorable. Built in a game-ready pipeline and brought into the web.</p>",
+        "<p>The image sequence covers the full range of the work — from landscape scene renders to individual product close-ups and scanning deck presentations.</p>"
+      ],
+      "media": [
+        {
+          "tag": "model-viewer",
+          "attrs": {
+            "src": "/assets/cgi/cgi_videogame_cd.glb",
+            "alt": "CGI Packaging",
+            "auto-rotate": null,
+            "camera-controls": null,
+            "autoplay": null,
+            "shadow-intensity": "0.8",
+            "exposure": "1",
+            "loading": "eager"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/cgi/cg-landscape-cover.png",
+            "alt": "CGI"
+          },
+          "preview": "/assets/project-previews/001.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/cgi/cgi-disc.png",
+            "alt": "CGI"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/cgi/CGI-3D-Scanning-Deck.png",
+            "alt": "CGI"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/cgi/2.png",
+            "alt": "CGI"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/cgi/3.png",
+            "alt": "CGI"
+          },
+          "preview": "/assets/project-previews/002.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/cgi/4.png",
+            "alt": "CGI"
+          },
+          "preview": "/assets/project-previews/003.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/cgi/5.png",
+            "alt": "CGI"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/cgi/6.png",
+            "alt": "CGI"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/cgi/7.png",
+            "alt": "CGI"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/cgi/8.png",
+            "alt": "CGI"
+          },
+          "preview": "/assets/project-previews/004.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/cgi/9.png",
+            "alt": "CGI"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/cgi/329213199_146398431496574_6033404244661454437_n.jpg",
+            "alt": "CGI"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/cgi/340786212_754181049567910_2235790537437137201_n.jpg",
+            "alt": "CGI"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/cgi/341030511_769012734568139_689470924360261679_n.jpg",
+            "alt": "CGI"
+          }
+        }
+      ],
+      "credits": [],
+      "external": null
+    },
+    {
+      "slug": "bookgarden",
+      "route": "/bookgarden.html",
+      "title": "Book Garden",
+      "discipline": "UX / UI Design",
+      "paragraphs": [
+        "<p>Book Garden is a UX/UI design project for a reading-focused website. The interface puts books and discovery at the center, with clear navigation and deliberate typography.</p>",
+        "<p>Explore the interface below or visit bookgarden.xyz.</p>"
+      ],
+      "media": [
+        {
+          "tag": "img",
+          "attrs": {
+            "src": "/assets/bookgarden-grid.png",
+            "alt": "Book Garden website overview"
+          },
+          "preview": "/assets/project-previews/005.jpg"
+        },
+        {
+          "tag": "iframe",
+          "attrs": {
+            "src": "https://bookgarden.xyz",
+            "loading": "lazy",
+            "title": "Book Garden — live site"
+          }
+        }
+      ],
+      "credits": [],
+      "external": {
+        "url": "https://bookgarden.xyz",
+        "label": "Visit bookgarden.xyz ↗"
+      }
+    },
+    {
+      "slug": "flighthouse",
+      "route": "/flighthouse.html",
+      "title": "Flighthouse",
+      "discipline": "Branding / Visual Identity / Marketing",
+      "paragraphs": [
+        "<p>Branding and visual identity work for Flighthouse — one of the leading music marketing companies in the industry. The work spans brand identity systems, pitch decks, one-sheets, and marketing materials built to live across digital and print.</p>",
+        "<p>The visual language balances high-energy music culture with the credibility and polish of a company operating at the major label level.</p>",
+        "<p>The marketing deck was built to communicate Flighthouse&#x27;s reach and capabilities to labels, managers, and artists — combining data, culture, and design into a single cohesive document.</p>",
+        "<p>One-sheets and supporting materials were designed with the same system — keeping brand consistency across every touchpoint while adapting for different audiences and contexts.</p>"
+      ],
+      "media": [
+        {
+          "tag": "img",
+          "attrs": {
+            "src": "/assets/flighthouse/fh-branding1.png",
+            "alt": "Flighthouse Branding"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "src": "/assets/flighthouse/Copy-of-Flighthouse-Music-Marketing-Deck-2023.pptx.png",
+            "alt": "Flighthouse Marketing Deck 2023"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/flighthouse/1.png",
+            "alt": "Flighthouse Deck"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/flighthouse/2-1.png",
+            "alt": "Flighthouse Deck"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/flighthouse/2-2.png",
+            "alt": "Flighthouse Deck"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/flighthouse/3-1.png",
+            "alt": "Flighthouse Deck"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/flighthouse/3-2.png",
+            "alt": "Flighthouse Deck"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/flighthouse/4-1.png",
+            "alt": "Flighthouse Deck"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/flighthouse/4-2.png",
+            "alt": "Flighthouse Deck"
+          },
+          "preview": "/assets/project-previews/006.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/flighthouse/fh---branding-one-page-2.png",
+            "alt": "Flighthouse Branding One Page"
+          },
+          "preview": "/assets/project-previews/007.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/flighthouse/FLIGHTCREW-ONE-SHEET.png",
+            "alt": "Flightcrew One Sheet"
+          },
+          "preview": "/assets/project-previews/008.jpg"
+        }
+      ],
+      "credits": [],
+      "external": null
+    },
+    {
+      "slug": "fultonarts",
+      "route": "/fultonarts.html",
+      "title": "Fulton County Arts & Culture",
+      "discipline": "Branding / Web Design / Digital Marketing",
+      "paragraphs": [
+        "<p>Visual identity and branding work for Fulton County Arts &amp; Culture — a public arts organization serving one of the largest counties in Georgia. The work involved developing a cohesive visual system that could communicate across community programs, events, and digital platforms.</p>",
+        "<p>The identity needed to feel accessible and civic while still having a distinct creative voice — balancing institutional weight with energy and openness.</p>"
+      ],
+      "media": [
+        {
+          "tag": "img",
+          "attrs": {
+            "src": "/assets/fulton-grid.png",
+            "alt": "Fulton County Arts & Culture"
+          },
+          "preview": "/assets/project-previews/009.jpg"
+        }
+      ],
+      "credits": [],
+      "external": {
+        "url": "https://www.fultonarts.org/",
+        "label": "Visit fultonarts.org ↗"
+      }
+    },
+    {
+      "slug": "garment",
+      "route": "/garment.html",
+      "title": "Garment Design",
+      "discipline": "Fashion / Wearables / Apparel",
+      "paragraphs": [
+        "<p>Apparel and wearable design spanning hoodies, outerwear, and footwear concepts. Each piece is built around the same visual language as the broader brand work — heavy graphics, strong silhouettes, and garments that feel like they belong to a world.</p>",
+        "<p>The Hurakan hoodie series and original boot sketches push the design into 3D object territory — where clothing becomes sculpture.</p>",
+        "<p>The hoodie designs explore colorways, graphic placement, and construction details — developed as both standalone pieces and part of a larger apparel system.</p>",
+        "<p>Boot sketches for the Hermit concept push into footwear design — hand-drawn forms exploring sole structure, material language, and silhouette.</p>"
+      ],
+      "media": [
+        {
+          "tag": "img",
+          "attrs": {
+            "src": "/assets/wearable/hoodies.png",
+            "alt": "Garment Design"
+          },
+          "preview": "/assets/project-previews/010.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/hurakan hoodie one.png",
+            "alt": "Hurakan Hoodie"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/hurakan hoodie 2.png",
+            "alt": "Hurakan Hoodie"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/hurakan hoodie 5.png",
+            "alt": "Hurakan Hoodie"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/hurakan hoodie.png",
+            "alt": "Hurakan Hoodie"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/333.png",
+            "alt": "Garment Design"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/444.png",
+            "alt": "Garment Design"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/hermit boot sketch1.png",
+            "alt": "Hermit Boot Sketch"
+          },
+          "preview": "/assets/project-previews/011.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/hermit boot sketch bottom.png",
+            "alt": "Hermit Boot Sketch"
+          },
+          "preview": "/assets/project-previews/012.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/imgi_1_345097269_644382547532090_5448800625892268192_n.jpg",
+            "alt": "Garment"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/imgi_11_88458005_1598770500288139_7017372174516552565_n.jpg",
+            "alt": "Garment"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/imgi_16_87598923_188212189136915_3468217781902926330_n.jpg",
+            "alt": "Garment"
+          },
+          "preview": "/assets/project-previews/013.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/imgi_17_353756493_776624297531737_3968884964499032629_n.jpg",
+            "alt": "Garment"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/imgi_18_354135378_1048179169499285_3195450555745490586_n-1.jpg",
+            "alt": "Garment"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/imgi_4_353756493_776624297531737_3968884964499032629_n.jpg",
+            "alt": "Garment"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/imgi_8_354727934_2544716862371678_1297665659576438230_n.jpg",
+            "alt": "Garment"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/imgi_20_88310957_630515054454421_7108079470038540293_n.jpg",
+            "alt": "Garment"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/imgi_23_88931502_150537006413556_6497164553843068895_n.jpg",
+            "alt": "Garment"
+          },
+          "preview": "/assets/project-previews/014.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/imgi_24_88458005_1598770500288139_7017372174516552565_n.jpg",
+            "alt": "Garment"
+          },
+          "preview": "/assets/project-previews/015.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/ezgif-2-d0f0074c5a13.gif",
+            "alt": "Garment Design"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/IMG-7927.jpg",
+            "alt": "Garment Design"
+          },
+          "preview": "/assets/project-previews/016.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/IMG-9088 (1).jpg",
+            "alt": "Garment Design"
+          },
+          "preview": "/assets/project-previews/017.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/wearable/67090394_179423613092484_7052322731537170142_n.jpg",
+            "alt": "Garment Design"
+          }
+        }
+      ],
+      "credits": [],
+      "external": null
+    },
+    {
+      "slug": "slashoverpower",
+      "route": "/slashoverpower.html",
+      "title": "Slash Overpower",
+      "discipline": "Brand Identity / Graphic Design / Apparel",
+      "paragraphs": [
+        "<p>Slash Overpower is a brand and creative identity project rooted in street culture, graphic design, and DIY energy. Built from the ground up — logo, apparel graphics, merchandise, and visual language.</p>",
+        "<p>The brand draws from retrofuturism, underground music, and raw iconography. Every piece is designed to feel like it was pulled from somewhere between a skate shop, a record crate, and a fever dream.</p>",
+        "<p>The identity spans apparel mockups, poster art, cover art, and merchandise — all developed as a cohesive visual world.</p>",
+        "<p>The Hurakan sub-identity was developed as a vehicle-branded offshoot — pushing the visual system into new territory with its own logo treatments and ID work.</p>",
+        "<p>From Instagram graphics to cap mockups and event flyers, Slash Overpower was designed to live in the real world — on walls, on bodies, on feeds.</p>"
+      ],
+      "media": [
+        {
+          "tag": "img",
+          "attrs": {
+            "src": "/assets/slashovepower/3dlogo.png",
+            "alt": "Slash Overpower logo"
+          },
+          "preview": "/assets/project-previews/018.png"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/overpowerBOXlogo.png",
+            "alt": "Slash Overpower"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/KISSPOWER.png",
+            "alt": "Slash Overpower"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/evilPOWER.png",
+            "alt": "Slash Overpower"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/opflames.png",
+            "alt": "Slash Overpower"
+          },
+          "preview": "/assets/project-previews/019.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/opskull.png",
+            "alt": "Slash Overpower"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/kissme.png",
+            "alt": "Slash Overpower"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/runningman.png",
+            "alt": "Slash Overpower"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "src": "/assets/slashovepower/retroADforWEBSITE.jpg",
+            "alt": "Slash Overpower retro ad"
+          },
+          "preview": "/assets/project-previews/020.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/hurakan-id.png",
+            "alt": "Hurakan identity"
+          },
+          "preview": "/assets/project-previews/021.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/hurakan-id2.png",
+            "alt": "Hurakan identity"
+          },
+          "preview": "/assets/project-previews/022.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/sunnysideMOCKUP.png",
+            "alt": "Slash Overpower mockup"
+          },
+          "preview": "/assets/project-previews/023.png"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/aleinstore.png",
+            "alt": "Slash Overpower store"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/dennisREDBORDER.png",
+            "alt": "Slash Overpower"
+          },
+          "preview": "/assets/project-previews/024.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/instapost.png",
+            "alt": "Slash Overpower instagram post"
+          },
+          "preview": "/assets/project-previews/025.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/playlist-cover-1.png",
+            "alt": "Slash Overpower playlist cover"
+          },
+          "preview": "/assets/project-previews/026.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/capblank.png",
+            "alt": "Slash Overpower cap"
+          },
+          "preview": "/assets/project-previews/027.png"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/op2.jpg",
+            "alt": "Slash Overpower"
+          },
+          "preview": "/assets/project-previews/028.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/liarliar.png",
+            "alt": "Slash Overpower"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/oopppp.png",
+            "alt": "Slash Overpower"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/drawn 3d alien car.png",
+            "alt": "Slash Overpower"
+          },
+          "preview": "/assets/project-previews/029.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/imgi_10_Screenshot-156.png",
+            "alt": "Slash Overpower"
+          },
+          "preview": "/assets/project-previews/030.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/imgi_12_Screenshot-157.png",
+            "alt": "Slash Overpower"
+          },
+          "preview": "/assets/project-previews/031.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/3f7ee362-3374-49ba-8c79-dcf948300e23.png",
+            "alt": "Slash Overpower"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/a617f5be-1908-4bae-b447-895d31d07795.jpg",
+            "alt": "Slash Overpower"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/c6812cb6-88f4-40af-8f11-7b7a8cba19da.jpg",
+            "alt": "Slash Overpower"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/Untitled-1.png",
+            "alt": "Slash Overpower"
+          }
+        }
+      ],
+      "credits": [],
+      "external": null
+    },
+    {
+      "slug": "sodacan",
+      "route": "/sodacan.html",
+      "title": "SODACAN",
+      "discipline": "Typeface Design / Typography",
+      "paragraphs": [
+        "<p>SODACAN is an original typeface designed and built entirely from scratch. The letterforms draw from bold display type, graffiti energy, and industrial aesthetics — thick, chunky, and unapologetically heavy.</p>",
+        "<p>Designed to hold its own on posters, apparel, and anything that needs to hit hard. Each glyph was crafted to feel consistent as a family while still having its own personality.</p>",
+        "<p>The name draws from the aluminum soda can tab — that stamped piece of industrial type nobody notices but everybody has touched. Punched-out, thick, manufactured. A font pressed out of metal, not drawn on paper.</p>",
+        "<p>The color variant of the alphabet explores how the typeface holds up in a full palette — each letter treated as its own object, proving the design works as much in isolation as it does in motion.</p>",
+        "<p>The final poster and metal render demonstrate the typeface in applied use — showing SODACAN as more than just letters, but a full visual identity system in itself.</p>"
+      ],
+      "media": [
+        {
+          "tag": "img",
+          "attrs": {
+            "src": "/assets/soda can/sodacan-letters-red_1-ezgif.com-video-to-gif-converter.gif",
+            "alt": "SODACAN typeface animated"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "src": "/assets/soda can/inspo.jpg",
+            "alt": "Real soda can tab — inspiration for SODACAN typeface"
+          },
+          "preview": "/assets/project-previews/032.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/soda can/sodacan-letters-colors.png",
+            "alt": "SODACAN color alphabet"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/soda can/sodacan-poster-final-1.png",
+            "alt": "SODACAN poster"
+          },
+          "preview": "/assets/project-previews/033.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/soda can/metalsoda.png",
+            "alt": "SODACAN metal render"
+          },
+          "preview": "/assets/project-previews/034.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/soda can/dunvev3.png",
+            "alt": "SODACAN"
+          },
+          "preview": "/assets/project-previews/035.jpg"
+        }
+      ],
+      "credits": [],
+      "external": {
+        "url": "/assets/soda can/Sodacan-Regular.otf",
+        "label": "Download the typeface ↗",
+        "download": true
+      },
+      "interactive": "sodacan"
+    },
+    {
+      "slug": "syd",
+      "route": "/syd.html",
+      "title": "Syd",
+      "discipline": "Album Artwork / Packaging / Visual Identity",
+      "paragraphs": [
+        "<p>Album artwork, vinyl packaging, and tour visuals for Syd. The project covers the full visual identity around the release — from the primary album cover to physical packaging, sleeve design, and promotional materials.</p>",
+        "<p>The work needed to feel personal and intimate while also living at scale — on streaming platforms, on vinyl, and on stage.</p>",
+        "<p>The vinyl packaging brings the visual system into physical form — sleeve, inner sleeve, and disc label all working as one cohesive object. Designed to feel like something worth keeping.</p>",
+        "<p>The tour poster extends the visual identity into the live context — translating the album&#x27;s mood into something that works in a venue, on a wall, in a hand.</p>"
+      ],
+      "media": [
+        {
+          "tag": "img",
+          "attrs": {
+            "src": "/assets/syd/SYD_ALBUM_COVER_4kversion-1.png",
+            "alt": "Syd Album Cover"
+          },
+          "preview": "/assets/project-previews/036.png"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/syd/SYD_COVER_DONE-4k-1.png",
+            "alt": "Syd Cover"
+          },
+          "preview": "/assets/project-previews/037.png"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/syd/SYD-SLEEVE-V2.png",
+            "alt": "Syd Sleeve"
+          },
+          "preview": "/assets/project-previews/038.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/syd/BHC_vinyl.png",
+            "alt": "Syd Vinyl"
+          },
+          "preview": "/assets/project-previews/039.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/syd/BHC_packaging.png",
+            "alt": "Syd Packaging"
+          },
+          "preview": "/assets/project-previews/040.png"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/syd/11syd-tour-poster-addedname.png",
+            "alt": "Syd Tour Poster"
+          },
+          "preview": "/assets/project-previews/041.png"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/syd/syd-splice1.png",
+            "alt": "Syd"
+          },
+          "preview": "/assets/project-previews/042.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/syd/Screenshot (33).png",
+            "alt": "Syd"
+          },
+          "preview": "/assets/project-previews/043.jpg"
+        }
+      ],
+      "credits": [],
+      "external": null
+    },
+    {
+      "slug": "animation",
+      "route": "/animation.html",
+      "title": "Imagine Dragons / J Balvin — Eyes Closed",
+      "discipline": "Animation / Creative Direction",
+      "paragraphs": [
+        "<p>Lyric video and animation work for Imagine Dragons and J Balvin — built around the track &quot;Eyes Closed.&quot; The piece blends hand-crafted animation with motion typography, synced tightly to the song&#x27;s energy and structure.</p>",
+        "<p>Directed and animated by Salva.</p>"
+      ],
+      "media": [
+        {
+          "tag": "iframe",
+          "attrs": {
+            "src": "https://www.youtube.com/embed/2DGrMQzWTes",
+            "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+            "allowfullscreen": null,
+            "loading": "lazy",
+            "title": "Music Video — video"
+          }
+        }
+      ],
+      "credits": [],
+      "external": null
+    },
+    {
+      "slug": "slash",
+      "route": "/slash.html",
+      "title": "slash",
+      "discipline": "a writing system — (.)--Oo(.)][",
+      "paragraphs": [
+        "<p>growing up bilingual (spanish/english) i always had a particular interest in language and how living things communicate. i mainly attribute this to my need to really study both instead of just being able to absorb them. i love etymology, and where linguistics intersects with neuroscience and anthropology.</p>",
+        "<p>about 2 years ago i started developing my own writing system, i had been obsessed with ancient writing and the history of written language and the purpose it served as the basis of government, religion, and the basis for extended human collaboration and coexistence (culture). if we are the hardware, language is the software that runs on our operating system (conscious/unconscious).</p>",
+        "<p>the writing system consists of a deconstructed latin alphabet. i wanted it to look like how whispers sound when you are just far away enough to hear it as just air and vibrations shaped by the speakers lips.</p>",
+        "<p>how long would it take me to learn to write it fluently? how long before i could look at a page with my name on it and my brain would register it as my name with as much ease as it does: &quot;salva&quot;?</p>",
+        "<p>after about two years, it still takes me a bit more time than writing regularly but i can read it pretty quickly. almost as if i blur my eyes i see it for what it is. &quot;art is a transmission device for feelings&quot; so what is language? transmission of thoughts and i can write it in my own way now.</p>",
+        "<p>has anybody ever told you: <span class=\"slash-sample\">ii --o\\./(- x_ou</span> ?</p>"
+      ],
+      "media": [
+        {
+          "tag": "img",
+          "attrs": {
+            "src": "/assets/slash-art.jpg",
+            "alt": "art made with slash writing system"
+          }
+        }
+      ],
+      "credits": [],
+      "external": null,
+      "interactive": "slash"
+    },
+    {
+      "slug": "imagine-dragons-jbalvin",
+      "route": "/projects/imagine-dragons-jbalvin.html",
+      "title": "Imagine Dragons / J Balvin — Eyes Closed",
+      "discipline": "lyric video / animation",
+      "paragraphs": [
+        "<p>Lyric video and animation for Imagine Dragons and J Balvin’s “Eyes Closed,” combining animation with motion typography.</p>"
+      ],
+      "media": [
+        {
+          "tag": "iframe",
+          "attrs": {
+            "src": "https://www.youtube.com/embed/2DGrMQzWTes",
+            "title": "Imagine Dragons / J Balvin — Eyes Closed — video",
+            "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+            "allowfullscreen": null
+          }
+        }
+      ],
+      "external": {
+        "url": "https://www.youtube.com/watch?v=2DGrMQzWTes",
+        "label": "Watch on YouTube ↗"
+      },
+      "legacy": "/video.html#imagine-dragons-jbalvin",
+      "credits": []
+    },
+    {
+      "slug": "em-beihold",
+      "route": "/projects/em-beihold.html",
+      "title": "Em Beihold",
+      "discipline": "lyric video / animation",
+      "paragraphs": [
+        "<p>Lyric video / animation for Em Beihold.</p>"
+      ],
+      "media": [
+        {
+          "tag": "iframe",
+          "attrs": {
+            "src": "https://www.youtube.com/embed/JFIC0s3lcUg",
+            "title": "Em Beihold — video",
+            "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+            "allowfullscreen": null
+          }
+        }
+      ],
+      "external": {
+        "url": "https://www.youtube.com/watch?v=JFIC0s3lcUg",
+        "label": "Watch on YouTube ↗"
+      },
+      "legacy": "/video.html#em-beihold",
+      "credits": []
+    },
+    {
+      "slug": "kings-of-leon",
+      "route": "/projects/kings-of-leon.html",
+      "title": "Kings of Leon — Split Screen",
+      "discipline": "lyric video / animation",
+      "paragraphs": [
+        "<p>Lyric video / animation for Kings of Leon — Split Screen.</p>"
+      ],
+      "media": [
+        {
+          "tag": "iframe",
+          "attrs": {
+            "src": "https://www.youtube.com/embed/dub4vob1qrE",
+            "title": "Kings of Leon — Split Screen — video",
+            "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+            "allowfullscreen": null
+          }
+        }
+      ],
+      "external": {
+        "url": "https://www.youtube.com/watch?v=dub4vob1qrE",
+        "label": "Watch on YouTube ↗"
+      },
+      "legacy": "/video.html#kings-of-leon",
+      "credits": []
+    },
+    {
+      "slug": "jbalvin-recap",
+      "route": "/projects/jbalvin-recap.html",
+      "title": "J Balvin — Europe Tour Recap",
+      "discipline": "direction / editing",
+      "paragraphs": [
+        "<p>Direction / editing for J Balvin — Europe Tour Recap.</p>"
+      ],
+      "media": [
+        {
+          "tag": "iframe",
+          "attrs": {
+            "src": "https://www.youtube.com/embed/EWud5YxjV1c",
+            "title": "J Balvin — Europe Tour Recap — video",
+            "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+            "allowfullscreen": null
+          }
+        }
+      ],
+      "external": {
+        "url": "https://www.youtube.com/watch?v=EWud5YxjV1c",
+        "label": "Watch on YouTube ↗"
+      },
+      "legacy": "/video.html#jbalvin-recap",
+      "credits": []
+    },
+    {
+      "slug": "breen-rearview",
+      "route": "/projects/breen-rearview.html",
+      "title": "Brenn! — Rearview",
+      "discipline": "lyric video / animation",
+      "paragraphs": [
+        "<p>Lyric video / animation for Brenn! — Rearview.</p>"
+      ],
+      "media": [
+        {
+          "tag": "iframe",
+          "attrs": {
+            "src": "https://www.youtube.com/embed/DXIydv0Wt5o",
+            "title": "Brenn! — Rearview — video",
+            "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+            "allowfullscreen": null
+          }
+        }
+      ],
+      "external": {
+        "url": "https://www.youtube.com/watch?v=DXIydv0Wt5o",
+        "label": "Watch on YouTube ↗"
+      },
+      "legacy": "/video.html#breen-rearview",
+      "credits": []
+    },
+    {
+      "slug": "prentiss-sky-is-falling",
+      "route": "/projects/prentiss-sky-is-falling.html",
+      "title": "Prentiss — Sky Is Falling",
+      "discipline": "visualizer / animation",
+      "paragraphs": [
+        "<p>Visualizer / animation for Prentiss — Sky Is Falling.</p>"
+      ],
+      "media": [
+        {
+          "tag": "iframe",
+          "attrs": {
+            "src": "https://www.youtube.com/embed/Ld4U9gnUugc",
+            "title": "Prentiss — Sky Is Falling — video",
+            "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+            "allowfullscreen": null
+          }
+        }
+      ],
+      "external": {
+        "url": "https://www.youtube.com/watch?v=Ld4U9gnUugc",
+        "label": "Watch on YouTube ↗"
+      },
+      "legacy": "/video.html#prentiss-sky-is-falling",
+      "credits": []
+    },
+    {
+      "slug": "dacey-my-baby",
+      "route": "/projects/dacey-my-baby.html",
+      "title": "DACEY — My Baby",
+      "discipline": "music video / direction",
+      "paragraphs": [
+        "<p>Music video / direction for DACEY — My Baby.</p>"
+      ],
+      "media": [
+        {
+          "tag": "iframe",
+          "attrs": {
+            "src": "https://www.youtube.com/embed/v5eA4LOa0Z4",
+            "title": "DACEY — My Baby — video",
+            "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+            "allowfullscreen": null
+          }
+        }
+      ],
+      "external": {
+        "url": "https://www.youtube.com/watch?v=v5eA4LOa0Z4",
+        "label": "Watch on YouTube ↗"
+      },
+      "legacy": "/video.html#dacey-my-baby",
+      "credits": []
+    },
+    {
+      "slug": "allen-haley-rearview",
+      "route": "/projects/allen-haley-rearview.html",
+      "title": "Allen Haley — Rearview",
+      "discipline": "lyric video / animation",
+      "paragraphs": [
+        "<p>Lyric video / animation for Allen Haley — Rearview.</p>"
+      ],
+      "media": [
+        {
+          "tag": "iframe",
+          "attrs": {
+            "src": "https://www.youtube.com/embed/IBvaVFWyI_g",
+            "title": "Allen Haley — Rearview — video",
+            "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+            "allowfullscreen": null
+          }
+        }
+      ],
+      "external": {
+        "url": "https://www.youtube.com/watch?v=IBvaVFWyI_g",
+        "label": "Watch on YouTube ↗"
+      },
+      "legacy": "/video.html#allen-haley-rearview",
+      "credits": []
+    },
+    {
+      "slug": "hoko-hazy",
+      "route": "/projects/hoko-hazy.html",
+      "title": "HOKO — Hazy",
+      "discipline": "visualizer / ai direction",
+      "paragraphs": [
+        "<p>Visualizer / ai direction for HOKO — Hazy.</p>",
+        "<p>⚠️ Made in 2023 using AI-generated imagery — an experimental project from early in the generative AI era, before the tooling had fully matured.</p>"
+      ],
+      "media": [
+        {
+          "tag": "iframe",
+          "attrs": {
+            "src": "https://www.youtube.com/embed/c4X7AgUZap8",
+            "title": "HOKO — Hazy — video",
+            "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+            "allowfullscreen": null
+          }
+        }
+      ],
+      "external": {
+        "url": "https://www.youtube.com/watch?v=c4X7AgUZap8",
+        "label": "Watch on YouTube ↗"
+      },
+      "legacy": "/video.html#hoko-hazy",
+      "credits": []
+    },
+    {
+      "slug": "norah-jones",
+      "route": "/projects/norah-jones.html",
+      "title": "Norah Jones — Staring at the Wall",
+      "discipline": "lyric video / animation",
+      "paragraphs": [
+        "<p>Lyric video / animation for Norah Jones — Staring at the Wall.</p>"
+      ],
+      "media": [
+        {
+          "tag": "iframe",
+          "attrs": {
+            "src": "https://www.youtube.com/embed/LTptGqn53VE",
+            "title": "Norah Jones — Staring at the Wall — video",
+            "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+            "allowfullscreen": null
+          }
+        }
+      ],
+      "external": {
+        "url": "https://www.youtube.com/watch?v=LTptGqn53VE",
+        "label": "Watch on YouTube ↗"
+      },
+      "legacy": "/video.html#norah-jones",
+      "credits": []
+    },
+    {
+      "slug": "shotgun-willy",
+      "route": "/projects/shotgun-willy.html",
+      "title": "Shotgun Willy — Winnebago",
+      "discipline": "lyric video / animation",
+      "paragraphs": [
+        "<p>Lyric video / animation for Shotgun Willy — Winnebago.</p>"
+      ],
+      "media": [
+        {
+          "tag": "iframe",
+          "attrs": {
+            "src": "https://www.youtube.com/embed/UDHNJnAJXw8",
+            "title": "Shotgun Willy — Winnebago — video",
+            "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+            "allowfullscreen": null
+          }
+        }
+      ],
+      "external": {
+        "url": "https://www.youtube.com/watch?v=UDHNJnAJXw8",
+        "label": "Watch on YouTube ↗"
+      },
+      "legacy": "/video.html#shotgun-willy",
+      "credits": []
+    },
+    {
+      "slug": "frex-hoodie-back",
+      "route": "/projects/frex-hoodie-back.html",
+      "title": "Frex — Hoodie Back",
+      "discipline": "lyric video / animation",
+      "paragraphs": [
+        "<p>Lyric video / animation for Frex — Hoodie Back.</p>"
+      ],
+      "media": [
+        {
+          "tag": "iframe",
+          "attrs": {
+            "src": "https://www.youtube.com/embed/iSCrHkdkJxg",
+            "title": "Frex — Hoodie Back — video",
+            "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+            "allowfullscreen": null
+          }
+        }
+      ],
+      "external": {
+        "url": "https://www.youtube.com/watch?v=iSCrHkdkJxg",
+        "label": "Watch on YouTube ↗"
+      },
+      "legacy": "/video.html#frex-hoodie-back",
+      "credits": []
+    },
+    {
+      "slug": "41-fetty",
+      "route": "/projects/41-fetty.html",
+      "title": "41 — Fetty",
+      "discipline": "visualizer / animation",
+      "paragraphs": [
+        "<p>Visualizer / animation for 41 — Fetty.</p>"
+      ],
+      "media": [
+        {
+          "tag": "iframe",
+          "attrs": {
+            "src": "https://www.youtube.com/embed/tDEtbBaBxnE",
+            "title": "41 — Fetty — video",
+            "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+            "allowfullscreen": null
+          }
+        }
+      ],
+      "external": {
+        "url": "https://www.youtube.com/watch?v=tDEtbBaBxnE",
+        "label": "Watch on YouTube ↗"
+      },
+      "legacy": "/video.html#41-fetty",
+      "credits": []
+    },
+    {
+      "slug": "41-split",
+      "route": "/projects/41-split.html",
+      "title": "41 — Split",
+      "discipline": "visualizer / animation",
+      "paragraphs": [
+        "<p>Visualizer / animation for 41 — Split.</p>"
+      ],
+      "media": [
+        {
+          "tag": "iframe",
+          "attrs": {
+            "src": "https://www.youtube.com/embed/7RcWoKe6lNY",
+            "title": "41 — Split — video",
+            "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+            "allowfullscreen": null
+          }
+        }
+      ],
+      "external": {
+        "url": "https://www.youtube.com/watch?v=7RcWoKe6lNY",
+        "label": "Watch on YouTube ↗"
+      },
+      "legacy": "/video.html#41-split",
+      "credits": []
+    },
+    {
+      "slug": "renee-rapp-tattoos",
+      "route": "/projects/renee-rapp-tattoos.html",
+      "title": "Renee Rapp — Tattoos",
+      "discipline": "lyric video / animation",
+      "paragraphs": [
+        "<p>Lyric video / animation for Renee Rapp — Tattoos.</p>"
+      ],
+      "media": [
+        {
+          "tag": "iframe",
+          "attrs": {
+            "src": "https://www.youtube.com/embed/QVPZ_WwD3Pg",
+            "title": "Renee Rapp — Tattoos — video",
+            "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+            "allowfullscreen": null
+          }
+        }
+      ],
+      "external": {
+        "url": "https://www.youtube.com/watch?v=QVPZ_WwD3Pg",
+        "label": "Watch on YouTube ↗"
+      },
+      "legacy": "/video.html#renee-rapp-tattoos",
+      "credits": []
+    },
+    {
+      "slug": "black-and-tan",
+      "route": "/projects/black-and-tan.html",
+      "title": "Black & Tan Collective",
+      "discipline": "Video Editing / Social Media / Writing",
+      "paragraphs": [
+        "<p>I work with Black & Tan Collective on social storytelling for live brand experiences: recap edits, carousel concepts, and copy for Instagram and LinkedIn.</p>",
+        "<p>The featured 2026 year-end recap brings together the agency’s projects, people, and activation moments. Published December 23, 2026, with video and editing credited to @liquiidmetal.</p>",
+        "<p>Agency and event production by Black & Tan Collective and their collaborators.</p>"
+      ],
+      "media": [
+        {
+          "tag": "img",
+          "attrs": {
+            "src": "/assets/black-and-tan/recap-2026.jpg",
+            "alt": "Black & Tan Collective — 2026 year-end recap"
+          },
+          "link": "https://www.instagram.com/p/DhTshYbuThF/",
+          "label": "Watch the 2026 recap on Instagram"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "src": "/assets/black-and-tan/black-and-tan.webp",
+            "alt": "Black & Tan Collective identity"
+          }
+        }
+      ],
+      "external": {
+        "url": "https://www.instagram.com/p/DhTshYbuThF/",
+        "label": "Watch the 2026 recap on Instagram ↗"
+      },
+      "credits": []
+    }
+  ],
+  "originalMedia": {
+    "cgi": [
+      "/assets/cgi/cgi_videogame_cd.glb",
+      "/assets/cgi/cg-landscape-cover.png",
+      "/assets/cgi/cgi-disc.png",
+      "/assets/cgi/CGI-3D-Scanning-Deck.png",
+      "/assets/cgi/2.png",
+      "/assets/cgi/3.png",
+      "/assets/cgi/4.png",
+      "/assets/cgi/5.png",
+      "/assets/cgi/6.png",
+      "/assets/cgi/7.png",
+      "/assets/cgi/8.png",
+      "/assets/cgi/9.png",
+      "/assets/cgi/329213199_146398431496574_6033404244661454437_n.jpg",
+      "/assets/cgi/340786212_754181049567910_2235790537437137201_n.jpg",
+      "/assets/cgi/341030511_769012734568139_689470924360261679_n.jpg"
+    ],
+    "bookgarden": [
+      "/assets/bookgarden-grid.png",
+      "https://bookgarden.xyz"
+    ],
+    "flighthouse": [
+      "/assets/flighthouse/fh-branding1.png",
+      "/assets/flighthouse/Copy-of-Flighthouse-Music-Marketing-Deck-2023.pptx.png",
+      "/assets/flighthouse/1.png",
+      "/assets/flighthouse/2-1.png",
+      "/assets/flighthouse/2-2.png",
+      "/assets/flighthouse/3-1.png",
+      "/assets/flighthouse/3-2.png",
+      "/assets/flighthouse/4-1.png",
+      "/assets/flighthouse/4-2.png",
+      "/assets/flighthouse/fh---branding-one-page-2.png",
+      "/assets/flighthouse/FLIGHTCREW-ONE-SHEET.png"
+    ],
+    "fultonarts": [
+      "/assets/fulton-grid.png"
+    ],
+    "garment": [
+      "/assets/wearable/hoodies.png",
+      "/assets/wearable/hurakan hoodie one.png",
+      "/assets/wearable/hurakan hoodie 2.png",
+      "/assets/wearable/hurakan hoodie 5.png",
+      "/assets/wearable/hurakan hoodie.png",
+      "/assets/wearable/333.png",
+      "/assets/wearable/444.png",
+      "/assets/wearable/hermit boot sketch1.png",
+      "/assets/wearable/hermit boot sketch bottom.png",
+      "/assets/wearable/imgi_1_345097269_644382547532090_5448800625892268192_n.jpg",
+      "/assets/wearable/imgi_11_88458005_1598770500288139_7017372174516552565_n.jpg",
+      "/assets/wearable/imgi_16_87598923_188212189136915_3468217781902926330_n.jpg",
+      "/assets/wearable/imgi_17_353756493_776624297531737_3968884964499032629_n.jpg",
+      "/assets/wearable/imgi_18_354135378_1048179169499285_3195450555745490586_n-1.jpg",
+      "/assets/wearable/imgi_4_353756493_776624297531737_3968884964499032629_n.jpg",
+      "/assets/wearable/imgi_8_354727934_2544716862371678_1297665659576438230_n.jpg",
+      "/assets/wearable/imgi_20_88310957_630515054454421_7108079470038540293_n.jpg",
+      "/assets/wearable/imgi_23_88931502_150537006413556_6497164553843068895_n.jpg",
+      "/assets/wearable/imgi_24_88458005_1598770500288139_7017372174516552565_n.jpg",
+      "/assets/wearable/ezgif-2-d0f0074c5a13.gif",
+      "/assets/wearable/IMG-7927.jpg",
+      "/assets/wearable/IMG-9088 (1).jpg",
+      "/assets/wearable/67090394_179423613092484_7052322731537170142_n.jpg"
+    ],
+    "slashoverpower": [
+      "/assets/slashovepower/3dlogo.png",
+      "/assets/slashovepower/overpowerBOXlogo.png",
+      "/assets/slashovepower/KISSPOWER.png",
+      "/assets/slashovepower/evilPOWER.png",
+      "/assets/slashovepower/opflames.png",
+      "/assets/slashovepower/opskull.png",
+      "/assets/slashovepower/kissme.png",
+      "/assets/slashovepower/runningman.png",
+      "/assets/slashovepower/retroADforWEBSITE.jpg",
+      "/assets/slashovepower/hurakan-id.png",
+      "/assets/slashovepower/hurakan-id2.png",
+      "/assets/slashovepower/sunnysideMOCKUP.png",
+      "/assets/slashovepower/aleinstore.png",
+      "/assets/slashovepower/dennisREDBORDER.png",
+      "/assets/slashovepower/instapost.png",
+      "/assets/slashovepower/playlist-cover-1.png",
+      "/assets/slashovepower/capblank.png",
+      "/assets/slashovepower/op2.jpg",
+      "/assets/slashovepower/liarliar.png",
+      "/assets/slashovepower/oopppp.png",
+      "/assets/slashovepower/drawn 3d alien car.png",
+      "/assets/slashovepower/imgi_10_Screenshot-156.png",
+      "/assets/slashovepower/imgi_12_Screenshot-157.png",
+      "/assets/slashovepower/3f7ee362-3374-49ba-8c79-dcf948300e23.png",
+      "/assets/slashovepower/a617f5be-1908-4bae-b447-895d31d07795.jpg",
+      "/assets/slashovepower/c6812cb6-88f4-40af-8f11-7b7a8cba19da.jpg",
+      "/assets/slashovepower/Untitled-1.png"
+    ],
+    "sodacan": [
+      "/assets/soda can/sodacan-letters-red_1-ezgif.com-video-to-gif-converter.gif",
+      "/assets/soda can/inspo.jpg",
+      "/assets/soda can/sodacan-letters-colors.png",
+      "/assets/soda can/sodacan-poster-final-1.png",
+      "/assets/soda can/metalsoda.png",
+      "/assets/soda can/dunvev3.png"
+    ],
+    "syd": [
+      "/assets/syd/SYD_ALBUM_COVER_4kversion-1.png",
+      "/assets/syd/SYD_COVER_DONE-4k-1.png",
+      "/assets/syd/SYD-SLEEVE-V2.png",
+      "/assets/syd/BHC_vinyl.png",
+      "/assets/syd/BHC_packaging.png",
+      "/assets/syd/11syd-tour-poster-addedname.png",
+      "/assets/syd/syd-splice1.png",
+      "/assets/syd/Screenshot (33).png"
+    ],
+    "animation": [
+      "https://www.youtube.com/embed/2DGrMQzWTes"
+    ],
+    "slash": [
+      "/assets/slash-art.jpg"
+    ]
+  }
+}

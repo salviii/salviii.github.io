@@ -1,75 +1,9 @@
 // Night mode
 if (localStorage.getItem('night') === 'true') document.body.classList.add('night');
 
-// Bring widget to front on click
-var _topWidgetZ = 100000;
-document.addEventListener('mousedown', function(e) {
-  var widget = e.target.closest('.music-widget, .gallery-widget, .clock-widget, .img-widget, .text-widget, .color-widget, .paint-widget, .archive-widget, .lightbox, .about-photo-widget, .canvas-paint-panel, .canvas-audio-widget');
-  if (widget) {
-    _topWidgetZ++;
-    widget.style.zIndex = _topWidgetZ;
-  }
-});
-
-// Universal window controls — close, minimize, center
-document.addEventListener('click', function(e) {
-  var dot = e.target.closest('.win-dot');
-  if (!dot) return;
-  var widget = dot.closest('.music-widget, .gallery-widget, .clock-widget, .img-widget, .text-widget, .color-widget, .paint-widget, .archive-widget, .lightbox, .about-photo-widget, .canvas-paint-panel, .canvas-audio-widget, [id$="Widget"], [id$="widget"]') || dot.closest('[style*="border-radius:12px"]') || dot.closest('.win-titlebar').parentElement;
-  if (!widget) return;
-
-  if (dot.classList.contains('win-close')) {
-    widget.style.display = 'none';
-    if (widget._dragPlaceholder) widget._dragPlaceholder.style.display = 'none';
-  } else if (dot.classList.contains('win-min')) {
-    widget.classList.toggle('minimized');
-  } else if (dot.classList.contains('win-max')) {
-    var w = widget.offsetWidth || 300;
-    var h = widget.offsetHeight || 200;
-    widget.style.position = 'fixed';
-    widget.style.left = (window.innerWidth / 2 - w / 2) + 'px';
-    widget.style.top = (window.innerHeight / 2 - h / 2) + 'px';
-    widget.style.right = 'auto';
-    widget.style.bottom = 'auto';
-    widget.style.zIndex = '99999';
-    widget.style.margin = '0';
-  }
-});
-
-// Ghost cursor trail
-(function(){
-  var trail = [];
-  var max = 6;
-  for (var i = 0; i < max; i++) {
-    var dot = document.createElement('div');
-    dot.style.cssText = 'position:fixed;pointer-events:none;z-index:99998;width:6px;height:6px;border-radius:50%;background:var(--accent,#97c3a0);opacity:0;';
-    document.body.appendChild(dot);
-    trail.push({el: dot, x: 0, y: 0});
-  }
-  var mx = 0, my = 0;
-  document.addEventListener('mousemove', function(e) { mx = e.clientX; my = e.clientY; });
-  function tick() {
-    trail[0].x = mx; trail[0].y = my;
-    for (var i = 1; i < max; i++) {
-      trail[i].x += (trail[i-1].x - trail[i].x) * 0.4;
-      trail[i].y += (trail[i-1].y - trail[i].y) * 0.4;
-    }
-    for (var i = 0; i < max; i++) {
-      var d = trail[i];
-      var s = 1 - i / max;
-      d.el.style.left = d.x - 3 + 'px';
-      d.el.style.top = d.y - 3 + 'px';
-      d.el.style.opacity = s * 0.4;
-      d.el.style.transform = 'scale(' + s + ')';
-    }
-    requestAnimationFrame(tick);
-  }
-  tick();
-})();
-
 // Marquee click → journal
 var marqueeStrip = document.querySelector('.accent-strip');
-if (marqueeStrip) marqueeStrip.addEventListener('click', function() { window.location.href = 'journal.html'; });
+if (marqueeStrip) marqueeStrip.addEventListener('click', function() { SiteNavigate('/journal.html'); });
 
 // Dropdown direction — pop up if dropdown would overflow viewport bottom
 (function() {
@@ -103,68 +37,21 @@ if (marqueeStrip) marqueeStrip.addEventListener('click', function() { window.loc
 
 // Clock
 function updateClock() {
-  var now = new Date();
-  var h = now.getHours();
-  var ampm = h >= 12 ? 'PM' : 'AM';
-  h = h % 12 || 12;
-  var m = now.getMinutes().toString().padStart(2, '0');
-  var s = now.getSeconds().toString().padStart(2, '0');
-  var el = document.getElementById('clockDisplay');
-  if (el) el.textContent = h + ':' + m + ':' + s + ' ' + ampm;
+  var now = new Date(), zone = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
+  var city = zone.split('/').pop().replace(/_/g, ' ');
+  document.querySelectorAll('.clock-display').forEach(function(el) {
+    el.replaceChildren();
+    var time = document.createElement('time'); time.dateTime = now.toISOString();
+    time.textContent = now.toLocaleTimeString([], {hour:'numeric',minute:'2-digit',second:'2-digit'});
+    var date = document.createElement('small'); date.className = 'clock-date';
+    date.textContent = now.toLocaleDateString([], {weekday:'short',month:'short',day:'numeric',year:'numeric'});
+    var place = document.createElement('small'); place.className = 'clock-place';
+    place.textContent = city + ' · timezone'; place.title = 'Approximate area from your device timezone: '+zone+'. This is not your precise location.';
+    el.append(time,date,place);
+  });
 }
 updateClock();
 setInterval(updateClock, 1000);
-
-// Draggable
-function makeDraggable(el) {
-  if (!el) return;
-  var offsetX, offsetY, startX, startY, dragging = false;
-  el.addEventListener('mousedown', function(e) {
-    if (e.target.closest('.gallery-body,.music-body,.gallery-grid,iframe,input,select,textarea,button')) return;
-    startX = e.clientX; startY = e.clientY;
-    var rect = el.getBoundingClientRect();
-    offsetX = e.clientX - rect.left;
-    offsetY = e.clientY - rect.top;
-    dragging = false;
-    document.addEventListener('mousemove', onMove);
-    document.addEventListener('mouseup', onUp);
-  });
-  function onMove(e) {
-    if (Math.abs(e.clientX - startX) > 3 || Math.abs(e.clientY - startY) > 3) {
-      if (!dragging) {
-        dragging = true;
-        var pos = getComputedStyle(el).position;
-        if (pos === 'static' || pos === 'relative') {
-          var rect = el.getBoundingClientRect();
-          var placeholder = document.createElement('div');
-          placeholder.style.width = rect.width + 'px';
-          placeholder.style.height = rect.height + 'px';
-          placeholder.style.visibility = 'hidden';
-          el.parentNode.insertBefore(placeholder, el);
-          el._dragPlaceholder = placeholder;
-          el.style.position = 'absolute';
-          el.style.width = rect.width + 'px';
-          el.style.zIndex = '99999';
-          el.style.margin = '0';
-          el._wasStatic = true;
-        }
-      }
-      if (el._wasStatic) {
-        el.style.left = (e.pageX - offsetX) + 'px';
-        el.style.top = (e.pageY - offsetY) + 'px';
-      } else {
-        el.style.left = (e.clientX - offsetX) + 'px';
-        el.style.top = (e.clientY - offsetY) + 'px';
-      }
-      el.style.right = 'auto';
-      el.style.bottom = 'auto';
-    }
-  }
-  function onUp() {
-    document.removeEventListener('mousemove', onMove);
-    document.removeEventListener('mouseup', onUp);
-  }
-}
 
 // Analogous color
 function complementOf(hex) {
@@ -186,39 +73,41 @@ function complementOf(hex) {
 function applyAccent(color) {
   var swatch = document.getElementById('colorSwatch');
   if (swatch) swatch.style.backgroundColor = color;
-  document.documentElement.style.setProperty('--accent', color);
+  SiteTheme.accent(document.documentElement,color);
 
   var comp = complementOf(color);
   document.documentElement.style.setProperty('--complement', comp);
 
   var r = parseInt(color.slice(1,3),16), g = parseInt(color.slice(3,5),16), b = parseInt(color.slice(5,7),16);
   var lum = (r*299 + g*587 + b*114) / 1000;
-  var textColor = lum < 128 ? '#ffffff' : '#1a1a1a';
+  var textColor = SiteTheme.foreground(color);
 
-  var cr = parseInt(comp.slice(1,3),16), cg = parseInt(comp.slice(3,5),16), cb = parseInt(comp.slice(5,7),16);
-  var compLum = (cr*299 + cg*587 + cb*114) / 1000;
-  var compText = compLum < 128 ? '#ffffff' : '#1a1a1a';
+  var compText = SiteTheme.foreground(comp);
   document.documentElement.style.setProperty('--complement-text', compText);
 
   document.querySelectorAll('.music-controls, .gallery-header, .lightbox-header, .highlight').forEach(function(el) { el.style.backgroundColor = color; el.style.color = textColor; });
   document.querySelectorAll('.mc-btn, .gallery-label, .gallery-viewall, .gallery-icon, .gallery-count').forEach(function(el) { el.style.color = textColor; });
-  document.querySelectorAll('.active').forEach(function(el) { el.style.backgroundColor = color + '40'; });
+  document.querySelectorAll('.navBar-new .active').forEach(function(el) { el.style.backgroundColor = color + '40'; });
   document.querySelectorAll('.nav-contact').forEach(function(el) { el.style.backgroundColor = comp; el.style.color = compText; });
 
   var strip = document.querySelector('.accent-strip');
-  if (strip) { strip.style.backgroundColor = color; strip.querySelector('.accent-marquee').style.color = textColor; }
+  if (strip) { strip.style.backgroundColor = color; var marquee = strip.querySelector('.accent-marquee'); if (marquee) marquee.style.color = textColor; }
 
   var footer = document.querySelector('.site-footer');
   if (footer) { footer.style.backgroundColor = color; footer.querySelectorAll('.footer-brand, .footer-copy, .footer-links a').forEach(function(el) { el.style.color = textColor; }); }
 
   document.documentElement.style.setProperty('--accent-text', textColor);
+  if (window.parent !== window && window.parent.SiteShell) setTimeout(window.parent.SiteShell.theme, 0);
+  document.documentElement.style.setProperty('--accent-ink', document.body.classList.contains('night') && lum < 128 ? '#dedbd3' : color);
 }
 
 // Init accent picker
 (function() {
   var picker = document.getElementById('accentPicker');
   var saved = localStorage.getItem('accent');
-  if (saved && picker) { applyAccent(saved); picker.value = saved; }
+  var initial = /^#[0-9a-f]{6}$/i.test(saved || '') ? saved : '#262626';
+  applyAccent(initial);
+  if (picker) picker.value = initial;
   if (picker) {
     picker.addEventListener('input', function(e) { applyAccent(e.target.value); localStorage.setItem('accent', e.target.value); });
     picker.addEventListener('change', function(e) { applyAccent(e.target.value); localStorage.setItem('accent', e.target.value); });
@@ -228,20 +117,26 @@ function applyAccent(color) {
 // Sun counter + last updated
 var sunCount = 0;
 var sunCounter = document.createElement('div');
+sunCounter.className = 'site-sun-counter';
 sunCounter.textContent = 'suns: 0';
-sunCounter.style.cssText = 'position:absolute;top:32px;left:12px;z-index:10000;font-size:12px;font-family:monospace;color:var(--accent, #97c3a0);pointer-events:none;';
+sunCounter.style.cssText = 'position:absolute;top:32px;left:12px;z-index:10000;font-size:12px;font-family:monospace;color:var(--accent, #262626);pointer-events:none;';
 document.body.appendChild(sunCounter);
 
 var lastUpdated = document.createElement('div');
-lastUpdated.textContent = 'last updated: 04.01.2026';
-lastUpdated.style.cssText = 'position:absolute;top:32px;right:12px;z-index:10000;font-size:12px;font-family:monospace;color:var(--accent, #97c3a0);pointer-events:none;';
+lastUpdated.className = 'site-last-updated';
+lastUpdated.textContent = 'last updated: 12.20.2026';
+Promise.all([fetch('/data/changelog.json').then(function(r){return r.json();}),fetch('/data/change-history.json').then(function(r){return r.json();})]).then(function(data){
+  var latest=[data[0][0].date,data[1][0].date.slice(0,10)].sort().pop().split('-');
+  lastUpdated.textContent='last updated: '+latest[1]+'.'+latest[2]+'.'+latest[0];
+}).catch(function(){});
+lastUpdated.style.cssText = 'position:absolute;top:32px;right:12px;z-index:10000;font-size:12px;font-family:monospace;color:var(--accent, #262626);pointer-events:none;';
 document.body.appendChild(lastUpdated);
 
 document.addEventListener('dblclick', function(e) {
   var pc = document.getElementById('paintCanvas');
   if (pc && pc.classList.contains('active')) return;
   if (e.target.closest('.music-widget, .gallery-widget, .clock-widget, .img-widget, .text-widget, .color-widget, .paint-widget, .lightbox, .navBar-new, .mosaic, .accent-strip, .site-footer, .archive-widget, .work-filters, .search-widget, .back-to-top, .mobile-sun-logo, #widgetSummoner, #summonerBtn, #summonerMenu, model-viewer, a, button, input, select, textarea, label, img, .win-dot, .feed-post, .feed-readmore, .filter-bubble, .about-photo-widget, #paintCanvas')) return;
-  var accent = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#97c3a0';
+  var accent = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#262626';
   var sun = document.createElement('div');
   sun.style.cssText = 'position:fixed;width:88px;height:88px;pointer-events:none;z-index:9999;left:' + (e.clientX - 29) + 'px;top:' + (e.clientY - 29) + 'px;background-color:' + accent + ';-webkit-mask:url(/assets/sun.png) center/contain no-repeat;mask:url(/assets/sun.png) center/contain no-repeat;filter:drop-shadow(0 0 2px #000) drop-shadow(0 0 1px #fff);';
   document.body.appendChild(sun);
@@ -329,6 +224,7 @@ function scrollToFirstHighlight() {
     {url:'info.html', name:'info'},
     {url:'contact.html', name:'contact'},
     {url:'journal.html', name:'journal'},
+    {url:'/lab/', name:'lab'},
     {url:'slash.html', name:'slash'}
   ];
   var indexed = false;
@@ -427,7 +323,7 @@ function scrollToFirstHighlight() {
           scrollToFirstHighlight();
           results.classList.remove('open');
         } else {
-          window.location.href = first.href;
+          SiteNavigate(first.href);
         }
         e.preventDefault();
       }
@@ -533,7 +429,7 @@ function initFlipbook(canvas) {
       var widget = document.createElement('div');
       widget.className = 'paint-widget';
       widget.id = 'paintWidget';
-      widget.innerHTML = '<button id="paintToggle" class="active">🖍️</button><button id="paintEraser">🧽</button><input type="color" id="paintColor" value="#97c3a0" class="paint-color-input"><button id="paintExit" class="paint-exit">✕</button><button id="paintClear">🗑️</button>';
+      widget.innerHTML = '<button id="paintToggle" class="active">🖍️</button><button id="paintEraser">🧽</button><input type="color" id="paintColor" value="#262626" class="paint-color-input"><button id="paintExit" class="paint-exit">✕</button><button id="paintClear">🗑️</button>';
       document.body.appendChild(widget);
       var canvas = document.createElement('canvas');
       canvas.id = 'paintCanvas';
@@ -542,25 +438,26 @@ function initFlipbook(canvas) {
       // Init paint
       var c = canvas, ctx = c.getContext('2d');
       c.width = window.innerWidth; c.height = window.innerHeight;
+      if(window.SiteLab)SiteLab.attachDrawing(c);
       var on = true, dr = false, er = false, lx, ly, bSize = 8, eSize = 46;
-      var accent = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#97c3a0';
+      var accent = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#262626';
       var color = accent;
       document.getElementById('paintToggle').addEventListener('click', function() { on = !on; this.classList.toggle('active', on); this.textContent = on ? '✋' : '🖍️'; });
       document.getElementById('paintColor').addEventListener('input', function() { color = this.value; er = false; document.getElementById('paintEraser').classList.remove('active'); });
       document.getElementById('paintEraser').addEventListener('click', function() { er = !er; this.classList.toggle('active', er); });
-      document.getElementById('paintClear').addEventListener('click', function() { ctx.clearRect(0, 0, c.width, c.height); });
+      document.getElementById('paintClear').addEventListener('click', function() { if(window.SiteLab)SiteLab.clearDrawing();else ctx.clearRect(0, 0, c.width, c.height); });
       document.getElementById('paintExit').addEventListener('click', function() { on = false; document.getElementById('paintToggle').classList.remove('active'); document.getElementById('paintToggle').textContent = '🖍️'; });
-      function draw(x, y) { ctx.beginPath(); ctx.moveTo(lx, ly); ctx.lineTo(x, y); ctx.lineWidth = er ? eSize : bSize; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.globalCompositeOperation = er ? 'destination-out' : 'source-over'; ctx.strokeStyle = er ? 'rgba(0,0,0,1)' : color; ctx.stroke(); lx = x; ly = y; }
-      document.addEventListener('mousedown', function(e) { if (!on || e.target.closest('.paint-widget,.navBar-new,.nav-dropdown,.search-widget,.color-widget,.clock-widget,.accent-strip,.site-footer,#widgetSummoner,button,input,select,textarea,iframe')) return; dr = true; lx = e.clientX; ly = e.clientY; });
+      function draw(x, y) { if(window.SiteLab){SiteLab.stroke({x1:lx,y1:ly,x2:x,y2:y,width:er?eSize:bSize,erase:er,color:color});lx=x;ly=y;return;} ctx.beginPath(); ctx.moveTo(lx, ly); ctx.lineTo(x, y); ctx.lineWidth = er ? eSize : bSize; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.globalCompositeOperation = er ? 'destination-out' : 'source-over'; ctx.strokeStyle = er ? 'rgba(0,0,0,1)' : color; ctx.stroke(); lx = x; ly = y; }
+      document.addEventListener('mousedown', function(e) { if (!on || (window.SiteLab&&SiteLab.isPanning()) || e.target.closest('.site-window,.paint-widget,.navBar-new,.nav-dropdown,.search-widget,.color-widget,.clock-widget,.accent-strip,.site-footer,#widgetSummoner,button,input,select,textarea,iframe')) return; dr = true; lx = e.clientX; ly = e.clientY; });
       document.addEventListener('mousemove', function(e) { if (dr) draw(e.clientX, e.clientY); });
       document.addEventListener('mouseup', function() { dr = false; });
       document.addEventListener('keydown', function(e) { if (e.key === 'Escape' && on) { on = false; document.getElementById('paintToggle').classList.remove('active'); document.getElementById('paintToggle').textContent = '🖍️'; } });
       initFlipbook(canvas);
     } },
-    { name: 'clock', icon: '🕐', html: '<div class="clock-widget" style="position:fixed;right:10%;top:30%;z-index:99999;"><span class="clock-display"></span></div>', after: function(el) { var cd = el.querySelector('.clock-display'); function uc() { var n=new Date(),h=n.getHours(),a=h>=12?"PM":"AM"; h=h%12||12; cd.textContent=h+":"+n.getMinutes().toString().padStart(2,"0")+":"+n.getSeconds().toString().padStart(2,"0")+" "+a; } uc(); setInterval(uc,1000); } },
-    { name: 'color', icon: '🎨', html: '<div class="color-widget" style="position:fixed;left:10%;top:30%;z-index:99999;display:flex !important;"><div class="color-swatch"><input type="color" class="color-input" value="#97c3a0"></div><label class="color-label">color</label></div>', after: function(el) { var inp=el.querySelector('input[type=color]'); var saved=localStorage.getItem('accent'); if(saved)inp.value=saved; inp.addEventListener('input',function(){applyAccent(this.value);localStorage.setItem('accent',this.value);}); } },
+    { name: 'clock', icon: '🕐', html: '<div class="clock-widget" style="position:fixed;right:10%;top:30%;z-index:99999;"><span class="clock-display"></span></div>', after: function() { updateClock(); } },
+    { name: 'color', icon: '🎨', html: '<div class="color-widget" style="position:fixed;left:10%;top:30%;z-index:99999;display:flex !important;"><div class="color-swatch"><input type="color" class="color-input" value="#262626"></div><label class="color-label">color</label></div>', after: function(el) { var inp=el.querySelector('input[type=color]'); var saved=localStorage.getItem('accent'); if(saved)inp.value=saved; inp.addEventListener('input',function(){applyAccent(this.value);localStorage.setItem('accent',this.value);}); } },
     { name: 'search', icon: '🔍', action: function() { var s = document.getElementById('siteSearch'); if (s) { s.focus(); } } },
-    { name: 'night mode', icon: '🌙', action: function(item) { document.body.classList.toggle('night'); localStorage.setItem('night', document.body.classList.contains('night')); item.textContent = document.body.classList.contains('night') ? '☀️' : '🌙'; } },
+    { name: 'night mode', icon: '🌙', action: function(item) { document.body.classList.toggle('night'); localStorage.setItem('night', document.body.classList.contains('night')); applyAccent(localStorage.getItem('accent') || '#262626'); var icon = item.querySelector('.summoner-icon'); if (icon) { icon.innerHTML = window.parent.SiteIcons ? window.parent.SiteIcons.html('night') : '☽'; } } },
     { name: 'back to top', icon: '⬆', action: function() { window.scrollTo({top:0,behavior:'smooth'}); } },
     { name: 'slash mode', icon: '/', action: function(item) {
       var key = '_slashOriginals';
@@ -569,7 +466,7 @@ function initFlipbook(canvas) {
         document.body[key] = null;
         document.body.style.fontFamily = '';
         document.body.style.letterSpacing = '';
-        item.textContent = '/';
+        var icon = item.querySelector('.summoner-icon'); if(icon) icon.textContent = '/';
         return;
       }
       var map = {a:'Oo',b:'((',c:'[[',d:'))',e:'(-',f:'(=',g:'O)',h:'][',i:'ii',j:'-i',k:'<<',l:'--',m:'^^',n:'^',o:'\u2299',p:'o_',q:')O',r:'//',s:'(\u22C5)',t:'+',u:'u',v:' \u2216./ ',w:'OO',x:'x',y:'x_',z:')(',' ':'\u00A0\u00A0'};
@@ -594,7 +491,7 @@ function initFlipbook(canvas) {
       document.body[key] = originals;
       document.body.style.fontFamily = 'monospace';
       document.body.style.letterSpacing = '0.08em';
-      item.textContent = 'abc';
+      var icon = item.querySelector('.summoner-icon'); if(icon) icon.textContent = 'abc';
     } }
   ];
 
@@ -603,7 +500,10 @@ function initFlipbook(canvas) {
   container.style.cssText = 'position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:999999;';
   document.body.appendChild(container);
 
-  var btn = document.createElement('div');
+  var btn = document.createElement('button');
+  btn.type = 'button';
+  btn.setAttribute('aria-label', 'Open widgets');
+  btn.setAttribute('aria-controls', 'summonerMenu');
   btn.id = 'summonerBtn';
   btn.innerHTML = '+';
   btn.style.cssText = 'width:36px;height:36px;background:white;border:3px solid rgb(210,206,206);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:700;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,0.15);transition:transform 0.2s,background 0.2s;user-select:none;color:#333;margin:0 auto;';
@@ -615,7 +515,9 @@ function initFlipbook(canvas) {
   container.appendChild(menu);
 
   widgets.forEach(function(w) {
-    var item = document.createElement('div');
+    var item = document.createElement('button');
+    item.type = 'button';
+    item.setAttribute('aria-label', w.name);
     item.textContent = w.icon;
     item.title = w.name;
     item.style.cssText = 'padding:6px;font-size:18px;cursor:pointer;border-radius:6px;text-align:center;line-height:1;';
@@ -623,45 +525,46 @@ function initFlipbook(canvas) {
     item.addEventListener('mouseleave', function() { this.style.backgroundColor = ''; });
     item.addEventListener('click', function(e) {
       e.stopPropagation();
-      if (w.action) { w.action(item); }
-      else if (w.html) {
-        var div = document.createElement('div');
-        div.innerHTML = w.html;
-        var el = div.firstChild;
-        document.body.appendChild(el);
-        if (typeof makeDraggable === 'function') makeDraggable(el);
-        if (w.after) w.after(el);
-      }
+      openWidget(w, item);
       toggleMenu(false);
     });
     if (w.name === 'night mode' && document.body.classList.contains('night')) item.textContent = '☀️';
     menu.appendChild(item);
   });
 
+  function openWidget(w, item) {
+    if (w.name === 'music player' && window.parent !== window && window.parent.SiteShell) { window.parent.SiteShell.audio(); return; }
+    if (w.action) { w.action(item || btn); return; }
+    var selectors = {'music player':'.music-widget','photo gallery':'.gallery-widget','clock':'.clock-widget','color':'.color-widget'};
+    var el = selectors[w.name] && document.querySelector(selectors[w.name]);
+    if (!el && w.html) {
+      var div = document.createElement('div'); div.innerHTML = w.html;
+      el = div.firstElementChild; document.body.appendChild(el);
+      if (w.after) w.after(el);
+    }
+    if (el) { makeDraggable(el); SiteWindows.open(el); el.classList.add('open'); }
+  }
+  window.SiteWidgets = {menu:toggleMenu, open: function(name) {
+    var w = widgets.find(function(w) { return w.name === name; });
+    if (w) openWidget(w);
+  }};
   var menuOpen = false;
   function toggleMenu(state) {
     menuOpen = typeof state === 'boolean' ? state : !menuOpen;
+    if (!menuOpen) btn.dataset.hoverOpened = 'false';
     menu.style.opacity = menuOpen ? '1' : '0';
     menu.style.visibility = menuOpen ? 'visible' : 'hidden';
-    btn.style.transform = menuOpen ? 'rotate(45deg)' : 'rotate(0deg)';
-    btn.style.backgroundColor = menuOpen ? 'var(--accent, #97c3a0)' : 'white';
+    btn.setAttribute('aria-expanded', String(menuOpen));
+    btn.style.color = menuOpen ? 'var(--accent-text)' : '#262626';
+    btn.style.transform = 'none';
+    btn.style.backgroundColor = menuOpen ? 'var(--accent, #262626)' : 'white';
   }
 
   btn.addEventListener('click', function(e) {
     e.stopPropagation();
-    toggleMenu();
+    if (menuOpen && btn.dataset.hoverOpened === 'true') { btn.dataset.hoverOpened = 'false'; toggleMenu(true); } else toggleMenu();
   });
-  btn.addEventListener('mouseenter', function() {
-    toggleMenu(true);
-  });
-  var hideTimer;
-  container.addEventListener('mouseleave', function() {
-    hideTimer = setTimeout(function() { toggleMenu(false); }, 500);
-  });
-  container.addEventListener('mouseenter', function() {
-    clearTimeout(hideTimer);
-  });
-
+  document.addEventListener('keydown', function(e) { if (e.key === 'Escape') toggleMenu(false); });
   document.addEventListener('click', function(e) {
     if (!e.target.closest('#widgetSummoner')) toggleMenu(false);
   });

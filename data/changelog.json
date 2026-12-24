@@ -1,0 +1,425 @@
+[
+  {
+    "id": "2026-12-23-instagram-effects-404",
+    "date": "2026-12-23",
+    "status": "Published",
+    "title": "Journal catch-up, more visual effects and a 404 page",
+    "groups": [
+      {
+        "title": "Journal import",
+        "changes": [
+          "Added seven missing Instagram posts since November 14: six full photo carousels with 33 photos, and one linked reel. Preserved caption line breaks and original publication timestamps, including edited-caption timestamps separately.",
+          "Verified MOOD RING by Parriun on the reel. Six photo-post song labels are unavailable in Instagram web and remain explicitly unverified.",
+          "Regenerated RSS feeds and pixel previews: 226 posts and 429 gallery photos."
+        ]
+      },
+      {
+        "title": "Site effects",
+        "changes": [
+          "Added Melting and ASCII modes to the shared effect slider. Kept grain above every surface, including the new 404 page and legacy pages."
+        ]
+      },
+      {
+        "title": "404",
+        "changes": [
+          "Added a custom missing-page screen with shared navigation, footer and links home, to work and to the journal."
+        ]
+      },
+      {
+        "title": "Softer motion and compact controls",
+        "changes": [
+          "Applied shared organic easing to navigation, window entrances and resizing, hover controls, cover zooms, image loading, waveforms and blur halos. Dragging stays direct; reduced-motion preferences are respected.",
+          "Made the effects palette 300px wide with a three-column mode selector and tighter spacing.",
+          "Tied the existing 104-frame floating homepage artwork to scroll progress, with smooth forward and reverse playback.",
+          "Kept the gradual 14-second gallery desaturation and accelerated color return to 1.2 seconds on pointer leave."
+        ]
+      },
+      {
+        "title": "Links, sitemap and journal motion",
+        "changes": [
+          "Replaced outbound arrow markers with asterisks. Underlined text links and added the selected accent as a contrasting hover highlight.",
+          "Added gentle, one-time journal post reveals on scroll, respecting reduced-motion settings.",
+          "Added a readable sitemap with main pages, project pages and feeds, linked from site footers, plus the XML sitemap entry."
+        ]
+      },
+      {
+        "title": "Faster color return",
+        "changes": [
+          "Gallery images and surrounding content regain saturation in 0.5 seconds after pointer leave; the 14-second desaturation remains."
+        ]
+      },
+      {
+        "title": "Reset effects on refresh",
+        "changes": [
+          "Removed saved visual-effect preferences. Refreshing always clears filters and removes older stored settings; page navigation within the open site keeps the current effect."
+        ]
+      },
+      {
+        "title": "Mobile and release checks",
+        "changes": [
+          "Centered the + launcher and popup menu on mobile with safe-area spacing.",
+          "Completed desktop/mobile layout and interaction checks. Kept the simple 404 page; deferred the nature/drawing-focused homepage gallery selection to the next update."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-simpler-audio-gallery",
+    "date": "2026-12-23",
+    "status": "Published",
+    "title": "Simpler audio and smoother gallery motion",
+    "groups": [
+      {
+        "title": "Removed community tools",
+        "changes": [
+          "Removed Chat and Cursor Party from the + menu and persistent shell. Removed the client, configuration, backend and setup guide, and stopped the local realtime service."
+        ]
+      },
+      {
+        "title": "Audio",
+        "changes": [
+          "Replaced spinning discs with square album covers and titles.",
+          "Added a denser simulated waveform with more bars, smoothly changing peaks, and irregular movement during playback."
+        ]
+      },
+      {
+        "title": "Journal gallery",
+        "changes": [
+          "Pinned the expanded gallery’s Posts/Photos bar below the navbar.",
+          "Changed the reveal to staggered tile translation and scaling with gentle settling, avoiding continuous layout resizing. Mobile stays unchanged and reduced-motion preferences are respected."
+        ]
+      },
+      {
+        "title": "Consistent frames",
+        "changes": [
+          "Unified the audio player, audio library, journal body, floating windows and navigation frames with the navbar’s 4px border thickness. Shared frame styles apply across every page."
+        ]
+      },
+      {
+        "title": "Visual effects and interaction",
+        "changes": [
+          "Added a persistent Visual effects window to the + menu: on/off, intensity slider, Pixel, Dither, Blur and Haze. Effects cover page content and floating menus, while the noise layer stays on top and adjustment controls remain clear. Tucking retains effects; closing disables them.",
+          "Removed the mouse tracer and its animation loop.",
+          "Placed Journal Posts/Photos tabs in the normal page flow above the gallery, removing the overlay over images.",
+          "Slowed gallery hover desaturation to 14 seconds with an 8-second color return."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-journal-community-lab",
+    "date": "2026-12-23",
+    "status": "Published",
+    "title": "Journal gallery, shared visitors, and Lab controls",
+    "groups": [
+      {
+        "title": "Journal",
+        "changes": [
+          "Rebuilt the journal as an early-Twitter-inspired profile and timeline, with the header image extending behind the navbar to the top of the page.",
+          "Kept one Posts timeline and made Photos a separate three-column grid. All 219 posts, 396 unique photo URLs, captions, dates, source links and album images remain available.",
+          "Post media uses compact tiled previews with a +N indication and access to every slide. Clicking a photo opens the full album viewer.",
+          "Restored the floating writing archive with the homepage-style renderer. Tucked window tabs share the persistent bottom dock.",
+          "On desktop, scrolling in Photos reveals an 80%-width gallery with larger squares. Switching to Posts restores the normal layout; mobile remains unchanged.",
+          "Updated the two-line journal bio and replaced alien emoji avatars with the sun logo.",
+          "Set the journal header to the supplied sunlit car-window photograph; the separate writing project cover stays as selected earlier."
+        ]
+      },
+      {
+        "title": "Animation and audio",
+        "changes": [
+          "Restored the floating colored-mark animation as a 104-frame animated PNG, preserving the original 13-second loop. The animated delivery file is about 85% smaller than its original.",
+          "Audio dock skip arrows were removed and play/pause uses SVG icons. The phone layout centers the cover disc with iPod-inspired controls.",
+          "Kept the audio bars deliberately simulated, with independently randomized movement during playback and a quiet state when paused; reduced-motion preferences are respected."
+        ]
+      },
+      {
+        "title": "Community and Lab",
+        "changes": [
+          "Added Chat and Cursor Party to the + menu. One temporary chat spans the site; cursors appear for people in the same page/view. Tucking keeps the connection; closing or leaving disconnects it.",
+          "Implemented and tested the local realtime service between two browsers, including messages, cursor positions, page changes, Lab zoom and disconnect counts. Public hosting is not deployed yet.",
+          "Added Lab zoom from 25% to 200%, reset-to-100%, and pointer-anchored ctrl/cmd + wheel zoom. Notes and drawing strokes share the coordinate transform; maximized windows remain unscaled."
+        ]
+      },
+      {
+        "title": "Navigation and pages",
+        "changes": [
+          "Changed the navbar brand to salva's website and restored the previous compact spacing.",
+          "Added the minimal friends Links page and access from the menu/footer.",
+          "Removed the artwork statement from Info and retained it on Art, with enough top clearance below the navbar.",
+          "Kept the shell working when the website is embedded, preserving access to the player and shared tools."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-bt-bookgarden",
+    "date": "2026-12-23",
+    "status": "Published",
+    "title": "Black & Tan project and Book Garden classification",
+    "groups": [
+      {
+        "title": "Portfolio",
+        "changes": [
+          "Added a dedicated Black & Tan Collective project page covering ongoing social storytelling and the published 2026 recap, with its cover and Instagram watch link.",
+          "Added the project to Work, previous/next project navigation, and the sitemap.",
+          "Corrected Book Garden to UX/UI design across homepage, filters, project metadata, and copy."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-floating-tools-polish",
+    "date": "2026-12-23",
+    "status": "Published",
+    "title": "Floating tools, listening room, and layout polish",
+    "groups": [
+      {
+        "title": "Navigation and windows",
+        "changes": [
+          "Menu opens on hover, keeps the visitor’s accent color and contrast, and sits 5px higher. The + launcher becomes circular when open.",
+          "Marquee and update date stay fixed. Small blur halos sit behind floating menus only after scrolling; the full-width bottom blur is removed.",
+          "Journal RSS links have clear space below navigation. Color and clock windows start closed on inner pages. The clock shows date and approximate timezone area without requesting location.",
+          "Expanded photo windows use exactly three columns and a scrolling body. Homepage windows fade earlier, with photos above a saved notepad and a color shortcut."
+        ]
+      },
+      {
+        "title": "Audio and art",
+        "changes": [
+          "Audio cover tiles have consistent square sizes. The audio page has a live now-playing panel with cover disc, activity bars, and controls.",
+          "Tucked audio tabs match the floating menu frame and include a spinning disc, title marquee, playback and previous/next source controls. Spotify previous/next selects playlists; individual-track controls remain inside Spotify.",
+          "The homepage artwork opens an artwork-only library with 28 choices. The art page itself is restored to the live site’s original 25-image presentation.",
+          "The TV popup includes all 21 library videos, filters, search, source links, and player controls."
+        ]
+      },
+      {
+        "title": "Project pages and writing",
+        "changes": [
+          "Project titles are bold uppercase with an asterisk; body type stays consistent without extra subtitle or divider decoration. Previous/next navigation has larger arrows.",
+          "Core navigation and footers appear across project pages and other pages. Writing uses the selected coastal landscape cover."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-art-gallery-restore",
+    "date": "2026-12-23",
+    "status": "Published",
+    "title": "Restored the earlier art gallery",
+    "groups": [
+      {
+        "title": "Art gallery",
+        "changes": [
+          "Restored the previous exhibition layout with its large heading, featured work, asymmetric artwork sequence, captions, and full-image viewer.",
+          "Removed the experimental Book / Grid controls and crop/zoom viewer. All 28 artworks and their originals remain available.",
+          "Kept the project-page, navbar, homepage, and portfolio-priority changes unchanged."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-art-book-projects",
+    "date": "2026-12-23",
+    "status": "Published",
+    "title": "Art book, visual-first projects, and an artist-led portfolio",
+    "groups": [
+      {
+        "title": "Art book",
+        "changes": [
+          "Simplified the gallery to a small art heading, plain Book / Grid controls, and the artwork; removed expandable introductory panels and large decorative framing.",
+          "Kept all 28 artworks and their original files; the artist’s process statement remains available on the about page.",
+          "Added 160% detail viewing, fit-to-image, zoom controls up to 400%, and drag-to-pan close-ups. Grid previews crop for browsing, while fit view shows the full artwork."
+        ]
+      },
+      {
+        "title": "Project pages",
+        "changes": [
+          "Rebuilt 25 detail pages around existing project information: visible introductory text at the top followed by an uncropped visual sequence.",
+          "Added 15 dedicated video project URLs and updated work links so projects open directly instead of jumping into the video collection. Legacy video anchors remain valid.",
+          "Preserved image galleries, original GIFs, the CGI model, Book Garden’s live embed, the SODACAN type tester and font download, and Slash’s translator.",
+          "Added shared image viewing, previous/next project navigation, descriptive embeds, smaller delivery images with transparency preserved, and a project data inventory/build script."
+        ]
+      },
+      {
+        "title": "Artist-led portfolio",
+        "changes": [
+          "Prioritized personal art, Slash, and writing as the first entry points on the homepage and work index.",
+          "Added a Writing entry and a Language & writing filter, retaining all existing project links and moving routine marketing projects later in the index.",
+          "Reframed the homepage description around an artist and creative-director practice. Existing roles and descriptions were retained; no new project outcomes or client credits were invented."
+        ]
+      },
+      {
+        "title": "Navigation and motion",
+        "changes": [
+          "Removed decorative page icons from the main navigation and page menu, retaining the sun brand and pairing audio and contact icon buttons.",
+          "Added hover and keyboard-focus feedback to navigation and tabs.",
+          "Explicitly selected and looped the homepage figure’s existing animation, with resume on visibility/load and pause when it leaves view. Verified movement between captured frames."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-work-index-contrast",
+    "date": "2026-12-23",
+    "status": "Published",
+    "title": "Work and art exhibitions, readable accents, and floating menus",
+    "groups": [
+      {
+        "title": "Work index",
+        "changes": [
+          "Rebuilt the work page around all 25 existing projects, with a spacious heading and filters positioned below the floating navbar.",
+          "Added All work, Art, Design, Film & motion, and Wearables categories, project search, optional role filters, live counts, clear filters, and a useful empty state.",
+          "Kept filter and search state in the URL so browser Back restores the project index after opening work.",
+          "Removed the old floating work-page search, clock, color box, marquee, and hover cover cycling; these utilities remain available through the shared menu.",
+          "Added responsive three-, two-, and one-column project layouts; all project destinations are retained.",
+          "Generated smaller local cover images for the grid: ten covers total about 1.7 MiB, with lazy loading below the first row."
+        ]
+      },
+      {
+        "title": "Accent contrast",
+        "changes": [
+          "Made the sun logo, selected navigation, and accent-colored text choose black or white by relative luminance for readable contrast, including night mode and hover states.",
+          "Shared one relative-luminance calculation between pages and the persistent shell, choosing the higher-contrast black or white foreground.",
+          "Verified light and dark accents and night mode in the browser, plus contrast checks across 4,096 sampled colors."
+        ]
+      },
+      {
+        "title": "Art exhibition",
+        "changes": [
+          "Replaced the photo-style masonry grid with an exhibition layout: oversized heading, a lead work, asymmetric spacing, larger uncropped images, and a separate archive sequence.",
+          "Retained all 28 existing artworks, including the three recent pieces, animated works, original-file links, dates, and the artist’s process statement. Works without confirmed titles use neutral catalog numbers.",
+          "Added an expanded artwork viewer with previous/next buttons, arrow-key browsing, close/Escape, and focus return to the selected work.",
+          "Generated smaller display images for still works, keeping original files and GIF animations intact."
+        ]
+      },
+      {
+        "title": "Navbar and minimized audio",
+        "changes": [
+          "Made the navbar and page dropdown slightly roomier, with compact sizing at narrow widths; verified the navbar stays within a 320-pixel viewport.",
+          "Matched tucked window tabs to the paper background, one-pixel border, rounded corners, and shadows of the floating windows.",
+          "Grouped minimized audio controls into one framed tab and added a seamless scrolling title when the selected sound or playlist title overflows.",
+          "Titles pause on hover or keyboard focus, stay still with reduced-motion preferences, and keep the full title available to assistive technology."
+        ]
+      },
+      {
+        "title": "Homepage opening scene",
+        "changes": [
+          "Opened artwork, writing, and clock windows around the figure on desktop, with a reduced arrangement on phones. Other utilities remain in the + menu.",
+          "Hero windows blur and fade away as the visitor scrolls into the projects; hidden windows stop intercepting clicks or keyboard focus.",
+          "Dragging or explicitly reopening a hero window keeps that window available instead of automatically fading it away.",
+          "Replaced the 53.7 MiB decorative original with a roughly 150 KiB display version, and replaced homepage delivery of the 31.8 MiB art image with the optimized cover. Original source files are retained."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-site-refresh",
+    "date": "2026-12-20",
+    "status": "Published",
+    "title": "Listening room, creative lab, and site refresh",
+    "groups": [
+      {
+        "title": "Audio",
+        "changes": [
+          "Added a dedicated /audio/ listening room with a cover gallery, search, and filters for playlists, original sounds, and future radio shows.",
+          "Collected all 18 liquiid playlists shown in the Spotify desktop library and all 47 public tracks on sli-songs.",
+          "Clicking a cover opens the playlist player or original-sound queue; returning to covers preserves playback.",
+          "Made Spotify playlist embeds fill the popup width and remaining height in normal, expanded, and phone layouts, including the SDK wrapper; long playlist titles wrap inside the window.",
+          "Moved playback into a persistent page shell so internal links, the navbar, and browser Back/Forward do not restart it.",
+          "Tucking retains playback; closing unloads the provider player.",
+          "Added a playback-driven animated meter and quick sound controls to the tucked player: SoundCloud mute/unmute and Spotify pause/resume.",
+          "Added a daily sync for public liquiid Spotify playlists and sli-songs tracks. It merges additions and available cover art without deleting older items absent from the public profile preview or importing Spotify recommendations.",
+          "Kept provider playback and account restrictions intact; two tracks currently have no available cover metadata and show a text cover.",
+          "Limited the floating audio cover gallery to two columns in normal and expanded windows.",
+          "Reduced the audio popup to 400 × 540 pixels by default and 560 × 640 when expanded, always constrained to the available screen."
+        ]
+      },
+      {
+        "title": "Navigation and widgets",
+        "changes": [
+          "Added shared floating navigation to every HTML page and links to every active page.",
+          "Matched the navbar to the site's white windows, grey borders, compact type, and sun mark.",
+          "Added consistent line icons; top navigation now shows work, contact, art, and a compact audio-player button.",
+          "Expanded the + menu with labelled line icons for all supplemental windows, available on hover, click, keyboard, and touch.",
+          "Added reusable TV, text, artwork, writing archive, contact, notes, image placement, search, and Slash translation windows.",
+          "Positioned the floating navbar 3% of the viewport height below its original position on desktop and phone layouts.",
+          "Shared stylesheet updates now refresh the persistent shell during page navigation without restarting audio.",
+          "Restored a full-width fixed blur and fade from the top edge down past the navbar, covering content as it scrolls underneath.",
+          "Hide the full-width navigation blur at the top of each page; fade it in only after scrolling so opening content stays clear.",
+          "Moved the bottom widget launcher into the persistent shell above all popup windows, keeping the noise texture over it.",
+          "Added a matching bottom-edge blur beneath the hover menu and extended the top fade 16 pixels farther down."
+        ]
+      },
+      {
+        "title": "Windows and appearance",
+        "changes": [
+          "Set the default accent to rgb(38, 38, 38), while retaining each visitor's saved custom color across pages.",
+          "Preserved the existing animated noise texture as one continuous layer.",
+          "Removed conflicting inline minimize handlers and consolidated window controls.",
+          "Separated tuck, close, and centered expansion; the green control restores the previous size and position on its second click.",
+          "Made titlebar controls smaller and resized images, 3D models, galleries, and embedded players within expanded windows.",
+          "Added bounded dragging, viewport recovery, usable mobile panels, and dock restoration.",
+          "Removed decorative playback controls that did not control the provider player.",
+          "Unified popup borders, paper backgrounds, shadows, and compact titlebars with the lab note window.",
+          "Captured titlebar pointer gestures so dragging continues across embeds; dragging an expanded window restores its size, and phone windows can be repositioned."
+        ]
+      },
+      {
+        "title": "Lab",
+        "changes": [
+          "Added /lab/ as an open creative workspace with a flat architectural grid and a grid visibility toggle.",
+          "Added browser-local notes, local image placement, drawing, erasing, clearing, and drawing export.",
+          "Made site windows available from the lab. Notes persist in this browser; images and drawings remain for the current visit.",
+          "Turned /lab/ into an unbounded canvas: drag blank space, pan with the trackpad or mouse wheel, or hold Space while dragging.",
+          "Notes, images, and added canvas windows use world coordinates; panning keeps their positions and saved note locations intact.",
+          "Added pan and home controls, arrow-key navigation, and drawing strokes that stay attached to the canvas while panning and resizing."
+        ]
+      },
+      {
+        "title": "Recent work",
+        "changes": [
+          "Added a homepage recent-work section for coyote, quantum salv, and thorns, with original Instagram links, dates, and media labels.",
+          "Imported optimized local images from the exact public Instagram posts and added the pieces to the art gallery with direct anchors."
+        ]
+      },
+      {
+        "title": "Slash",
+        "changes": [
+          "Added a Translate action when visitors select recognized Slash writing throughout the site.",
+          "Added a reusable Slash-to-English popup and support for both the site alphabet and handwritten variants, including the sample in the supplied screenshot."
+        ]
+      },
+      {
+        "title": "Updates and subscriptions",
+        "changes": [
+          "Added /changelog/ with detailed release notes and the repository's commit history.",
+          "Added changelog, journal RSS, and all-updates RSS links in footers and feed discovery links in page heads.",
+          "Added /journal.xml for the journal and /feed.xml for combined journal, artwork, release, and newly added audio updates.",
+          "Added feed/history generation and GitHub automation so future content updates refresh the subscription files."
+        ]
+      },
+      {
+        "title": "Deferred",
+        "changes": [
+          "Shared cursors and sitewide chat are on the back burner at the user's request.",
+          "Radio and podcast publication awaits the user's first episode; no fictional shows were added."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "journal-instagram-import-2026-11",
+    "date": "2026-11-15",
+    "status": "Published",
+    "title": "Instagram journal import and full carousels",
+    "groups": [
+      {
+        "title": "Journal",
+        "changes": [
+          "Added 55 newer Instagram posts, bringing the journal to 219 entries.",
+          "Added 232 local photos and full available photo carousels, preserving captions and dates.",
+          "Kept Instagram links for video slides. Missing song tags for the newly imported posts remain unverified."
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+:root { --motion-ease:cubic-bezier(.22,1,.36,1);--motion-soft:cubic-bezier(.45,0,.25,1); }
+@media(prefers-reduced-motion:no-preference){
+ .site-navigation > a,.site-navigation > button,.site-navigation .site-nav-pages a,
+ #summonerMenu button,#windowDock button,.win-dot,.library-filters button,.audio-filters button,
+ .work-categories button,.work-role-options button,.tv-filters button,#siteEffects button:not(.win-dot) {
+  transition:background-color .32s var(--motion-soft),color .32s var(--motion-soft),box-shadow .38s var(--motion-ease),transform .38s var(--motion-ease),border-color .32s var(--motion-soft);
+ }
+ #summonerBtn { transition:border-radius .5s var(--motion-ease),background-color .35s var(--motion-soft)!important; }
+ #summonerMenu { transition:opacity .4s var(--motion-soft),visibility .4s!important; }
+ .site-navigation::after,#widgetSummoner::before { transition:opacity .65s var(--motion-soft)!important; }
+ .project-cover > img,.audio-cover img,.art-masonry-item img { transition:transform .85s var(--motion-ease); }
+ body.home-page .home-hero-window:not(.hero-detached):not(.window-maximized) { transition:opacity .38s var(--motion-soft),filter .38s var(--motion-soft); }
+ .journal-image-ready { animation-duration:.65s;animation-timing-function:var(--motion-ease); }
+ .library-wave i,.audio-meter i,.audio-ipod-wave i { transition:height .24s var(--motion-soft); }
+}
+@media(prefers-reduced-motion:reduce){
+ #summonerMenu,#summonerBtn,.site-navigation::after,#widgetSummoner::before {transition:none!important;}
+}

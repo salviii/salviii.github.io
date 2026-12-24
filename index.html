@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/scripts/site-bootstrap.js?v=20261224-11"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>salvi.world — Salva</title>
-    <meta name="description" content="Salva (liquiidmetal) — designer, animator, and creative director. Work spanning music videos, digital art, CGI, branding, and motion.">
+    <meta name="description" content="Salva (liquiidmetal) — artist and creative director. Personal art, the Slash writing system, writing, and selected creative work.">
     <link rel="canonical" href="https://salvi.world/">
     <link rel="icon" href="/assets/favicon-sun.png" type="image/png">
     <meta property="og:type" content="website">
@@ -16,10 +17,19 @@
     <meta name="twitter:title" content="salvi.world — Salva">
     <meta name="twitter:description" content="Salva (liquiidmetal) — designer, animator, and creative director.">
 
-<link rel="stylesheet" href="/style/main.css">
-<script type="module" src="/scripts/model-viewer.min.js"></script>
-</head>
-<body>
+<link rel="stylesheet" href="/style/main.css?v=20261220-4">
+<script type="module" src="/scripts/model-viewer.min.js?v=20261220-4"></script>
+<link rel="stylesheet" href="/style/site-nav.css?v=20261224-10">
+<link rel="stylesheet" href="/style/slash-reader.css?v=20261220-4">
+<link rel="alternate" type="application/rss+xml" title="salvi.world journal" href="/journal.xml">
+<link rel="alternate" type="application/rss+xml" title="salvi.world all updates" href="/feed.xml">
+<link rel="stylesheet" href="/style/windows.css?v=20261224-28">
+<link rel="stylesheet" href="/style/video-library.css?v=20261224-2">
+<script src="/scripts/site-theme.js?v=20261223-1"></script>
+<link rel="stylesheet" href="/style/home.css?v=20261224-15">
+<link rel="stylesheet" href="/style/footer.css?v=20261224-1">
+<link rel="stylesheet" href="/style/frames.css?v=20261224-25"><link rel="stylesheet" href="/style/motion.css?v=20261224-23"></head>
+<body class="home-page"><button type="button" class="home-color-shortcut" id="homeColorShortcut" aria-label="Change accent color" title="Change accent color"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16"/><circle cx="12" cy="12" r="3" fill="var(--accent,#262626)"/></svg></button>
     <svg style="position:absolute;width:0;height:0">
       <filter id="dither">
         <feTurbulence type="fractalNoise" baseFrequency="1.5" numOctaves="1" result="noise"/>
@@ -49,7 +59,7 @@
     <div class="bg"></div>
     <div class="container">
         <!-- <img class="floating-art-1" src="/assets/third eye.gif" alt=""> -->
-        <img class="floating-art-left" src="/assets/spawn.png" alt="">
+        <img class="floating-art-left" src="/assets/recent/spawn-scroll/000.png" alt="">
 
         <div class="music-widget">
           <div class="win-titlebar">
@@ -170,7 +180,7 @@
             </div>
           </div>
           <div class="img-widget-body">
-            <img src="/assets/art/art-grid.PNG" alt="Metal" style="cursor:pointer" onclick="document.querySelector('#lightbox .lightbox-body img').src=this.src;document.getElementById('lightbox').classList.add('active')">
+            <img src="/assets/work/art.jpg" alt="Personal artwork" style="cursor:pointer" onclick="document.querySelector('#lightbox .lightbox-body img').src=this.src;document.getElementById('lightbox').classList.add('active')">
             <div class="img-widget-meta">
               <span>latest artwork...</span>
               <a href="art.html">view more</a>
@@ -187,14 +197,12 @@
               <span class="win-dot win-max">□</span>
             </div>
           </div>
-          <div class="text-widget-body">
-            <iframe src="https://docs.google.com/document/d/1hBgO_QrnhQJvmGJDV2W3amlBPdHiqE3x7tanpNl9kUQ/edit?rm=minimal" frameborder="0" scrolling="no"></iframe>
-          </div>
+          <div class="text-widget-body home-notepad-body"><textarea id="homeNotepad" class="home-note" aria-label="Homepage notepad" placeholder="write something…"></textarea></div>
         </div>
 
         <div class="color-widget">
           <div class="color-swatch" id="colorSwatch">
-            <input type="color" id="accentPicker" class="color-input" value="#97c3a0">
+            <input type="color" id="accentPicker" class="color-input" value="#262626">
           </div>
           <label class="color-label" for="accentPicker">color</label>
         </div>
@@ -240,6 +248,7 @@
         <li><a href="index.html"><img class="nav-logo" src="/assets/salva logo.png" alt="salva"></a></li>
         <li class="nav-menu-trigger"><span class="highlight" onclick="this.closest('.navBar-new').classList.toggle('open')">menu <small>(5)</small> ☰</span>
           <div class="nav-dropdown">
+            <a href="/lab/">* lab</a>
             <a href="index.html" class="nav-drop-page">🏠 home</a>
             <a href="work.html" class="nav-drop-page">💼 work</a>
             <a href="info.html" class="nav-drop-page">ℹ️ info</a>
@@ -256,40 +265,16 @@
       </ul>
     </div>
 
-        <div class="mosaic-wrapper">
-        <div class="mosaic">
-
-          <div class="mosaic-item">
+<div class="mosaic-wrapper">
+        <div class="mosaic"><div class="mosaic-item">
             <a href="art.html">
-              <div class="mosaic-img"><img id="artCycleImg" src="/assets/art/art-grid.PNG" alt="Art"></div>
+              <div class="mosaic-img"><img id="artCycleImg" src="/assets/work/art.jpg" alt="Art"></div>
               <div class="mosaic-meta">
                 <span class="mosaic-type">Personal Work</span>
                 <span class="mosaic-title">Digital Art</span>
               </div>
             </a>
-          </div>
-
-          <div class="mosaic-item">
-            <a href="bookgarden.html">
-              <div class="mosaic-img"><img src="/assets/bookgarden-grid.png" alt="Book Garden"></div>
-              <div class="mosaic-meta">
-                <span class="mosaic-type">Editorial</span>
-                <span class="mosaic-title">Book Garden</span>
-              </div>
-            </a>
-          </div>
-
-          <div class="mosaic-item">
-            <a href="cgi.html">
-              <div class="mosaic-img"><img id="cgiCycleImg" src="/assets/cgi/cgi-cover.png" alt="CGI Packaging"></div>
-              <div class="mosaic-meta">
-                <span class="mosaic-type">CGI / Product Design</span>
-                <span class="mosaic-title">Packaging Design</span>
-              </div>
-            </a>
-          </div>
-
-          <div class="mosaic-item">
+          </div><div class="mosaic-item">
             <a href="slash.html">
               <div class="mosaic-img"><img src="/assets/slash-art.jpg" alt="Slash Writing System"></div>
               <div class="mosaic-meta">
@@ -297,19 +282,7 @@
                 <span class="mosaic-title">Slash</span>
               </div>
             </a>
-          </div>
-
-          <div class="mosaic-item">
-            <a href="fultonarts.html">
-              <div class="mosaic-img"><img src="/assets/fulton-grid.png" alt="Fulton"></div>
-              <div class="mosaic-meta">
-                <span class="mosaic-type">Branding</span>
-                <span class="mosaic-title">Fulton County Arts</span>
-              </div>
-            </a>
-          </div>
-
-          <div class="mosaic-item">
+          </div><div class="mosaic-item"><a href="/journal.html"><div class="mosaic-img"><img loading="lazy" src="/assets/work/writing-cover.png" alt="Writing archive"></div><div class="mosaic-meta"><span class="mosaic-type">Personal writing</span><span class="mosaic-title">Journal</span></div></a></div><div class="mosaic-item">
             <a href="sodacan.html">
               <div class="mosaic-img"><img src="/assets/sodacan-grid.png" alt="SODACAN Typeface"></div>
               <div class="mosaic-meta">
@@ -317,9 +290,23 @@
                 <span class="mosaic-title">SODACAN</span>
               </div>
             </a>
-          </div>
-
-          <div class="mosaic-item">
+          </div><div class="mosaic-item">
+            <a href="bookgarden.html">
+              <div class="mosaic-img"><img src="/assets/bookgarden-grid.png" alt="Book Garden"></div>
+              <div class="mosaic-meta">
+                <span class="mosaic-type">UX / UI Design</span>
+                <span class="mosaic-title">Book Garden</span>
+              </div>
+            </a>
+          </div><div class="mosaic-item">
+            <a href="cgi.html">
+              <div class="mosaic-img"><img id="cgiCycleImg" src="/assets/cgi/cgi-cover.png" alt="CGI Packaging"></div>
+              <div class="mosaic-meta">
+                <span class="mosaic-type">CGI / Product Design</span>
+                <span class="mosaic-title">Packaging Design</span>
+              </div>
+            </a>
+          </div><div class="mosaic-item">
             <div>
               <div class="mosaic-img"><img src="/assets/overpower-grid.png" alt="Overpower"></div>
               <div class="mosaic-meta">
@@ -327,9 +314,7 @@
                 <span class="mosaic-title">Overpower</span>
               </div>
             </div>
-          </div>
-
-          <div class="mosaic-item">
+          </div><div class="mosaic-item">
             <a href="video.html#jbalvin-recap">
               <div class="mosaic-img"><img src="https://img.youtube.com/vi/EWud5YxjV1c/maxresdefault.jpg" alt="J Balvin — Europe Tour Recap"></div>
               <div class="mosaic-meta">
@@ -337,18 +322,14 @@
                 <span class="mosaic-title">J Balvin — Europe Tour Recap</span>
               </div>
             </a>
-          </div>
-
-          <div class="mosaic-item">
+          </div><div class="mosaic-item">
             <a href="work.html">
               <div class="mosaic-img"><img src="/assets/viewmore.png" alt="View More"></div>
             </a>
-          </div>
+          </div></div>
+</div>
 
-        </div>
-        </div>
-
-        <div style="max-width:1100px;margin:0 auto;padding:2% 5% 5%;">
+<div style="max-width:1100px;margin:0 auto;padding:2% 5% 5%;">
           <div id="tvWidget" style="border:solid rgb(210,206,206) 4px;border-radius:12px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.06);cursor:grab;">
             <div class="win-titlebar">
               <span class="win-title">liquiidmetal tv</span>
@@ -399,14 +380,17 @@
     <footer class="site-footer">
       <div class="footer-inner">
         <div class="footer-brand">salva / liquiidmetal</div>
-        <nav class="footer-links">
+        <nav data-shared-footer class="footer-links">
+<a href="/changelog/">changelog</a>
+<a href="/journal.xml" target="_blank" rel="noopener">journal RSS</a>
+<a href="/feed.xml" target="_blank" rel="noopener">all updates RSS</a>
           <a href="index.html">home</a>
           <a href="work.html">work</a>
           <a href="art.html">art</a>
           <a href="contact.html">contact</a>
           <a href="info.html">info</a>
           <a href="https://instagram.com/liquiidmetal" target="_blank">@liquiidmetal</a>
-        </nav>
+        <a href="/slash.html">slash</a><a href="/journal.html">writing</a><a href="/links/">links</a><a href="/sitemap/">sitemap</a></nav>
         <div class="footer-copy">&copy; 2026 salva. all rights reserved.</div>
       </div>
     </footer>
@@ -481,7 +465,8 @@
     if (e.key === 'Escape') lb.classList.remove('active');
   });
 </script>
-        <script src="/scripts/shared.js"></script>
+        <script src="/scripts/windows.js?v=20261224-23"></script>
+<script src="/scripts/shared.js?v=20261224-19"></script>
 <script>
   makeDraggable(document.querySelector('.clock-widget'));
   makeDraggable(document.querySelector('.gallery-widget'));
@@ -491,57 +476,26 @@
   makeDraggable(document.querySelector('.text-widget'));
   makeDraggable(document.querySelector('.img-widget'));
 
-  // On mobile, position art widget 30px below the music widget
-  if (window.innerWidth <= 800) {
-    var musicEl = document.querySelector('.music-widget');
-    var artEl = document.querySelector('.img-widget');
-    if (musicEl && artEl) {
-      var setArtPos = function() {
-        var rect = musicEl.getBoundingClientRect();
-        artEl.style.top = (rect.bottom + 30) + 'px';
-        artEl.style.left = '12px';
-        artEl.style.right = 'auto';
-        artEl.style.bottom = 'auto';
-      };
-      setArtPos();
-      window.addEventListener('resize', setArtPos);
-    }
-  }
   makeDraggable(document.getElementById('tvWidget'));
   makeDraggable(document.getElementById('homeArchiveWidget'));
   makeDraggable(document.getElementById('contactWidget'));
-  // Hide widgets when scrolled to project grid
-  var widgets = document.querySelectorAll('.music-widget, .gallery-widget, .color-widget, .clock-widget, .img-widget, .text-widget, .lightbox, .floating-art-left');
-  var mosaicEl = document.querySelector('.mosaic');
-  window.addEventListener('scroll', function() {
-    var mosaicTop = mosaicEl.getBoundingClientRect().top;
-    var fadeStart = window.innerHeight * 0.95;
-    var fadeEnd = window.innerHeight * 0.6;
-    var t = Math.max(0, Math.min(1, (mosaicTop - fadeEnd) / (fadeStart - fadeEnd)));
-    widgets.forEach(function(w) {
-      w.style.opacity = t;
-      w.style.transition = 'opacity 0.3s';
-      w.style.pointerEvents = t < 0.1 ? 'none' : 'auto';
-    });
-  });
-
   // Hover-to-cycle grid covers at 2fps
   (function() {
     var cycles = {
       artCycleImg: [
-        '/assets/art/00POSTluci.jpg','/assets/art/free the ruler.png','/assets/art/eternal whispers.png',
-        '/assets/art/king of hearts.png','/assets/art/we who wrestle (FINAL).PNG','/assets/art/art-grid.PNG',
-        '/assets/art/imgi_25_IMG_0315-1.png','/assets/art/imgi_11_ver2.png','/assets/art/imgi_8_paradise-lost-large.png',
-        '/assets/art/imgi_13_POSTER8k.jpg','/assets/art/imgi_18_RIBCAGE-final.png','/assets/art/imgi_16_apoetnamedrevolver.png',
-        '/assets/art/imgi_7_judas-sky-final-Edit.png','/assets/art/imgi_15_mirrorv4-Edit.png',
-        '/assets/art/imgi_24_earthling-forpaint-Edit.png','/assets/art/imgi_12_handofgod-FINAL.png',
-        '/assets/art/imgi_10_flesh2-Edit.png'
+        '/assets/art/exhibition/04.jpg','/assets/art/exhibition/05.jpg','/assets/art/exhibition/06.jpg',
+        '/assets/art/exhibition/07.jpg','/assets/art/exhibition/09.jpg','/assets/work/art.jpg',
+        '/assets/art/exhibition/13.jpg','/assets/art/exhibition/14.jpg','/assets/art/exhibition/15.jpg',
+        '/assets/art/exhibition/16.jpg','/assets/art/exhibition/18.jpg','/assets/art/exhibition/19.jpg',
+        '/assets/art/exhibition/20.jpg','/assets/art/exhibition/21.jpg',
+        '/assets/art/exhibition/22.jpg','/assets/art/exhibition/24.jpg',
+        '/assets/art/exhibition/28.jpg'
       ],
       cgiCycleImg: [
-        '/assets/cgi/cgi-cover.png','/assets/cgi/cg-landscape-cover.png','/assets/cgi/cgi-disc.png',
-        '/assets/cgi/CGI-3D-Scanning-Deck.png','/assets/cgi/2.png','/assets/cgi/3.png',
-        '/assets/cgi/4.png','/assets/cgi/5.png','/assets/cgi/6.png','/assets/cgi/7.png',
-        '/assets/cgi/8.png','/assets/cgi/9.png'
+        '/assets/cgi/cgi-cover.png','/assets/project-previews/001.jpg','/assets/cgi/cgi-disc.png',
+        '/assets/cgi/CGI-3D-Scanning-Deck.png','/assets/cgi/2.png','/assets/project-previews/002.jpg',
+        '/assets/project-previews/003.jpg','/assets/cgi/5.png','/assets/cgi/6.png','/assets/cgi/7.png',
+        '/assets/project-previews/004.jpg','/assets/cgi/9.png'
       ],
       fotoCycleImg: [
         '/foto work/IMG_0209.JPG','/foto work/IMG_0255.JPG','/foto work/IMG_2196.PNG',
@@ -549,74 +503,32 @@
         '/foto work/IMG_0250.jpg','/foto work/IMG_4198.jpg','/foto work/IMG_9633_SnapseedCopy.jpg'
       ]
     };
-    for (var id in cycles) {
-      (function(imgId, imgs) {
-        var el = document.getElementById(imgId);
-        if (!el) return;
-        var orig = el.src;
-        var idx = 0, timer = null;
-        var item = el.closest('.mosaic-item');
-        if (!item) return;
-        item.addEventListener('mouseenter', function() {
-          idx = 0;
-          timer = setInterval(function() {
-            idx = (idx + 1) % imgs.length;
-            el.src = imgs[idx];
-          }, 500);
-        });
-        item.addEventListener('mouseleave', function() {
-          clearInterval(timer);
-          el.src = orig;
-        });
-      })(id, cycles[id]);
-    }
+    Object.keys(cycles).forEach(function(id){
+      var el=document.getElementById(id);if(!el)return;var item=el.closest('.mosaic-item');if(!item)return;
+      var original=el.getAttribute('src'),active=false,timer=null,index=0,token=0;
+      async function advance(version){
+        if(!active||version!==token)return;
+        var src=cycles[id][index++%cycles[id].length],image=new Image();image.src=src;
+        try{await image.decode();}catch(_){if(!image.complete||!image.naturalWidth){timer=setTimeout(function(){advance(version);},500);return;}}
+        if(!active||version!==token)return;el.src=src;
+        timer=setTimeout(function(){advance(version);},src.toLowerCase().endsWith('.gif')?2500:650);
+      }
+      function start(){if(active||matchMedia('(prefers-reduced-motion:reduce)').matches)return;active=true;index=0;advance(++token);}
+      function stop(){active=false;++token;clearTimeout(timer);el.src=original;}
+      item.addEventListener('mouseenter',start);item.addEventListener('mouseleave',stop);
+      item.addEventListener('focusin',start);item.addEventListener('focusout',stop);
+    });
   })();
 
-  // Journal archive on home page — same structure as journal page
-  fetch('journal.json').then(function(r){return r.json();}).then(function(data) {
-    var archiveBody = document.getElementById('homeArchiveBody');
-    if (!archiveBody || !data.entries) return;
-    document.getElementById('homeArchiveCount').textContent = '(' + data.entries.length + '+)';
-    var monthGroups = {};
-    data.entries.forEach(function(entry, i) {
-      var d = new Date(entry.date);
-      var key = d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0');
-      if (!monthGroups[key]) monthGroups[key] = { year: d.getFullYear(), monthNum: String(d.getMonth()+1).padStart(2,'0'), days: {} };
-      var day = d.getDate();
-      if (!monthGroups[key].days[day]) monthGroups[key].days[day] = [];
-      monthGroups[key].days[day].push(i);
-    });
-    Object.keys(monthGroups).sort().reverse().forEach(function(monthKey) {
-      var group = monthGroups[monthKey];
-      var totalPosts = Object.values(group.days).reduce(function(s,a){return s+a.length;},0);
-      var monthDiv = document.createElement('div');
-      monthDiv.className = 'archive-month open';
-      var header = document.createElement('div');
-      header.className = 'archive-month-header';
-      header.innerHTML = '<span class="archive-month-toggle">−</span><span>' + group.monthNum + '/' + group.year + '</span><span class="archive-month-count">' + totalPosts + '</span>';
-      header.onclick = function() {
-        monthDiv.classList.toggle('open');
-        header.querySelector('.archive-month-toggle').textContent = monthDiv.classList.contains('open') ? '−' : '+';
-      };
-      var daysDiv = document.createElement('div');
-      daysDiv.className = 'archive-days';
-      Object.keys(group.days).map(Number).sort(function(a,b){return b-a;}).forEach(function(day) {
-        var indices = group.days[day];
-        var entry = data.entries[indices[0]];
-        var preview = entry.body.split('\n')[0].substring(0, 50);
-        var dayEl = document.createElement('div');
-        dayEl.className = 'archive-day';
-        dayEl.innerHTML = group.monthNum + '/' + String(day).padStart(2,'0') + ' <span style="font-weight:400;color:#999;font-size:10px;">' + preview + '...</span>';
-        dayEl.onclick = function() { var index = indices[0]; window.location.href = 'journal.html?scrollTo=' + encodeURIComponent(data.entries[index].id || 'post-' + index); };
-        daysDiv.appendChild(dayEl);
-      });
-      monthDiv.appendChild(header);
-      monthDiv.appendChild(daysDiv);
-      archiveBody.appendChild(monthDiv);
-    });
-  }).catch(function(){});
 </script>
 <script data-goatcounter="https://salvasalva.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
-</body>
+<script src="/scripts/site-nav.js?v=20261224-19"></script>
+<script src="/scripts/site-bridge.js?v=20261224-3"></script>
+<script src="/scripts/slash-reader.js?v=20261220-4"></script>
+<script src="/scripts/writing-archive.js?v=20261220-8"></script>
+<script src="/scripts/widget-library.js?v=20261224-19"></script>
+<script src="/scripts/art-library.js?v=20261224-25"></script><script src="/scripts/video-library.js?v=20261224-25"></script>
+<script src="/scripts/home-windows.js?v=20261224-10"></script>
+<script src="/scripts/gallery-focus.js?v=20261224-26"></script><script src="/scripts/home-scroll-art.js?v=20261224-23"></script></body>
 </html>

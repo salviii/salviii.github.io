@@ -1,0 +1,219 @@
+
+      @font-face {
+        font-family: 'SodaCan';
+        src: url('/assets/soda can/Sodacan-Regular.otf') format('opentype');
+        font-weight: normal;
+        font-style: normal;
+      }
+      .project-wrapper {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 8% 5% 4%;
+      }
+      .project-header {
+        text-align: center;
+        margin-bottom: 32px;
+      }
+      .project-header h1 {
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+      }
+      .project-header p {
+        font-size: 90%;
+        color: #666;
+        text-align: center;
+      }
+      .project-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+        align-items: start;
+        margin-bottom: 32px;
+      }
+      .project-text p {
+        padding: 4px 0;
+      }
+      .sc-specimen {
+        border: solid rgb(210,206,206) 4px;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+        margin-bottom: 32px;
+      }
+      .sc-specimen-body {
+        padding: 24px 20px;
+        background: #fff;
+      }
+      .sc-display {
+        font-family: 'SodaCan', monospace;
+        font-size: 52px;
+        line-height: 1.1;
+        letter-spacing: 0.04em;
+        color: #111;
+        word-break: break-all;
+      }
+      .sc-tester-label {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        color: #888;
+        margin-bottom: 8px;
+      }
+      .sc-tester {
+        width: 100%;
+        padding: 10px 12px;
+        border: 2px solid rgb(210,206,206);
+        border-radius: 8px;
+        font-size: 100%;
+        font-family: 'SodaCan', monospace;
+        box-sizing: border-box;
+        outline: none;
+        margin-top: 14px;
+        letter-spacing: 0.04em;
+      }
+      .sc-tester:focus {
+        border-color: var(--accent, #262626);
+      }
+      .sc-download-btn {
+        display: inline-block;
+        padding: 8px 20px;
+        background: var(--accent, #262626);
+        color: var(--accent-text, #1a1a1a);
+        border-radius: 8px;
+        font-size: 90%;
+        font-weight: 700;
+        letter-spacing: 0.03em;
+        text-decoration: none;
+        transition: filter 0.2s;
+      }
+      .sc-download-btn:hover {
+        filter: brightness(0.9);
+      }
+      .sc-hero {
+        width: 100%;
+        border-radius: 10px;
+        display: block;
+        margin-bottom: 32px;
+        object-fit: cover;
+        max-height: 480px;
+      }
+      .sc-gif {
+        width: 100%;
+        border-radius: 8px;
+        display: block;
+      }
+      .sc-mini-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 6px;
+        align-content: start;
+      }
+      .sc-mini-grid img {
+        width: 100%;
+        aspect-ratio: 1;
+        object-fit: cover;
+        display: block;
+        border-radius: 6px;
+        cursor: pointer;
+        border: 2px solid transparent;
+        transition: border-color 0.2s;
+      }
+      .sc-mini-grid img:hover {
+        border-color: var(--accent, #262626);
+      }
+      .sc-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        margin-top: 32px;
+      }
+      .sc-grid img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 8px;
+        cursor: pointer;
+        border: 3px solid transparent;
+        transition: border-color 0.3s;
+      }
+      .sc-grid img:hover {
+        border-color: var(--accent, #262626);
+      }
+      .sc-media-pair {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        align-items: start;
+      }
+      .sc-inspo-img {
+        width: 100%;
+        border-radius: 8px;
+        display: block;
+        object-fit: cover;
+      }
+      .sc-char-section {
+        margin: 0 0 32px;
+      }
+      .sc-char-section-label {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: #888;
+        text-transform: uppercase;
+        margin-bottom: 14px;
+      }
+      .sc-char-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+        gap: 8px;
+      }
+      .sc-char-cell {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        border: 2px solid rgb(210,206,206);
+        border-radius: 8px;
+        padding: 10px 4px 6px;
+        transition: border-color 0.2s, background 0.2s;
+        cursor: default;
+      }
+      .sc-char-cell:hover {
+        border-color: var(--accent, #262626);
+        background: rgba(38,38,38,0.07);
+      }
+      .sc-char-glyph {
+        font-family: 'SodaCan', monospace;
+        font-size: 32px;
+        line-height: 1;
+        color: #111;
+      }
+      .sc-char-label {
+        font-size: 9px;
+        letter-spacing: 0.06em;
+        color: #aaa;
+        margin-top: 5px;
+        font-weight: 600;
+      }
+      @media only screen and (max-width: 800px) {
+        .project-row { grid-template-columns: 1fr; }
+        .sc-display { font-size: 36px; }
+        .sc-grid { grid-template-columns: repeat(2, 1fr); }
+        .sc-char-grid { grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); }
+      }
+      @media only screen and (max-width: 500px) {
+        .sc-display { font-size: 26px; }
+        .sc-grid { grid-template-columns: 1fr; }
+        .sc-char-grid { grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); }
+        .sc-char-glyph { font-size: 24px; }
+      }
+      body.night .project-header p { color: #999; }
+      body.night .sc-specimen { border-color: #444; }
+      body.night .sc-specimen-body { background: #111; }
+      body.night .sc-display { color: #e0e0e0; }
+      body.night .sc-tester { border-color: #444; background: #1a1a1a; color: #e0e0e0; }
+      body.night .sc-char-cell { border-color: #333; }
+      body.night .sc-char-cell:hover { border-color: var(--accent, #262626); background: rgba(38,38,38,0.07); }
+      body.night .sc-char-glyph { color: #e0e0e0; }
+    

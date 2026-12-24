@@ -1,0 +1,41 @@
+.home-page .container { min-height: 82vh; padding-top: calc(108px + 3vh); box-sizing: border-box; }
+.home-page .container model-viewer { height: 65vh; }
+body.home-page .home-hero-window:not(.hero-detached):not(.window-maximized) {
+  opacity: var(--hero-opacity,1) !important; filter: blur(var(--hero-blur,0px));
+  transition: opacity .15s linear,filter .15s linear;
+}
+body.home-page .home-hero-window.img-widget:not(.window-maximized):not(.window-positioned) { left: 5% !important; right: auto !important; top: calc(170px + 3vh) !important; bottom: auto !important; width: clamp(180px,18vw,250px) !important; }
+body.home-page .home-hero-window.text-widget:not(.window-maximized):not(.window-positioned) { right: 4% !important; left: auto !important; top: calc(220px + 3vh) !important; bottom: auto !important; width: clamp(210px,23vw,290px) !important; }
+body.home-page .home-hero-window.clock-widget:not(.window-maximized):not(.window-positioned) { left: 10% !important; right: auto !important; top: calc(530px + 3vh) !important; bottom: auto !important; }
+.home-writing-body { height: auto; min-height: 180px; padding: 16px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.home-writing-body > * { margin: 0; text-align: left; }
+.home-writing-date { font: 10px/1.5 monospace; color: #77746e; }
+.home-writing-excerpt { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; overflow: hidden; white-space: pre-line; font: 13px/1.6 monospace; }
+.home-writing-link { font: 10px/1.5 monospace; color: inherit; text-underline-offset: 3px; }
+.night .home-writing-date { color: #bbb; }
+@media(max-width:700px) {
+  body.home-page .home-hero-window.hero-desktop-only:not(.hero-detached) { display: none !important; }
+  body.home-page .home-hero-window.img-widget:not(.window-maximized):not(.window-positioned) { left: 12px !important; top: 165px !important; width: 140px !important; }
+  body.home-page .home-hero-window.clock-widget:not(.window-maximized):not(.window-positioned) { left: auto !important; right: 12px !important; top: 480px !important; width: max-content !important; }
+  .home-page .home-hero-window .clock-display { font-size: 13px; padding: 8px 10px; }
+}
+@media(prefers-reduced-motion:reduce) { body.home-page .home-hero-window { transition: none !important; filter: none !important; } }
+
+/* Sharp opening windows, with photos above a usable notepad. */
+body.home-page .home-hero-window.gallery-widget:not(.window-maximized):not(.window-positioned) { left: auto !important; right: 4% !important; top: calc(168px + 3vh) !important; bottom: auto !important; width: clamp(230px,23vw,290px) !important; }
+body.home-page .home-hero-window.text-widget:not(.window-maximized):not(.window-positioned) { left: auto !important; right: 4% !important; top: calc(470px + 3vh) !important; bottom: auto !important; width: clamp(230px,23vw,290px) !important; }
+.home-hero-window.gallery-widget .gallery-grid { max-height: 170px !important; overflow: auto; }
+.home-notepad-body { height: 185px; padding: 0; }
+.home-note { display: block; box-sizing: border-box; width: 100%; height: 100%; margin: 0; padding: 16px; resize: none; border: 0; outline-offset: -4px; background: transparent; color: inherit; font: 400 13px/1.7 monospace; text-align: left; }
+.home-color-shortcut { position: fixed; left: 16px; top: calc(102px + 3vh); z-index: 999997; width: 36px; height: 36px; padding: 7px; border: 1px solid #b7b3a9; border-radius: 9px; background: #fffdf6; color: #262626; box-shadow: 0 8px 28px #26262612; cursor: pointer; }
+.home-color-shortcut svg { display: block; width: 20px; height: 20px; margin: 0; }
+.home-color-shortcut:hover { background: #f0eee7; }
+body.night .home-color-shortcut { background: #262626; color: #eee; border-color: #555; }
+@media(max-width:700px) {
+ body.home-page .home-hero-window.gallery-widget:not(.window-maximized):not(.window-positioned) { right: 12px !important; top: 165px !important; width: 164px !important; }
+ body.home-page .home-hero-window.text-widget:not(.window-maximized):not(.window-positioned) { right: 12px !important; top: 405px !important; width: 164px !important; }
+ .home-hero-window.gallery-widget .gallery-grid { max-height: 120px !important; }
+ .home-notepad-body { height: 140px; }
+ .home-note { font-size: 12px; padding: 12px; }
+ .home-color-shortcut { top: 115px; }
+}

@@ -1,0 +1,9 @@
+(function () {
+  'use strict';
+  function node(tag,text) { var el=document.createElement(tag);if(text)el.textContent=text;return el; }
+  fetch('/data/changelog.json').then(function(r){return r.json();}).then(function(releases){
+    var list=document.getElementById('releaseNotes');list.replaceChildren();
+    releases.forEach(function(release){var article=node('article');article.className='release-note';article.id=release.id;article.append(node('p',release.date+' · '+release.status),node('h2',release.title));release.groups.forEach(function(group){article.appendChild(node('h3',group.title));var ul=node('ul');group.changes.forEach(function(change){ul.appendChild(node('li',change));});article.appendChild(ul);});list.appendChild(article);});
+  }).catch(function(){document.getElementById('releaseNotes').textContent='Could not load release notes.';});
+  fetch('/data/change-history.json').then(function(r){return r.json();}).then(function(commits){var list=document.getElementById('commitHistory'),more=document.getElementById('loadHistory'),shown=0;document.getElementById('historyCount').textContent=commits.length+' recorded commits';function add(){commits.slice(shown,shown+25).forEach(function(commit){var details=node('details');details.id='commit-'+commit.id;var summary=node('summary',commit.date.slice(0,10)+' · '+commit.title),a=node('a','view commit '+commit.id.slice(0,7)+' *');a.href=commit.url;a.target='_blank';a.rel='noopener';details.append(summary,a);var files=node('ul');commit.files.forEach(function(file){files.appendChild(node('li',file));});details.appendChild(files);list.appendChild(details);});shown+=25;more.hidden=shown>=commits.length;}more.onclick=add;add();}).catch(function(){document.getElementById('historyCount').textContent='Repository history is unavailable.';});
+})();

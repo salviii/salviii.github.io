@@ -1,0 +1,37 @@
+:root { --site-frame-width:4px;--site-frame-color:rgb(210,206,206);--site-frame-radius:10px; }
+body.night { --site-frame-color:#555; }
+body .site-window,body .site-navigation.navBar-new,body .site-navigation .site-nav-pages,body .library-window,body .library-now,body .journal-timeline,#windowDock .window-dock-item,#summonerMenu,.paint-widget,.search-widget {
+ border:var(--site-frame-width) solid var(--site-frame-color)!important;border-radius:var(--site-frame-radius)!important;box-sizing:border-box;
+}
+.journal-gallery-revealed .journal-photo-grid,.journal-gallery-revealed .journal-tabs { border:var(--site-frame-width) solid var(--site-frame-color)!important;box-sizing:border-box; }
+body.journal-gallery-revealed .journal-timeline { border-color:transparent!important; }
+.journal-tabs { height:58px;min-height:58px;box-sizing:border-box; }
+
+/* Grain always stays above content, menus and effects. */
+body::after { z-index:2147483647;pointer-events:none; }
+
+body::after {
+            content: '';
+            position: fixed;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            z-index: 2147483647;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+            background-size: 256px 256px;
+            opacity: 0.3;
+            animation: siteGrain 0.5s steps(1) infinite;
+        }
+@keyframes siteGrain {0%,100%{transform:translate(0,0)}25%{transform:translate(-1%,1%)}50%{transform:translate(1%,-1%)}75%{transform:translate(-1%,-1%)}}
+@media(prefers-reduced-motion:reduce){body::after{animation:none;}}
+/* Text links share an underline, asterisk markers and readable accent hover. */
+body a:not(:has(img,svg,canvas,model-viewer)):not(.site-navigation a):not(.project-card):not(.mosaic a):not([href="#"]):not(.back-to-top) {
+ text-decoration-line:underline;text-decoration-thickness:1px;text-underline-offset:.22em;
+ transition:background-color .3s ease,color .3s ease;
+}
+body a:not(:has(img,svg,canvas,model-viewer)):not(.site-navigation a):not(.project-card):not(.mosaic a):not([href="#"]):not(.back-to-top):hover {
+ background-color:var(--accent,#262626);color:var(--accent-text,#fff)!important;opacity:1;
+}
+@media(prefers-reduced-motion:reduce){body a{transition:none!important;}}

@@ -1,0 +1,99 @@
+
+      .project-wrapper {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 8% 5% 4%;
+      }
+      .project-header {
+        text-align: center;
+        margin-bottom: 32px;
+      }
+      .project-header h1 {
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+      }
+      .project-header p {
+        font-size: 90%;
+        color: #666;
+        text-align: center;
+      }
+      .project-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+        align-items: start;
+        margin-bottom: 32px;
+      }
+      .project-text p {
+        padding: 4px 0;
+      }
+      .slash-art {
+        width: 100%;
+        max-width: 500px;
+        display: block;
+        margin: 24px auto;
+        border-radius: 8px;
+      }
+      .slash-sample {
+        font-family: monospace;
+        font-size: 110%;
+        letter-spacing: 0.1em;
+        color: var(--accent, #262626);
+        padding: 8px 0;
+      }
+      .slash-translator {
+        border: solid rgb(210,206,206) 4px;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+        margin-bottom: 32px;
+      }
+      .slash-translator-body {
+        padding: 16px;
+      }
+      .slash-translator-body input {
+        width: 100%;
+        padding: 10px 12px;
+        border: 2px solid rgb(210,206,206);
+        border-radius: 8px;
+        font-size: 100%;
+        font-family: inherit;
+        box-sizing: border-box;
+        outline: none;
+        margin-bottom: 10px;
+      }
+      .slash-translator-body input:focus {
+        border-color: var(--accent, #262626);
+      }
+      .slash-translator-body button {
+        padding: 8px 20px;
+        background: var(--accent, #262626);
+        color: var(--accent-text, #1a1a1a);
+        border: none;
+        border-radius: 8px;
+        font-size: 90%;
+        font-weight: 700;
+        cursor: pointer;
+        letter-spacing: 0.03em;
+      }
+      .slash-translator-body button:hover {
+        filter: brightness(0.9);
+      }
+      .slash-output {
+        font-family: monospace;
+        font-size: 120%;
+        letter-spacing: 0.08em;
+        color: var(--accent, #262626);
+        padding: 16px 0 0;
+        min-height: 24px;
+        word-break: break-all;
+      }
+      @media only screen and (max-width: 800px) {
+        .project-row { grid-template-columns: 1fr; }
+      }
+      body.night .project-header p { color: #999; }
+      body.night .slash-translator { border-color: #444; }
+      body.night .slash-translator-body input { border-color: #444; background: #1a1a1a; color: #e0e0e0; }
+      .slash-mode-active .project-wrapper { font-family: monospace; letter-spacing: 0.08em; color: var(--accent, #262626); }
+    

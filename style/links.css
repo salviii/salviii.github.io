@@ -1,0 +1,10 @@
+.friends-links { max-width:700px;min-height:55dvh;margin:0 auto;padding:calc(140px + 3vh) 24px 60px;box-sizing:border-box; }
+.friends-links h1 { margin:0 0 40px;text-align:left;font:700 28px/1.2 monospace; }
+.friends-links ul { list-style:none;padding:0;margin:0; }
+.friends-links li { margin:0 0 22px;text-align:left; }
+.friends-links a { font:400 16px/1.6 monospace;color:inherit;text-decoration:underline;text-underline-offset:5px; }
+.friends-links a:hover { text-decoration:underline; }
+.friends-links a span { margin-left:3px; }
+
+.sitemap-page h2 {margin:36px 0 18px;text-align:left;font:400 13px monospace;}
+.sitemap-page li{margin-bottom:12px;}
