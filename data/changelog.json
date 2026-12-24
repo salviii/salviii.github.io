@@ -1,5 +1,29 @@
 [
   {
+    "id": "2026-12-24-journal-home-gallery",
+    "date": "2026-12-24",
+    "status": "Published",
+    "title": "Curated homepage gallery and calmer mobile windows",
+    "groups": [
+      {
+        "title": "Photo selection",
+        "changes": [
+          "Replaced the homepage and shared photo-popup selection with 12 visually reviewed journal images: coastal and canyon landscapes, woodland, bamboo, fungi, moss and three drawings. Personal portraits are excluded.",
+          "Updated the three preview thumbnails and descriptive image labels. Preserved the three-column expanded view, lazy loading and full-image navigation.",
+          "Stored the explicit selection in data/home-gallery.json with source journal post IDs."
+        ]
+      },
+      {
+        "title": "Mobile windows",
+        "changes": [
+          "Homepage floating photos, clock, artwork and notepad start closed on phone widths. Open them through the centered + menu.",
+          "Phone utility windows use consistent full-width sheets below navigation, with internal scrolling and one active utility at a time. Audio is tucked instead of stopped when another window opens.",
+          "Photo viewers temporarily hide their parent gallery and restore it when closed. Removed duplicate homepage photo-viewer activation."
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-23-instagram-effects-404",
     "date": "2026-12-23",
     "status": "Published",
