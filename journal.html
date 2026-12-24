@@ -240,7 +240,7 @@
     </footer>
 
     <script src="/scripts/windows.js?v=20261224-23"></script>
-<script src="/scripts/shared.js?v=20261224-19"></script>
+<script src="/scripts/shared.js?v=20261224-29"></script>
 <script>
   // Scroll to entry from archive link or URL hash
   (function() {
@@ -341,7 +341,7 @@
     return d.innerHTML;
   }
 
-  fetch('journal.json')
+  fetch('/journal.json?v=20261224-29',{cache:'no-cache'})
     .then(function(r) { return r.json(); })
     .then(function(data) {
       var entries = data.entries;
@@ -641,8 +641,8 @@
 <script src="/scripts/site-nav.js?v=20261224-19"></script>
 <script src="/scripts/site-bridge.js?v=20261224-3"></script>
 <script src="/scripts/slash-reader.js?v=20261220-4"></script>
-<script src="/scripts/writing-archive.js?v=20261220-8"></script>
-<script src="/scripts/widget-library.js?v=20261224-19"></script>
+<script src="/scripts/writing-archive.js?v=20261224-29"></script>
+<script src="/scripts/widget-library.js?v=20261224-29"></script>
 <script src="/scripts/art-library.js?v=20261224-25"></script><script src="/scripts/video-library.js?v=20261224-25"></script>
 <script src="/scripts/journal-image-loading.js?v=20261224-18"></script><script src="/scripts/gallery-focus.js?v=20261224-26"></script><script src="/scripts/journal-scroll-motion.js?v=20261224-25"></script></body>
 </html>

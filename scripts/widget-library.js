@@ -52,7 +52,7 @@
     var entries=[];
     function render(){results.replaceChildren();var q=input.value.trim().toLowerCase();var found=pages.map(function(p){return {url:p[0],title:p[1],text:p[1]};});if(q)found=found.concat(entries);found.filter(function(item){return !q||item.text.toLowerCase().includes(q);}).slice(0,30).forEach(function(item){var a=document.createElement('a');a.href=item.url;a.textContent=item.title;results.appendChild(a);});if(!results.children.length)results.textContent='No matches.';}
     input.oninput=render;render();input.focus();
-    fetch('/journal.json').then(function(r){return r.json();}).then(function(data){entries=data.entries.map(function(e,i){return {url:'/journal.html?scrollTo='+encodeURIComponent(e.id||'post-'+i),title:e.date+' · '+e.body.split('\n')[0],text:e.date+' '+e.body};});render();}).catch(function(){});
+    fetch('/journal.json?v=20261224-29',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(data){entries=data.entries.map(function(e,i){return {url:'/journal.html?scrollTo='+encodeURIComponent(e.id||'post-'+i),title:e.date+' · '+e.body.split('\n')[0],text:e.date+' '+e.body};});render();}).catch(function(){});
   }
   menu.addEventListener('click',function(e){var b=e.target.closest('button');if(b&&b.getAttribute('aria-label')==='search'&&!document.getElementById('siteSearch')){e.preventDefault();e.stopImmediatePropagation();openSearch();SiteWidgets.menu(false);}},true);
   // Touch and pen drawing use the same page canvas as the desktop tools.

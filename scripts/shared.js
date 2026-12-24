@@ -242,7 +242,7 @@ function scrollToFirstHighlight() {
         p.text = doc.body.textContent.replace(/\s+/g, ' ').toLowerCase();
       }).catch(function() { p.text = ''; });
     });
-    tasks.push(fetch('journal.json').then(function(r) { return r.json(); }).then(function(data) {
+    tasks.push(fetch('/journal.json?v=20261224-29',{cache:'no-cache'}).then(function(r) { return r.json(); }).then(function(data) {
       var journal = pages.find(function(p) { return p.url === 'journal.html'; });
       if (journal && data.entries) {
         var blogText = data.entries.map(function(e) {

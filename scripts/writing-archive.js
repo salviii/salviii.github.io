@@ -1,7 +1,7 @@
 /* Shared homepage/archive-popup renderer. */
 (function(){
   'use strict';
-  var ready=fetch('/journal.json').then(function(r){if(!r.ok)throw new Error('Archive unavailable');return r.json();});
+  var ready=fetch('/journal.json?v=20261224-29',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('Archive unavailable');return r.json();});
   function mount(el){
     if(!el||el.dataset.archiveReady)return;el.dataset.archiveReady='true';
     var body=el.querySelector('.archive-body'),count=el.querySelector('.archive-count');if(!body)return;
