@@ -1,5 +1,15 @@
 [
   {
+    "id": "7f92005ff1e12417069efa9458c77c816f0312db",
+    "date": "2026-12-24T22:17:29Z",
+    "title": "Update site feeds and changelog history",
+    "files": [
+      "data/change-history.json",
+      "feed.xml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/7f92005ff1e12417069efa9458c77c816f0312db"
+  },
+  {
     "id": "566a550e2d10f81910638402750915101be1041f",
     "date": "2026-12-24T17:16:54-05:00",
     "title": "Finish mobile window sizing and update release notes",

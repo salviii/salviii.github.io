@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-24-photo-viewer-bounds",
+    "date": "2026-12-24",
+    "status": "Published",
+    "title": "Keep photo viewers inside the screen",
+    "groups": [
+      {
+        "title": "Photo viewer positioning",
+        "changes": [
+          "Kept centered photo viewers in viewport coordinates instead of applying their centering offset twice.",
+          "Preserved centering for maximized phone windows, with image sizes bounded to the space below navigation.",
+          "Art images now use the shared open-window lifecycle. Refreshed shared window asset versions across all pages."
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-24-journal-home-gallery",
     "date": "2026-12-24",
     "status": "Published",

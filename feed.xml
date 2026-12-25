@@ -40,6 +40,14 @@
       <category>site change</category>
     </item>
     <item>
+      <title>Keep photo viewers inside the screen</title>
+      <link>https://salvi.world/changelog/#2026-12-24-photo-viewer-bounds</link>
+      <description>&lt;h3&gt;Photo viewer positioning&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Kept centered photo viewers in viewport coordinates instead of applying their centering offset twice.&lt;/li&gt;&lt;li&gt;Preserved centering for maximized phone windows, with image sizes bounded to the space below navigation.&lt;/li&gt;&lt;li&gt;Art images now use the shared open-window lifecycle. Refreshed shared window asset versions across all pages.&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">salvi:release:2026-12-24-photo-viewer-bounds</guid>
+      <category>site update</category>
+    </item>
+    <item>
       <title>Curated homepage gallery and calmer mobile windows</title>
       <link>https://salvi.world/changelog/#2026-12-24-journal-home-gallery</link>
       <description>&lt;h3&gt;Photo selection&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Replaced the homepage and shared photo-popup selection with 12 visually reviewed journal images: coastal and canyon landscapes, woodland, bamboo, fungi, moss and three drawings. Personal portraits are excluded.&lt;/li&gt;&lt;li&gt;Updated the three preview thumbnails and descriptive image labels. Preserved the three-column expanded view, lazy loading and full-image navigation.&lt;/li&gt;&lt;li&gt;Stored the explicit selection in data/home-gallery.json with source journal post IDs.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Mobile windows&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Homepage floating photos, clock, artwork and notepad start closed on phone widths. Open them through the centered + menu.&lt;/li&gt;&lt;li&gt;Phone utility windows use consistent full-width sheets below navigation, with internal scrolling and one active utility at a time. Audio is tucked instead of stopped when another window opens.&lt;/li&gt;&lt;li&gt;Photo viewers temporarily hide their parent gallery and restore it when closed. Removed duplicate homepage photo-viewer activation.&lt;/li&gt;&lt;/ul&gt;</description>

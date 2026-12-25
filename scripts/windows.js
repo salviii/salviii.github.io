@@ -21,6 +21,9 @@
   function clamp(el) {
     if (el && window.SiteLab && SiteLab.contains(el)) return;
     if (!el || el.classList.contains('window-maximized') || !el.getClientRects().length) return;
+    // Centered image viewers stay in CSS viewport coordinates. Writing their
+    // transformed bounding rect back to left/top applies the offset twice.
+    if (el.classList.contains('lightbox') && !el.classList.contains('window-positioned')) return;
     var position=getComputedStyle(el).position;if(position!=='fixed'&&position!=='absolute')return;
     el.classList.add('floating-window');
     var safeTop=(innerWidth<=600?12:16)+innerHeight*.03+72, r=el.getBoundingClientRect();
