@@ -23,11 +23,11 @@
 #siteCloset .closet-stamps span { margin:0 5px 0 0;opacity:.6; }
 #siteCloset .closet-status { flex:0 0 auto;margin:0;padding:10px 14px;border-top:1px solid #b7b3a940;font:10px/1.4 monospace;text-align:left; }
 #siteCloset .closet-actions { margin-top:auto; }
-.home-closet { display:flex;align-items:center;justify-content:center;gap:25px;width:min(600px,calc(100% - 40px));margin:55px auto 30px; }
-.home-closet model-viewer { width:170px;height:240px;min-width:140px;max-width:none;margin:0;background:transparent; }
-.home-closet p { margin:0 0 10px;text-align:left;font:12px/1.6 monospace; }
-.home-closet button { font:12px monospace;padding:12px 16px;border:1px solid #b7b3a9;border-radius:8px;background:#fffdf6;color:#262626;cursor:pointer; }
-.home-closet button:hover { background:var(--accent);color:var(--accent-text); }
+.closet-entry { display:flex;align-items:center;justify-content:center;gap:25px;width:min(600px,calc(100% - 40px));margin:55px auto 30px; }
+.closet-entry model-viewer { width:170px;height:240px;min-width:140px;max-width:none;margin:0;background:transparent; }
+.closet-entry p { margin:0 0 10px;text-align:left;font:12px/1.6 monospace; }
+.closet-entry button { font:12px monospace;padding:12px 16px;border:1px solid #b7b3a9;border-radius:8px;background:#fffdf6;color:#262626;cursor:pointer; }
+.closet-entry button:hover { background:var(--accent);color:var(--accent-text); }
 body.night #siteCloset .closet-stage { background:radial-gradient(ellipse at 50% 88%,#b9b4a420,transparent 45%),#302f2b; }
 body.night #siteCloset .closet-view-tools button { background:#262626e8;color:#fffdf6; }
 @media(max-width:600px){
@@ -35,5 +35,5 @@ body.night #siteCloset .closet-view-tools button { background:#262626e8;color:#f
  #siteCloset .closet-stage { height:280px;min-height:280px; }
  #siteCloset .closet-controls { overflow:visible;padding:14px; }
  #siteCloset .closet-status { font-size:10px; }
- .home-closet { gap:14px; }.home-closet model-viewer{width:140px;height:200px;}
+ .closet-entry { gap:14px; }.closet-entry model-viewer{width:140px;height:200px;}
 }

@@ -40,6 +40,14 @@
       <category>site change</category>
     </item>
     <item>
+      <title>Moved the character closet to Slash Overpower</title>
+      <link>https://salvi.world/changelog/#2026-12-26-closet-project-location</link>
+      <description>&lt;h3&gt;Closet placement&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Moved the small live character and open-closet section from the homepage to the end of the Slash Overpower project gallery.&lt;/li&gt;&lt;li&gt;Kept the closet popup available through the shared + menu.&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">salvi:release:2026-12-26-closet-project-location</guid>
+      <category>site update</category>
+    </item>
+    <item>
       <title>A playable character closet and final Overpower sequencing</title>
       <link>https://salvi.world/changelog/#2026-12-26-character-closet</link>
       <description>&lt;h3&gt;Character closet&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Added a small live 3D character near the homepage footer and a closet popup in the shared + menu. The same outfit stays available while browsing pages.&lt;/li&gt;&lt;li&gt;Visitors can rotate the character and paint directly on the shirt, under sleeves and shorts. Added fabric and ink colors, brush sizing, eraser, per-piece undo/redo, clear, reset, Slash presets and sun/robber stamps.&lt;/li&gt;&lt;li&gt;Added PNG character export. Tuck and close pause animation; the popup fits phone widths and supports maximize/restore.&lt;/li&gt;&lt;li&gt;Created a separate UV-mapped copy of the existing model. Skin, hair, eyes, shoes, rig and animation remain unchanged; no face or skin painting is enabled.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Slash Overpower&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Kept the POWER shirt and blue sun hoodie near the top, with the robber drawing in the fourth featured position. Moved the typography shirt and Ride or Die shirt to the end, with Ride or Die last.&lt;/li&gt;&lt;li&gt;Retained the full-width apparel boards and compact later grid. All 27 original project images remain available.&lt;/li&gt;&lt;/ul&gt;</description>

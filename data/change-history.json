@@ -1,5 +1,15 @@
 [
   {
+    "id": "3d7cbb8bcc27efd989fa014c9984b860edc27cd6",
+    "date": "2026-12-26T20:42:07Z",
+    "title": "Update site feeds and changelog history",
+    "files": [
+      "data/change-history.json",
+      "feed.xml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/3d7cbb8bcc27efd989fa014c9984b860edc27cd6"
+  },
+  {
     "id": "6d72c295af60bffa452f02d5c617df0f47e19576",
     "date": "2026-12-26T20:25:19Z",
     "title": "Update site feeds and changelog history",

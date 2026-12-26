@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-26-closet-project-location",
+    "date": "2026-12-26",
+    "status": "Published",
+    "title": "Moved the character closet to Slash Overpower",
+    "groups": [
+      {
+        "title": "Closet placement",
+        "changes": [
+          "Moved the small live character and open-closet section from the homepage to the end of the Slash Overpower project gallery.",
+          "Kept the closet popup available through the shared + menu."
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-26-character-closet",
     "date": "2026-12-26",
     "status": "Published",
