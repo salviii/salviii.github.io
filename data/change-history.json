@@ -1,5 +1,15 @@
 [
   {
+    "id": "6d72c295af60bffa452f02d5c617df0f47e19576",
+    "date": "2026-12-26T20:25:19Z",
+    "title": "Update site feeds and changelog history",
+    "files": [
+      "data/change-history.json",
+      "feed.xml"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/6d72c295af60bffa452f02d5c617df0f47e19576"
+  },
+  {
     "id": "8961391cf3d4e5fb8da3e21516f0581fd030c0a7",
     "date": "2026-12-26T15:24:36-05:00",
     "title": "Feature Overpower garments and enlarge opening images",

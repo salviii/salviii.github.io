@@ -1,7 +1,31 @@
 [
   {
+    "id": "2026-12-26-character-closet",
+    "date": "2026-12-26",
+    "status": "Published",
+    "title": "A playable character closet and final Overpower sequencing",
+    "groups": [
+      {
+        "title": "Character closet",
+        "changes": [
+          "Added a small live 3D character near the homepage footer and a closet popup in the shared + menu. The same outfit stays available while browsing pages.",
+          "Visitors can rotate the character and paint directly on the shirt, under sleeves and shorts. Added fabric and ink colors, brush sizing, eraser, per-piece undo/redo, clear, reset, Slash presets and sun/robber stamps.",
+          "Added PNG character export. Tuck and close pause animation; the popup fits phone widths and supports maximize/restore.",
+          "Created a separate UV-mapped copy of the existing model. Skin, hair, eyes, shoes, rig and animation remain unchanged; no face or skin painting is enabled."
+        ]
+      },
+      {
+        "title": "Slash Overpower",
+        "changes": [
+          "Kept the POWER shirt and blue sun hoodie near the top, with the robber drawing in the fourth featured position. Moved the typography shirt and Ride or Die shirt to the end, with Ride or Die last.",
+          "Retained the full-width apparel boards and compact later grid. All 27 original project images remain available."
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-24-image-loading-effects-projects",
-    "date": "2026-12-24",
+    "date": "2026-12-26",
     "status": "Published",
     "title": "Pixel image previews, lighter effects and a denser Overpower gallery",
     "groups": [

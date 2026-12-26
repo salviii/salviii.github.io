@@ -560,8 +560,8 @@
           "tag": "img",
           "attrs": {
             "loading": "lazy",
-            "src": "/assets/slashovepower/a617f5be-1908-4bae-b447-895d31d07795.jpg",
-            "alt": "Slash Overpower"
+            "src": "/assets/slashovepower/3f7ee362-3374-49ba-8c79-dcf948300e23.png",
+            "alt": "Hand-drawn robber carrying a money bag"
           },
           "layout": "large"
         },
@@ -569,8 +569,8 @@
           "tag": "img",
           "attrs": {
             "loading": "lazy",
-            "src": "/assets/slashovepower/3f7ee362-3374-49ba-8c79-dcf948300e23.png",
-            "alt": "Slash Overpower"
+            "src": "/assets/slashovepower/runningman.png",
+            "alt": "White robber graphic T-shirt"
           }
         },
         {
@@ -701,14 +701,6 @@
           "tag": "img",
           "attrs": {
             "loading": "lazy",
-            "src": "/assets/slashovepower/runningman.png",
-            "alt": "Slash Overpower"
-          }
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
             "src": "/assets/slashovepower/kissme.png",
             "alt": "Slash Overpower"
           }
@@ -760,6 +752,14 @@
             "loading": "lazy",
             "src": "/assets/slashovepower/c6812cb6-88f4-40af-8f11-7b7a8cba19da.jpg",
             "alt": "Slash Overpower"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/a617f5be-1908-4bae-b447-895d31d07795.jpg",
+            "alt": "Ride or Die graphic T-shirt"
           }
         }
       ],

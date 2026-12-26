@@ -1,0 +1,39 @@
+#siteCloset { position:fixed;left:calc(50% - 380px);top:var(--window-safe-top);width:min(760px,calc(100vw - 24px));height:min(610px,var(--window-available-height));display:flex;flex-direction:column;overflow:hidden; }
+#siteCloset .closet-layout { display:grid;grid-template-columns:minmax(0,1.1fr) minmax(250px,1fr);flex:1;min-height:0;margin:0; }
+#siteCloset .closet-stage { position:relative;min-width:0;min-height:260px;margin:0;background:radial-gradient(ellipse at 50% 88%,#b9b4a430,transparent 45%),#eeebe3;overflow:hidden; }
+#siteCloset model-viewer { display:block;width:100%;height:100%;min-height:260px;margin:0;padding:0;max-width:none;background:none;touch-action:none; }
+#siteCloset[data-mode=draw] model-viewer { cursor:crosshair; }
+#siteCloset .closet-level { position:absolute;left:14px;top:14px;z-index:1;font:10px/1.4 monospace;letter-spacing:.12em;opacity:.5;pointer-events:none;margin:0; }
+#siteCloset button:not(.win-dot) { margin:0;padding:8px 9px;border:1px solid #b7b3a970;border-radius:6px;background:transparent;color:inherit;font:11px/1.2 monospace;cursor:pointer;min-height:34px; }
+#siteCloset button:not(.win-dot):hover,#siteCloset button[aria-pressed=true] { background:var(--accent,#262626);color:var(--accent-text,#fffdf6);border-color:var(--accent,#262626); }
+#siteCloset .closet-view-tools { position:absolute;bottom:12px;left:12px;right:12px;display:flex;justify-content:center;gap:6px;margin:0; }
+#siteCloset .closet-view-tools button { background:#fffdf6e8; }
+#siteCloset .closet-view-tools button[aria-pressed=true] { background:var(--accent);color:var(--accent-text); }
+#siteCloset .closet-controls { display:flex;flex-direction:column;gap:12px;min-width:0;margin:0;padding:18px;border:0;overflow:auto;font:11px/1.5 monospace;text-align:left; }
+#siteCloset legend { float:left;width:100%;padding:0;margin:0 0 4px;font:600 13px monospace; }
+#siteCloset label { display:flex;gap:10px;align-items:center;justify-content:space-between;margin:0;text-align:left;font:inherit; }
+#siteCloset .closet-parts,#siteCloset .closet-tools,#siteCloset .closet-actions,#siteCloset .closet-presets { display:flex;gap:5px;flex-wrap:wrap;margin:0; }
+#siteCloset .closet-parts button { flex:1; }
+#siteCloset .closet-brush-row { display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px; }
+#siteCloset input[type=color] { width:34px;height:30px;border:0;padding:0;background:transparent;cursor:pointer;margin:0; }
+#siteCloset input[type=range] { width:100%;min-width:0;padding:0;margin:0;accent-color:var(--accent); }
+#siteCloset .closet-swatches { display:flex;gap:7px;flex-wrap:wrap;margin:0; }
+#siteCloset .closet-swatches button { background:var(--swatch);width:26px;height:26px;min-height:26px;border:1px solid #b7b3a9;padding:0;border-radius:50%; }
+#siteCloset .closet-stamps { display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0; }
+#siteCloset .closet-stamps span { margin:0 5px 0 0;opacity:.6; }
+#siteCloset .closet-status { flex:0 0 auto;margin:0;padding:10px 14px;border-top:1px solid #b7b3a940;font:10px/1.4 monospace;text-align:left; }
+#siteCloset .closet-actions { margin-top:auto; }
+.home-closet { display:flex;align-items:center;justify-content:center;gap:25px;width:min(600px,calc(100% - 40px));margin:55px auto 30px; }
+.home-closet model-viewer { width:170px;height:240px;min-width:140px;max-width:none;margin:0;background:transparent; }
+.home-closet p { margin:0 0 10px;text-align:left;font:12px/1.6 monospace; }
+.home-closet button { font:12px monospace;padding:12px 16px;border:1px solid #b7b3a9;border-radius:8px;background:#fffdf6;color:#262626;cursor:pointer; }
+.home-closet button:hover { background:var(--accent);color:var(--accent-text); }
+body.night #siteCloset .closet-stage { background:radial-gradient(ellipse at 50% 88%,#b9b4a420,transparent 45%),#302f2b; }
+body.night #siteCloset .closet-view-tools button { background:#262626e8;color:#fffdf6; }
+@media(max-width:600px){
+ #siteCloset .closet-layout { grid-template-columns:minmax(0,1fr);overflow:auto;flex:1 1 auto; }
+ #siteCloset .closet-stage { height:280px;min-height:280px; }
+ #siteCloset .closet-controls { overflow:visible;padding:14px; }
+ #siteCloset .closet-status { font-size:10px; }
+ .home-closet { gap:14px; }.home-closet model-viewer{width:140px;height:200px;}
+}
