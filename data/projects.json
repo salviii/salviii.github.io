@@ -534,15 +534,27 @@
             "loading": "lazy",
             "src": "/assets/slashovepower/Untitled-1.png",
             "alt": "Slash Overpower"
-          }
+          },
+          "layout": "large"
         },
         {
           "tag": "img",
           "attrs": {
             "loading": "lazy",
-            "src": "/assets/slashovepower/c6812cb6-88f4-40af-8f11-7b7a8cba19da.jpg",
-            "alt": "Slash Overpower"
-          }
+            "src": "/assets/slashovepower/KISSPOWER.png",
+            "alt": "POWER T-shirt with planet Earth graphic"
+          },
+          "layout": "large"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/sunnysideMOCKUP.png",
+            "alt": "Blue tie-dye hoodie with yellow sun graphic"
+          },
+          "preview": "/assets/project-previews/023.png",
+          "layout": "large"
         },
         {
           "tag": "img",
@@ -550,7 +562,8 @@
             "loading": "lazy",
             "src": "/assets/slashovepower/a617f5be-1908-4bae-b447-895d31d07795.jpg",
             "alt": "Slash Overpower"
-          }
+          },
+          "layout": "large"
         },
         {
           "tag": "img",
@@ -567,7 +580,8 @@
             "src": "/assets/slashovepower/imgi_12_Screenshot-157.png",
             "alt": "Slash Overpower"
           },
-          "preview": "/assets/project-previews/031.jpg"
+          "preview": "/assets/project-previews/031.jpg",
+          "layout": "wide"
         },
         {
           "tag": "img",
@@ -576,7 +590,8 @@
             "src": "/assets/slashovepower/imgi_10_Screenshot-156.png",
             "alt": "Slash Overpower"
           },
-          "preview": "/assets/project-previews/030.jpg"
+          "preview": "/assets/project-previews/030.jpg",
+          "layout": "wide"
         },
         {
           "tag": "img",
@@ -660,15 +675,6 @@
           "tag": "img",
           "attrs": {
             "loading": "lazy",
-            "src": "/assets/slashovepower/sunnysideMOCKUP.png",
-            "alt": "Slash Overpower mockup"
-          },
-          "preview": "/assets/project-previews/023.png"
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
             "src": "/assets/slashovepower/hurakan-id2.png",
             "alt": "Hurakan identity"
           },
@@ -736,14 +742,6 @@
           "tag": "img",
           "attrs": {
             "loading": "lazy",
-            "src": "/assets/slashovepower/KISSPOWER.png",
-            "alt": "Slash Overpower"
-          }
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
             "src": "/assets/slashovepower/overpowerBOXlogo.png",
             "alt": "Slash Overpower"
           }
@@ -755,6 +753,14 @@
             "alt": "Slash Overpower logo"
           },
           "preview": "/assets/project-previews/018.png"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/c6812cb6-88f4-40af-8f11-7b7a8cba19da.jpg",
+            "alt": "Slash Overpower"
+          }
         }
       ],
       "credits": [],
