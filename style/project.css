@@ -102,3 +102,11 @@ body.night.project-page { background: #20201e; color: #eeeae2; }
 .project-source-card img { display:block;width:100%;max-height:75dvh;object-fit:contain; }
 .project-source-card > span { position:absolute;bottom:18px;right:18px;display:grid;place-items:center;width:48px;height:48px;border:1px solid #b7b3a9;border-radius:50%;background:#fffdf6;color:#262626;font:28px monospace; }
 .project-source-card:hover > span { background:var(--accent);color:var(--accent-text); }
+
+/* Slash Overpower: a compact contact sheet, with full artwork available on click. */
+.project-slashoverpower .project-sequence { grid-template-columns:repeat(4,minmax(0,1fr));gap:12px; }
+.project-slashoverpower .project-sequence > .project-visual { grid-column:auto; }
+.project-slashoverpower .project-image-link { aspect-ratio:1;padding:10px;min-height:0; }
+.project-slashoverpower .project-image-link img { width:100%;height:100%;max-height:100%;object-fit:contain; }
+@media(max-width:1000px){.project-slashoverpower .project-sequence{grid-template-columns:repeat(3,minmax(0,1fr));}}
+@media(max-width:700px){.project-slashoverpower .project-sequence{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}.project-slashoverpower .project-image-link{padding:6px;}}

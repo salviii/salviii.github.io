@@ -531,16 +531,67 @@
         {
           "tag": "img",
           "attrs": {
-            "src": "/assets/slashovepower/3dlogo.png",
-            "alt": "Slash Overpower logo"
+            "loading": "lazy",
+            "src": "/assets/slashovepower/Untitled-1.png",
+            "alt": "Slash Overpower"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/c6812cb6-88f4-40af-8f11-7b7a8cba19da.jpg",
+            "alt": "Slash Overpower"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/a617f5be-1908-4bae-b447-895d31d07795.jpg",
+            "alt": "Slash Overpower"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/3f7ee362-3374-49ba-8c79-dcf948300e23.png",
+            "alt": "Slash Overpower"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/imgi_12_Screenshot-157.png",
+            "alt": "Slash Overpower"
           },
-          "preview": "/assets/project-previews/018.png"
+          "preview": "/assets/project-previews/031.jpg"
         },
         {
           "tag": "img",
           "attrs": {
             "loading": "lazy",
-            "src": "/assets/slashovepower/overpowerBOXlogo.png",
+            "src": "/assets/slashovepower/imgi_10_Screenshot-156.png",
+            "alt": "Slash Overpower"
+          },
+          "preview": "/assets/project-previews/030.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/drawn 3d alien car.png",
+            "alt": "Slash Overpower"
+          },
+          "preview": "/assets/project-previews/029.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/oopppp.png",
             "alt": "Slash Overpower"
           }
         },
@@ -548,7 +599,7 @@
           "tag": "img",
           "attrs": {
             "loading": "lazy",
-            "src": "/assets/slashovepower/KISSPOWER.png",
+            "src": "/assets/slashovepower/liarliar.png",
             "alt": "Slash Overpower"
           }
         },
@@ -556,7 +607,111 @@
           "tag": "img",
           "attrs": {
             "loading": "lazy",
-            "src": "/assets/slashovepower/evilPOWER.png",
+            "src": "/assets/slashovepower/op2.jpg",
+            "alt": "Slash Overpower"
+          },
+          "preview": "/assets/project-previews/028.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/capblank.png",
+            "alt": "Slash Overpower cap"
+          },
+          "preview": "/assets/project-previews/027.png"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/playlist-cover-1.png",
+            "alt": "Slash Overpower playlist cover"
+          },
+          "preview": "/assets/project-previews/026.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/instapost.png",
+            "alt": "Slash Overpower instagram post"
+          },
+          "preview": "/assets/project-previews/025.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/dennisREDBORDER.png",
+            "alt": "Slash Overpower"
+          },
+          "preview": "/assets/project-previews/024.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/aleinstore.png",
+            "alt": "Slash Overpower store"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/sunnysideMOCKUP.png",
+            "alt": "Slash Overpower mockup"
+          },
+          "preview": "/assets/project-previews/023.png"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/hurakan-id2.png",
+            "alt": "Hurakan identity"
+          },
+          "preview": "/assets/project-previews/022.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/hurakan-id.png",
+            "alt": "Hurakan identity"
+          },
+          "preview": "/assets/project-previews/021.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "src": "/assets/slashovepower/retroADforWEBSITE.jpg",
+            "alt": "Slash Overpower retro ad"
+          },
+          "preview": "/assets/project-previews/020.jpg"
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/runningman.png",
+            "alt": "Slash Overpower"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/kissme.png",
+            "alt": "Slash Overpower"
+          }
+        },
+        {
+          "tag": "img",
+          "attrs": {
+            "loading": "lazy",
+            "src": "/assets/slashovepower/opskull.png",
             "alt": "Slash Overpower"
           }
         },
@@ -573,7 +728,7 @@
           "tag": "img",
           "attrs": {
             "loading": "lazy",
-            "src": "/assets/slashovepower/opskull.png",
+            "src": "/assets/slashovepower/evilPOWER.png",
             "alt": "Slash Overpower"
           }
         },
@@ -581,7 +736,7 @@
           "tag": "img",
           "attrs": {
             "loading": "lazy",
-            "src": "/assets/slashovepower/kissme.png",
+            "src": "/assets/slashovepower/KISSPOWER.png",
             "alt": "Slash Overpower"
           }
         },
@@ -589,172 +744,17 @@
           "tag": "img",
           "attrs": {
             "loading": "lazy",
-            "src": "/assets/slashovepower/runningman.png",
+            "src": "/assets/slashovepower/overpowerBOXlogo.png",
             "alt": "Slash Overpower"
           }
         },
         {
           "tag": "img",
           "attrs": {
-            "src": "/assets/slashovepower/retroADforWEBSITE.jpg",
-            "alt": "Slash Overpower retro ad"
+            "src": "/assets/slashovepower/3dlogo.png",
+            "alt": "Slash Overpower logo"
           },
-          "preview": "/assets/project-previews/020.jpg"
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
-            "src": "/assets/slashovepower/hurakan-id.png",
-            "alt": "Hurakan identity"
-          },
-          "preview": "/assets/project-previews/021.jpg"
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
-            "src": "/assets/slashovepower/hurakan-id2.png",
-            "alt": "Hurakan identity"
-          },
-          "preview": "/assets/project-previews/022.jpg"
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
-            "src": "/assets/slashovepower/sunnysideMOCKUP.png",
-            "alt": "Slash Overpower mockup"
-          },
-          "preview": "/assets/project-previews/023.png"
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
-            "src": "/assets/slashovepower/aleinstore.png",
-            "alt": "Slash Overpower store"
-          }
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
-            "src": "/assets/slashovepower/dennisREDBORDER.png",
-            "alt": "Slash Overpower"
-          },
-          "preview": "/assets/project-previews/024.jpg"
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
-            "src": "/assets/slashovepower/instapost.png",
-            "alt": "Slash Overpower instagram post"
-          },
-          "preview": "/assets/project-previews/025.jpg"
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
-            "src": "/assets/slashovepower/playlist-cover-1.png",
-            "alt": "Slash Overpower playlist cover"
-          },
-          "preview": "/assets/project-previews/026.jpg"
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
-            "src": "/assets/slashovepower/capblank.png",
-            "alt": "Slash Overpower cap"
-          },
-          "preview": "/assets/project-previews/027.png"
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
-            "src": "/assets/slashovepower/op2.jpg",
-            "alt": "Slash Overpower"
-          },
-          "preview": "/assets/project-previews/028.jpg"
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
-            "src": "/assets/slashovepower/liarliar.png",
-            "alt": "Slash Overpower"
-          }
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
-            "src": "/assets/slashovepower/oopppp.png",
-            "alt": "Slash Overpower"
-          }
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
-            "src": "/assets/slashovepower/drawn 3d alien car.png",
-            "alt": "Slash Overpower"
-          },
-          "preview": "/assets/project-previews/029.jpg"
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
-            "src": "/assets/slashovepower/imgi_10_Screenshot-156.png",
-            "alt": "Slash Overpower"
-          },
-          "preview": "/assets/project-previews/030.jpg"
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
-            "src": "/assets/slashovepower/imgi_12_Screenshot-157.png",
-            "alt": "Slash Overpower"
-          },
-          "preview": "/assets/project-previews/031.jpg"
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
-            "src": "/assets/slashovepower/3f7ee362-3374-49ba-8c79-dcf948300e23.png",
-            "alt": "Slash Overpower"
-          }
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
-            "src": "/assets/slashovepower/a617f5be-1908-4bae-b447-895d31d07795.jpg",
-            "alt": "Slash Overpower"
-          }
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
-            "src": "/assets/slashovepower/c6812cb6-88f4-40af-8f11-7b7a8cba19da.jpg",
-            "alt": "Slash Overpower"
-          }
-        },
-        {
-          "tag": "img",
-          "attrs": {
-            "loading": "lazy",
-            "src": "/assets/slashovepower/Untitled-1.png",
-            "alt": "Slash Overpower"
-          }
+          "preview": "/assets/project-previews/018.png"
         }
       ],
       "credits": [],

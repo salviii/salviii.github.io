@@ -1,19 +1,21 @@
 """Build the visual-first case-study pages from the existing project inventory."""
 from pathlib import Path
 from html import escape
-import json,re
+import json,re,argparse
 ROOT=Path(__file__).resolve().parents[1]
 def attrs(values):return ''.join(' '+k+('="'+escape(str(v),quote=True)+'"' if v is not None else '') for k,v in values.items())
-def build():
+def build(slug=None):
  data=json.loads((ROOT/'data/projects.json').read_text())['projects']
  index=[p for p in data if p['slug']!='animation']
- for n,project in enumerate(data):
+ selected=[p for p in data if slug is None or p["slug"]==slug]
+ if not selected:raise ValueError("Unknown project: "+str(slug))
+ for n,project in enumerate(selected):
   title=project['title'];slug=project['slug'];role=project['discipline'];paragraphs=project['paragraphs'];route=project['route']
   description=re.sub('<[^>]+>','',paragraphs[0]) if paragraphs else title+' — '+role
   extra=''
   if project.get('interactive'):extra='<link rel="stylesheet" href="/style/project-'+project['interactive']+'.css?v=20261223-5">'
   model='<script type="module" src="/scripts/model-viewer.min.js?v=20261220-4"></script>' if any(m['tag']=='model-viewer' for m in project['media']) else ''
-  head=f'''<!doctype html><html lang="en"><head><script src="/scripts/site-bootstrap.js?v=20261224-11"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} — salvi.world</title><meta name="description" content="{escape(description[:180],quote=True)}"><link rel="canonical" href="https://salvi.world{route}"><meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:type" content="website"><link rel="icon" href="/assets/favicon-sun.png"><link rel="stylesheet" href="/style/main.css?v=20261220-4"><link rel="stylesheet" href="/style/site-nav.css?v=20261224-10"><link rel="stylesheet" href="/style/windows.css?v=20261224-34"><link rel="stylesheet" href="/style/slash-reader.css?v=20261220-4"><link rel="stylesheet" href="/style/video-library.css?v=20261224-2">{extra}<link rel="stylesheet" href="/style/project.css?v=20261224-3"><link rel="stylesheet" href="/style/footer.css?v=20261224-1"><link rel="alternate" type="application/rss+xml" title="Journal" href="/journal.xml"><script src="/scripts/site-theme.js?v=20261223-1"></script>{model}<link rel="stylesheet" href="/style/frames.css?v=20261224-25"><link rel="stylesheet" href="/style/motion.css?v=20261224-23"></head>'''
+  head=f'''<!doctype html><html lang="en"><head><script src="/scripts/site-bootstrap.js?v=20261224-11"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} — salvi.world</title><meta name="description" content="{escape(description[:180],quote=True)}"><link rel="canonical" href="https://salvi.world{route}"><meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:type" content="website"><link rel="icon" href="/assets/favicon-sun.png"><link rel="stylesheet" href="/style/main.css?v=20261220-4"><link rel="stylesheet" href="/style/site-nav.css?v=20261224-10"><link rel="stylesheet" href="/style/windows.css?v=20261224-34"><link rel="stylesheet" href="/style/slash-reader.css?v=20261220-4"><link rel="stylesheet" href="/style/video-library.css?v=20261224-2">{extra}<link rel="stylesheet" href="/style/project.css?v=20261224-35"><link rel="stylesheet" href="/style/footer.css?v=20261224-1"><link rel="alternate" type="application/rss+xml" title="Journal" href="/journal.xml"><script src="/scripts/site-theme.js?v=20261223-1"></script>{model}<link rel="stylesheet" href="/style/frames.css?v=20261224-25"><link rel="stylesheet" href="/style/motion.css?v=20261224-23"><link rel="stylesheet" href="/style/image-loading.css?v=20261224-35"><script defer src="/scripts/image-loading.js?v=20261224-35"></script></head>'''
   context=''.join(paragraphs)
   external=project.get('external');links=''
   if external:links='<a href="'+escape(external['url'],quote=True)+'" '+('download' if external.get('download') else 'target="_blank" rel="noopener"')+'>'+escape(external['label'])+'</a>'
@@ -43,5 +45,6 @@ def build():
 <script src="/scripts/windows.js?v=20261224-34"></script><script src="/scripts/shared.js?v=20261224-31"></script><script src="/scripts/site-nav.js?v=20261224-19"></script><script src="/scripts/site-bridge.js?v=20261224-3"></script><script src="/scripts/slash-reader.js?v=20261220-4"></script><script src="/scripts/writing-archive.js?v=20261224-29"></script><script src="/scripts/widget-library.js?v=20261224-31"></script><script src="/scripts/art-library.js?v=20261224-25"></script><script src="/scripts/video-library.js?v=20261224-25"></script><script src="/scripts/project.js?v=20261223-5"></script>'''
   if slug=='slash':body+='<script src="/scripts/slash-project.js?v=20261223-5"></script>'
   destination=ROOT/route.lstrip('/');destination.parent.mkdir(parents=True,exist_ok=True);destination.write_text(head+body+'<script src="/scripts/gallery-focus.js?v=20261224-26"></script></body></html>')
- print('Built',len(data),'visual-first project pages.')
-if __name__=='__main__':build()
+ print('Built',len(selected),'visual-first project pages.')
+if __name__=='__main__':
+ parser=argparse.ArgumentParser();parser.add_argument('--project');build(parser.parse_args().project)

@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-24-image-loading-effects-projects",
+    "date": "2026-12-24",
+    "status": "Published",
+    "title": "Pixel image previews, lighter effects and a denser Overpower gallery",
+    "groups": [
+      {
+        "title": "Image loading",
+        "changes": [
+          "Extended Journal-style coarse pixel previews to local raster images across the site, including galleries, project pages and floating windows. Added 235 tiny previews alongside the existing 429 Journal previews.",
+          "Preserved original image URLs for links and viewers. Full images decode before previews clear; animated GIFs and scroll-scrubbed artwork keep their original playback."
+        ]
+      },
+      {
+        "title": "Visual effects",
+        "changes": [
+          "Simplified the panel to Pixel, Blur and Halftone. Halftone uses warm paper and ink dots.",
+          "Removed the complex ASCII, melting and turbulence-based filters. Pixel and halftone slider changes settle after dragging, cache sampling cells, and use fewer sampling sizes. Blur uses a smaller radius.",
+          "Effects remain off after refresh; reset and closing the panel clear them immediately, with grain above the page."
+        ]
+      },
+      {
+        "title": "Project navigation and layout",
+        "changes": [
+          "Linked the homepage Overpower tile to its project page. Audited 40 active pages, 905 internal links and 36 project tiles.",
+          "Reversed all 27 Slash Overpower visuals and replaced wide hero rows with a compact contact sheet: four columns on desktop, three on tablet and two on phone. Full artwork remains available on click."
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-24-photo-viewer-bounds",
     "date": "2026-12-24",
     "status": "Published",

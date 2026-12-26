@@ -1,0 +1,9 @@
+/* Keep the same coarse-to-clear reveal as Journal without replacing src URLs. */
+img.site-image-pixelated {
+ content:var(--site-image-preview,normal)!important;
+ image-rendering:pixelated!important;
+ background:repeating-conic-gradient(#c0bda9 0 25%,#a4b2a0 0 50%) 0 0/24px 24px;
+}
+img.site-image-ready { animation:siteImageClarify .28s ease-out; }
+@keyframes siteImageClarify { from { filter:blur(1px);opacity:.88; } to { filter:none;opacity:1; } }
+@media(prefers-reduced-motion:reduce){img.site-image-ready{animation:none;}}
