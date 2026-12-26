@@ -20,6 +20,22 @@
     "url": "https://github.com/salviii/salviii.github.io/commit/6d72c295af60bffa452f02d5c617df0f47e19576"
   },
   {
+    "id": "4dd2313d17492621818dda20c603850247cb93fe",
+    "date": "2026-12-26T16:01:39-05:00",
+    "title": "Move the character closet from home to Slash Overpower",
+    "files": [
+      "data/change-history.json",
+      "data/changelog.json",
+      "docs/pre-push-audit.md",
+      "feed.xml",
+      "index.html",
+      "scripts/build-project-pages.py",
+      "slashoverpower.html",
+      "style/closet.css"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/4dd2313d17492621818dda20c603850247cb93fe"
+  },
+  {
     "id": "f42c89460095d7e08f75e8fd6b283c02d6170e50",
     "date": "2026-12-26T15:41:29-05:00",
     "title": "Add a paintable character closet and finalize Overpower order",
