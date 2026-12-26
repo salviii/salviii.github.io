@@ -6,7 +6,15 @@
     <description>Journal entries, artwork, listening-room additions, and site updates.</description>
     <language>en</language>
     <atom:link href="https://salvi.world/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 20:17:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:24:36 GMT</lastBuildDate>
+    <item>
+      <title>Site change: Feature Overpower garments and enlarge opening images</title>
+      <link>https://salvi.world/changelog/#commit-8961391cf3d4e5fb8da3e21516f0581fd030c0a7</link>
+      <description>&lt;p&gt;Feature Overpower garments and enlarge opening images&lt;/p&gt;&lt;ul&gt;&lt;li&gt;animation.html&lt;/li&gt;&lt;li&gt;bookgarden.html&lt;/li&gt;&lt;li&gt;cgi.html&lt;/li&gt;&lt;li&gt;data/change-history.json&lt;/li&gt;&lt;li&gt;data/changelog.json&lt;/li&gt;&lt;li&gt;data/projects.json&lt;/li&gt;&lt;li&gt;docs/pre-push-audit.md&lt;/li&gt;&lt;li&gt;feed.xml&lt;/li&gt;&lt;li&gt;flighthouse.html&lt;/li&gt;&lt;li&gt;fultonarts.html&lt;/li&gt;&lt;li&gt;garment.html&lt;/li&gt;&lt;li&gt;projects/41-fetty.html&lt;/li&gt;&lt;li&gt;projects/41-split.html&lt;/li&gt;&lt;li&gt;projects/allen-haley-rearview.html&lt;/li&gt;&lt;li&gt;projects/black-and-tan.html&lt;/li&gt;&lt;li&gt;projects/breen-rearview.html&lt;/li&gt;&lt;li&gt;projects/dacey-my-baby.html&lt;/li&gt;&lt;li&gt;projects/em-beihold.html&lt;/li&gt;&lt;li&gt;projects/frex-hoodie-back.html&lt;/li&gt;&lt;li&gt;projects/hoko-hazy.html&lt;/li&gt;&lt;li&gt;projects/imagine-dragons-jbalvin.html&lt;/li&gt;&lt;li&gt;projects/jbalvin-recap.html&lt;/li&gt;&lt;li&gt;projects/kings-of-leon.html&lt;/li&gt;&lt;li&gt;projects/norah-jones.html&lt;/li&gt;&lt;li&gt;projects/prentiss-sky-is-falling.html&lt;/li&gt;&lt;li&gt;projects/renee-rapp-tattoos.html&lt;/li&gt;&lt;li&gt;projects/shotgun-willy.html&lt;/li&gt;&lt;li&gt;scripts/build-project-pages.py&lt;/li&gt;&lt;li&gt;slash.html&lt;/li&gt;&lt;li&gt;slashoverpower.html&lt;/li&gt;&lt;li&gt;sodacan.html&lt;/li&gt;&lt;li&gt;style/project.css&lt;/li&gt;&lt;li&gt;syd.html&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 20:24:36 GMT</pubDate>
+      <guid isPermaLink="false">salvi:commit:8961391cf3d4e5fb8da3e21516f0581fd030c0a7</guid>
+      <category>site change</category>
+    </item>
     <item>
       <title>Site change: Unify image previews, simplify effects and refine Overpower</title>
       <link>https://salvi.world/changelog/#commit-07081b9ead6b9d0b29733841606a109ebf0e31db</link>
