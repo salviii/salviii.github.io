@@ -1,5 +1,14 @@
 [
   {
+    "id": "589d6766c7880bb8bf67d957c253a11eeb2a9563",
+    "date": "2026-12-25T15:50:15Z",
+    "title": "Update public audio library",
+    "files": [
+      "data/change-history.json"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/589d6766c7880bb8bf67d957c253a11eeb2a9563"
+  },
+  {
     "id": "7f92005ff1e12417069efa9458c77c816f0312db",
     "date": "2026-12-24T22:17:29Z",
     "title": "Update site feeds and changelog history",
