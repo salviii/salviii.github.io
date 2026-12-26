@@ -6,7 +6,15 @@
     <description>Journal entries, artwork, listening-room additions, and site updates.</description>
     <language>en</language>
     <atom:link href="https://salvi.world/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 20:24:36 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:41:29 GMT</lastBuildDate>
+    <item>
+      <title>Site change: Add a paintable character closet and finalize Overpower order</title>
+      <link>https://salvi.world/changelog/#commit-f42c89460095d7e08f75e8fd6b283c02d6170e50</link>
+      <description>&lt;p&gt;Add a paintable character closet and finalize Overpower order&lt;/p&gt;&lt;ul&gt;&lt;li&gt;404.html&lt;/li&gt;&lt;li&gt;animation.html&lt;/li&gt;&lt;li&gt;art.html&lt;/li&gt;&lt;li&gt;assets/salva-closet.glb&lt;/li&gt;&lt;li&gt;audio/index.html&lt;/li&gt;&lt;li&gt;bookgarden.html&lt;/li&gt;&lt;li&gt;cgi.html&lt;/li&gt;&lt;li&gt;changelog/index.html&lt;/li&gt;&lt;li&gt;contact.html&lt;/li&gt;&lt;li&gt;data/change-history.json&lt;/li&gt;&lt;li&gt;data/changelog.json&lt;/li&gt;&lt;li&gt;data/projects.json&lt;/li&gt;&lt;li&gt;docs/pre-push-audit.md&lt;/li&gt;&lt;li&gt;feed.xml&lt;/li&gt;&lt;li&gt;flighthouse.html&lt;/li&gt;&lt;li&gt;fultonarts.html&lt;/li&gt;&lt;li&gt;garment.html&lt;/li&gt;&lt;li&gt;index.html&lt;/li&gt;&lt;li&gt;info.html&lt;/li&gt;&lt;li&gt;journal.html&lt;/li&gt;&lt;li&gt;lab/index.html&lt;/li&gt;&lt;li&gt;links/index.html&lt;/li&gt;&lt;li&gt;projects/41-fetty.html&lt;/li&gt;&lt;li&gt;projects/41-split.html&lt;/li&gt;&lt;li&gt;projects/allen-haley-rearview.html&lt;/li&gt;&lt;li&gt;projects/black-and-tan.html&lt;/li&gt;&lt;li&gt;projects/breen-rearview.html&lt;/li&gt;&lt;li&gt;projects/dacey-my-baby.html&lt;/li&gt;&lt;li&gt;projects/em-beihold.html&lt;/li&gt;&lt;li&gt;projects/frex-hoodie-back.html&lt;/li&gt;&lt;li&gt;projects/hoko-hazy.html&lt;/li&gt;&lt;li&gt;projects/imagine-dragons-jbalvin.html&lt;/li&gt;&lt;li&gt;projects/jbalvin-recap.html&lt;/li&gt;&lt;li&gt;projects/kings-of-leon.html&lt;/li&gt;&lt;li&gt;projects/norah-jones.html&lt;/li&gt;&lt;li&gt;projects/prentiss-sky-is-falling.html&lt;/li&gt;&lt;li&gt;projects/renee-rapp-tattoos.html&lt;/li&gt;&lt;li&gt;projects/shotgun-willy.html&lt;/li&gt;&lt;li&gt;scripts/build-closet-model.py&lt;/li&gt;&lt;li&gt;scripts/build-project-pages.py&lt;/li&gt;&lt;li&gt;scripts/closet.js&lt;/li&gt;&lt;li&gt;scripts/widget-library.js&lt;/li&gt;&lt;li&gt;shell.html&lt;/li&gt;&lt;li&gt;sitemap/index.html&lt;/li&gt;&lt;li&gt;slash.html&lt;/li&gt;&lt;li&gt;slashoverpower.html&lt;/li&gt;&lt;li&gt;sodacan.html&lt;/li&gt;&lt;li&gt;style/closet.css&lt;/li&gt;&lt;li&gt;syd.html&lt;/li&gt;&lt;li&gt;tests/test_closet_model.py&lt;/li&gt;&lt;li&gt;video.html&lt;/li&gt;&lt;li&gt;work.html&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 20:41:29 GMT</pubDate>
+      <guid isPermaLink="false">salvi:commit:f42c89460095d7e08f75e8fd6b283c02d6170e50</guid>
+      <category>site change</category>
+    </item>
     <item>
       <title>Site change: Feature Overpower garments and enlarge opening images</title>
       <link>https://salvi.world/changelog/#commit-8961391cf3d4e5fb8da3e21516f0581fd030c0a7</link>
