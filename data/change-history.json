@@ -1,5 +1,14 @@
 [
   {
+    "id": "8ae476fa4f4bfebaf4861e45edf6cc52da6b575b",
+    "date": "2026-12-30T17:44:37Z",
+    "title": "Update public audio library",
+    "files": [
+      "data/change-history.json"
+    ],
+    "url": "https://github.com/salviii/salviii.github.io/commit/8ae476fa4f4bfebaf4861e45edf6cc52da6b575b"
+  },
+  {
     "id": "33e861ce2e597cc4591604e541c686b9c3f01f32",
     "date": "2026-12-29T16:38:15Z",
     "title": "Update public audio library",
